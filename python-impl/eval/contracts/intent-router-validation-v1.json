@@ -1,0 +1,601 @@
+{
+  "contract_id": "intent-router-validation-v1",
+  "baseline_run_id": "intent-router-component-before-v1",
+  "baseline_code_sha256": "a207244ad01c75f4431ca5e3b05d3f8092d4d3c9597282f42123604e5a085a86",
+  "fixture_sha256": "975034093052a7c6059fc40e03040aa551d7f510381ea779fed0722c3d18793e",
+  "allowed_changed_production_files": [
+    "agents/intent_router.py"
+  ],
+  "expectations": {
+    "intent.valid_consultation": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_transaction": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_compliance": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_zero": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_one": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_entities": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_unknown": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.non_json": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.empty_string": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.array": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.null": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_primary_intent": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_secondary_intent": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_confidence": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_entities": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_suggested_agent": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.illegal_primary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.null_primary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.numeric_primary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.blank_secondary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.null_secondary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.list_secondary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.numeric_secondary": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_high": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_negative": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_string": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_null": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_int_zero": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_int_one": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_bool": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_nan": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.agent_refund_agent": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.agent_planner": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.agent_unknown_agent": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_list": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_string": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_null": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_nested": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.extra_field": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.duplicate_key": {
+      "intentional": true,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.llm_exception": {
+      "intentional": false,
+      "expected_after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    }
+  }
+}

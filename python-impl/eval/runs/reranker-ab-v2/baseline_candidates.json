@@ -1,0 +1,1514 @@
+[
+  {
+    "case_id": "rag-dev.q001",
+    "top5_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-digital",
+      "delivery-track"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.6380611658096313
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5646004676818848
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5581382513046265
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.5303682684898376
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.4922583997249603
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "top5_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-digital",
+      "refund-eligibility",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.545205295085907
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5168796181678772
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.48256775736808777
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.4800717234611511
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.44037771224975586
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "top5_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.6530877351760864
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5902745127677917
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5843692421913147
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.5810553431510925
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.5045795440673828
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "top5_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility",
+      "refund-digital",
+      "delivery-track"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.6485264301300049
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.4731396734714508
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.46951961517333984
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.46408307552337646
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.45533812046051025
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "top5_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.6206161379814148
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.611781895160675
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5751632452011108
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.5361793637275696
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.5359284281730652
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "top5_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-custom",
+      "account-close"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.5539186000823975
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5488152503967285
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5390647649765015
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.49107825756073
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.47476282715797424
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "top5_doc_ids": [
+      "refund-custom",
+      "refund-digital",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.6539313197135925
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.5504250526428223
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5247870087623596
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.46999233961105347
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.44747963547706604
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "top5_doc_ids": [
+      "refund-digital",
+      "refund-cancel",
+      "refund-eligibility",
+      "refund-custom",
+      "security-lock"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.7574684619903564
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.6009269952774048
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5577410459518433
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.5525263547897339
+      },
+      {
+        "rank": 5,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.4947788417339325
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "top5_doc_ids": [
+      "refund-cancel",
+      "refund-eligibility",
+      "refund-arrival",
+      "refund-digital",
+      "account-close"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.7069449424743652
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5460003614425659
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.5425112247467041
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.5246954560279846
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.5170254111289978
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "top5_doc_ids": [
+      "refund-cancel",
+      "account-close",
+      "delivery-address",
+      "delivery-track",
+      "refund-eligibility"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.773341953754425
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.5660082101821899
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.5519554615020752
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.5258946418762207
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5179404616355896
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "top5_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp",
+      "account-close",
+      "account-phone"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.5861427783966064
+      },
+      {
+        "rank": 2,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.49936461448669434
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.4512448310852051
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.4302116334438324
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.4034061133861542
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "top5_doc_ids": [
+      "account-password",
+      "account-phone",
+      "security-lock",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.5671722888946533
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.5326100587844849
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.5193325281143188
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.5052772760391235
+      },
+      {
+        "rank": 5,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.462774395942688
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "top5_doc_ids": [
+      "account-phone",
+      "delivery-address",
+      "invoice-correct",
+      "account-password",
+      "security-lock"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.6860289573669434
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.5070773363113403
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.4993419945240021
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.49329328536987305
+      },
+      {
+        "rank": 5,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.480307936668396
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "top5_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "payment-duplicate",
+      "delivery-address",
+      "delivery-track"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.7123014330863953
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.6730226874351501
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.5778449773788452
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.5749905705451965
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.553389310836792
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "top5_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp",
+      "payment-duplicate",
+      "payment-failed"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.5694519877433777
+      },
+      {
+        "rank": 2,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.49111849069595337
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.4845805764198303
+      },
+      {
+        "rank": 4,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.4449959993362427
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.4321509599685669
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "top5_doc_ids": [
+      "payment-duplicate",
+      "invoice-correct",
+      "refund-cancel",
+      "invoice-issue",
+      "delivery-track"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.6629512906074524
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.5412638783454895
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.49410831928253174
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.4881351888179779
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.48440951108932495
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "top5_doc_ids": [
+      "payment-duplicate",
+      "payment-failed",
+      "invoice-correct",
+      "refund-cancel",
+      "account-close"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.781654953956604
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.6751461625099182
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.48800474405288696
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.46343716979026794
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.45229560136795044
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "top5_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "invoice-correct",
+      "refund-cancel",
+      "account-close"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.636069655418396
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.6275665163993835
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.4749864339828491
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.4690435528755188
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.458403617143631
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "top5_doc_ids": [
+      "payment-coupon",
+      "invoice-issue",
+      "refund-cancel",
+      "payment-duplicate",
+      "refund-eligibility"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.6748431324958801
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.49461621046066284
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.49175989627838135
+      },
+      {
+        "rank": 4,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.4784693121910095
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.47587862610816956
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "top5_doc_ids": [
+      "payment-coupon",
+      "payment-duplicate",
+      "refund-cancel",
+      "invoice-correct",
+      "refund-eligibility"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.6752938032150269
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.5646730661392212
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5367778539657593
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.4793062210083008
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.474234402179718
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "top5_doc_ids": [
+      "delivery-track",
+      "delivery-damage",
+      "delivery-address",
+      "ticket-track",
+      "account-phone"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.5761373043060303
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.49792638421058655
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.4856410622596741
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.47360146045684814
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.4389035105705261
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "top5_doc_ids": [
+      "delivery-address",
+      "account-phone",
+      "invoice-correct",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.7484588027000427
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.5901460647583008
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.5657503604888916
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5571912527084351
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.5478333234786987
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "top5_doc_ids": [
+      "delivery-address",
+      "invoice-correct",
+      "refund-cancel",
+      "account-phone",
+      "delivery-track"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.7029297947883606
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.5814683437347412
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5368304252624512
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.5297410488128662
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.527647852897644
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "top5_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "delivery-address",
+      "refund-cancel",
+      "refund-custom"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.6144183874130249
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.4815235435962677
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.4788651466369629
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.45160070061683655
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.44427210092544556
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "top5_doc_ids": [
+      "delivery-damage",
+      "refund-arrival",
+      "delivery-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.513945996761322
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.42347097396850586
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.387299120426178
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.38219404220581055
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.377017080783844
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "top5_doc_ids": [
+      "ticket-track",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.6465059518814087
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.5467007160186768
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.5045307278633118
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.4678126275539398
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.44566667079925537
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "top5_doc_ids": [
+      "ticket-track",
+      "delivery-track",
+      "payment-duplicate",
+      "ticket-update",
+      "account-phone"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.6061767339706421
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.547950029373169
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.48907357454299927
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.48176366090774536
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.4799380302429199
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "top5_doc_ids": [
+      "ticket-update",
+      "ticket-track",
+      "invoice-correct",
+      "payment-duplicate",
+      "account-phone"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.6378527283668518
+      },
+      {
+        "rank": 2,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.5289285182952881
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.5135542154312134
+      },
+      {
+        "rank": 4,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.513344407081604
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.47974371910095215
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "top5_doc_ids": [
+      "invoice-issue",
+      "invoice-correct",
+      "ticket-update",
+      "refund-eligibility",
+      "delivery-address"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.7080528140068054
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.5832359194755554
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.5170598030090332
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.4907863736152649
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.48380082845687866
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "top5_doc_ids": [
+      "invoice-correct",
+      "invoice-issue",
+      "delivery-address",
+      "ticket-update",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.7896910905838013
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.5345418453216553
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.4852429926395416
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.48507219552993774
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.48240646719932556
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "top5_doc_ids": [
+      "security-otp",
+      "account-phone",
+      "security-lock",
+      "account-password",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.6860528588294983
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.6169996857643127
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.5695139765739441
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.5189882516860962
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.4967289865016937
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "top5_doc_ids": [
+      "security-lock",
+      "account-close",
+      "account-phone",
+      "account-password",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.6598842144012451
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.45641377568244934
+      },
+      {
+        "rank": 3,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.45030876994132996
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.4402107298374176
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.4395563304424286
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "top5_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.6259652376174927
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.5936422348022461
+      },
+      {
+        "rank": 3,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.48815420269966125
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.47930753231048584
+      },
+      {
+        "rank": 5,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.40087246894836426
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "top5_doc_ids": [
+      "refund-eligibility",
+      "payment-failed",
+      "refund-digital",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5066567659378052
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.4958634376525879
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.49048489332199097
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.4895448386669159
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.4792941212654114
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "top5_doc_ids": [
+      "refund-cancel",
+      "delivery-track",
+      "payment-duplicate",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.5480079650878906
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.5231906771659851
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.5062609910964966
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.5030874013900757
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.4930981993675232
+      }
+    ]
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "top5_doc_ids": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct",
+      "refund-digital",
+      "refund-cancel"
+    ],
+    "original_ranks": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.2923342287540436
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.2791973948478699
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.2785143256187439
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.2592014670372009
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.2579025626182556
+      }
+    ]
+  }
+]

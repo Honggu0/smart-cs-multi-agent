@@ -1,0 +1,26 @@
+{
+  "phase": "ticket_action_validation_and_fail_closed",
+  "unit_tests": {
+    "count": 44,
+    "exit_code": 0
+  },
+  "lint": {
+    "tool": "ruff 0.11.13",
+    "exit_code": 0
+  },
+  "formatter": {
+    "files": 22,
+    "exit_code": 0
+  },
+  "baseline_verify": "verified",
+  "candidate_verify": "verified",
+  "baseline_manifest_sha256": "a5e0b8d889c82d18db83f10bd2dd2bc7ccc41bb34fe75a6a04088bcd570b2763",
+  "candidate_manifest_sha256": "92a36cdccbb6d517718a2f7dfea32a597b8689d498931a97e690251a546a469a",
+  "original_fixture_unchanged": true,
+  "changed_production_files": [
+    "agents/ticket_handler.py"
+  ],
+  "intentional_behavior_change": 5,
+  "unexpected_regression": 0,
+  "model_quality_metrics": null
+}

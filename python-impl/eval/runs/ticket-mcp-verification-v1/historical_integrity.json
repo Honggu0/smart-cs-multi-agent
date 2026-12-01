@@ -1,0 +1,372 @@
+[
+  {
+    "run_id": "baseline-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "compliance-fail-closed-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-component-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-entities-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-hydration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-integration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-policy-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "embedding-provider-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "engineering-replay-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-component-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-component-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-component-regression-v2",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-integration-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-integration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-integration-regression-v2",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-integration-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-integration-v2",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-main-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "intent-router-validation-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "local-bge-semantic-validation-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "memory-hydration-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "memory-hydration-component-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "memory-hydration-integration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "memory-hydration-policy-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "memory-hydration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "memory-hydration-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "rag-pre-gold-readiness-validation-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-comparison-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-deterministic-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-pre-gold-bge-repeat-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-pre-gold-bge-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-pre-gold-comparison-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-pre-gold-deterministic-repeat-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-pre-gold-deterministic-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-pre-gold-experiment-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-retrieval-semantic-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-review-gate-comparison-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-review-gate-deterministic-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "rag-reviewed-ab-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "reranker-ab-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "reranker-ab-v2",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "reranker-ab-verification-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "reranker-prompt-ab-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "reranker-prompt-ab-verification-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "reranker-validation-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "retrieval-abstention-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "retrieval-abstention-v2",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "retrieval-abstention-verification-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "semantic-runtime-local-bge-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "semantic-runtime-preparation-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "semantic-runtime-preparation-validation-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "semantic-runtime-smoke-attempt-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "semantic-runtime-smoke-review-gate-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "semantic-runtime-validation-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-before-v2",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-component-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-hydration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-integration-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-policy-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "session-entities-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "supervisor-policy-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "supervisor-policy-component-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "supervisor-policy-integration-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "supervisor-policy-regression-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "supervisor-policy-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "ticket-fail-closed-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "ticket-mcp-before-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "ticket-mcp-tool-boundary-before-v1",
+    "kind": "sealed_artifact",
+    "verified": true
+  },
+  {
+    "run_id": "ticket-mcp-v1",
+    "kind": "engineering",
+    "verified": true
+  },
+  {
+    "run_id": "ticket-ownership-v1",
+    "kind": "engineering",
+    "verified": true
+  }
+]

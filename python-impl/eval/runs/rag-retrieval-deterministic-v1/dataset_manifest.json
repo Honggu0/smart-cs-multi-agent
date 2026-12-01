@@ -1,0 +1,13 @@
+{
+  "dataset_version": "rag-dev-v1",
+  "created_at": "2026-10-07T16:28:03.188682+00:00",
+  "source_type": "synthetic_candidate",
+  "review_status": "pending_human_review",
+  "corpus_sha256": "83138ca27655bb9ffb6cd1c326eb66a9ace032cdc8bf0cf0eda96af629e638fc",
+  "queries_sha256": "278d3a2b04ab6c69374f0aea215a2ca93576e82599cfc1c3ce2cbc5cf48b31af",
+  "corpus_count": 20,
+  "query_count": 36,
+  "purpose": "development_benchmark",
+  "frozen": true,
+  "gold_status": "candidate_not_gold"
+}

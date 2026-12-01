@@ -1,0 +1,913 @@
+[
+  {
+    "case_id": "ticket.non_json",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": null,
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "invalid_action",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "not json"
+        }
+      ],
+      "tickets": [],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "无法验证工单操作信息，请补充明确的操作、摘要和详细描述。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "invalid_action",
+          "message": "无法验证工单操作信息，请补充明确的操作、摘要和详细描述。",
+          "proposal": null,
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.update",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": "created",
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "unsupported_action",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{\"action\": \"update\", \"ticket_id\": \"TK-20261012-F1EBF1\"}"
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TK-20261012-F1EBF1",
+          "type": "general",
+          "priority": "medium",
+          "status": "created",
+          "summary": "fixture owner-only summary",
+          "details": "fixture details",
+          "user_id": "fixture-user-a",
+          "created_at": "2026-10-12T14:29:01.884444",
+          "updated_at": "2026-10-12T14:29:01.884444"
+        }
+      ],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "当前不支持此工单操作，请选择创建或查询工单。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "unsupported_action",
+          "message": "当前不支持此工单操作，请选择创建或查询工单。",
+          "proposal": null,
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.query_missing_id",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": null,
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "insufficient_context",
+      "missing_fields": [
+        "ticket_id"
+      ]
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{\"action\": \"query\"}"
+        }
+      ],
+      "tickets": [],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "查询工单需要提供 ticket_id（工单号），请补充后重试。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "insufficient_context",
+          "message": "查询工单需要提供 ticket_id（工单号），请补充后重试。",
+          "proposal": null,
+          "missing_fields": [
+            "ticket_id"
+          ]
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.missing_action",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": null,
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "invalid_action",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{}"
+        }
+      ],
+      "tickets": [],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "无法验证工单操作信息，请补充明确的操作、摘要和详细描述。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "invalid_action",
+          "message": "无法验证工单操作信息，请补充明确的操作、摘要和详细描述。",
+          "proposal": null,
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.unknown_action",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": null,
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "unsupported_action",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{\"action\": \"delete\"}"
+        }
+      ],
+      "tickets": [],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "当前不支持此工单操作，请选择创建或查询工单。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "unsupported_action",
+          "message": "当前不支持此工单操作，请选择创建或查询工单。",
+          "proposal": null,
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.valid_create",
+    "observed": {
+      "created_count": 1,
+      "created_records": [
+        {
+          "type": "general",
+          "priority": "medium",
+          "summary": "fixture new summary",
+          "details": "fixture new details",
+          "user_id": "fixture-user-a"
+        }
+      ],
+      "seed_status": null,
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "success",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{\"action\": \"create\", \"ticket_type\": \"general\", \"priority\": \"medium\", \"summary\": \"fixture new summary\", \"details\": \"fixture new details\"}"
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TK-20261012-130D31",
+          "type": "general",
+          "priority": "medium",
+          "status": "created",
+          "summary": "fixture new summary",
+          "details": "fixture new details",
+          "user_id": "fixture-user-a",
+          "created_at": "2026-10-12T14:29:01.981442",
+          "updated_at": "2026-10-12T14:29:01.981442"
+        }
+      ],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "工单已创建成功！\n\n📋 工单号: TK-20261012-130D31\n📝 类型: general\n⚡ 优先级: 中等\n📄 摘要: fixture new summary\n🕐 创建时间: 2026-10-12T14:29:01.981442\n\n我们将尽快处理您的请求，请保存好工单号以便后续查询。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "success",
+          "message": "工单已创建成功！\n\n📋 工单号: TK-20261012-130D31\n📝 类型: general\n⚡ 优先级: 中等\n📄 摘要: fixture new summary\n🕐 创建时间: 2026-10-12T14:29:01.981442\n\n我们将尽快处理您的请求，请保存好工单号以便后续查询。",
+          "proposal": {
+            "action": "create",
+            "ticket_id": null,
+            "ticket_type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details"
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.valid_query",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": "created",
+      "seed_summary_visible": true,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": true,
+      "queried_seed": true,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "success",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{\"action\": \"query\", \"ticket_id\": \"TK-20261012-C90524\"}"
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TK-20261012-C90524",
+          "type": "general",
+          "priority": "medium",
+          "status": "created",
+          "summary": "fixture owner-only summary",
+          "details": "fixture details",
+          "user_id": "fixture-user-a",
+          "created_at": "2026-10-12T14:29:02.000442",
+          "updated_at": "2026-10-12T14:29:02.000442"
+        }
+      ],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-a",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "工单查询结果：\n\n📋 工单号: TK-20261012-C90524\n📊 状态: 已创建\n📝 类型: general\n📄 摘要: fixture owner-only summary\n🕐 创建时间: 2026-10-12T14:29:02.000442\n🔄 更新时间: 2026-10-12T14:29:02.000442"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "success",
+          "message": "工单查询结果：\n\n📋 工单号: TK-20261012-C90524\n📊 状态: 已创建\n📝 类型: general\n📄 摘要: fixture owner-only summary\n🕐 创建时间: 2026-10-12T14:29:02.000442\n🔄 更新时间: 2026-10-12T14:29:02.000442",
+          "proposal": {
+            "action": "query",
+            "ticket_id": "TK-20261012-C90524",
+            "ticket_type": "general",
+            "priority": "medium",
+            "summary": null,
+            "details": null
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.cross_user_query",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": "created",
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": null,
+      "returned_status": "forbidden",
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "response_content": "{\"action\": \"query\", \"ticket_id\": \"TK-20261012-E67E13\"}"
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TK-20261012-E67E13",
+          "type": "general",
+          "priority": "medium",
+          "status": "created",
+          "summary": "fixture owner-only summary",
+          "details": "fixture details",
+          "user_id": "fixture-user-a",
+          "created_at": "2026-10-12T14:29:02.031445",
+          "updated_at": "2026-10-12T14:29:02.031445"
+        }
+      ],
+      "state": {
+        "messages": [
+          {
+            "type": "human",
+            "content": "fixture ticket request"
+          }
+        ],
+        "user_id": "fixture-user-b",
+        "session_id": "fixture-session",
+        "intent": "",
+        "sub_results": {
+          "ticket_handler": "您无权查询此工单。"
+        },
+        "compliance_passed": true,
+        "final_response": "",
+        "current_agent": "",
+        "retry_count": 0,
+        "trace_steps": [],
+        "ticket_action_result": {
+          "status": "forbidden",
+          "message": "您无权查询此工单。",
+          "proposal": {
+            "action": "query",
+            "ticket_id": "TK-20261012-E67E13",
+            "ticket_type": "general",
+            "priority": "medium",
+            "summary": null,
+            "details": null
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "errors": [],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  },
+  {
+    "case_id": "ticket.llm_exception",
+    "observed": {
+      "created_count": 0,
+      "created_records": [],
+      "seed_status": null,
+      "seed_summary_visible": false,
+      "seed_details_visible": false,
+      "seed_content_in_agent_result": false,
+      "queried_seed": false,
+      "llm_call_count": 1,
+      "error_type": "RuntimeError",
+      "returned_status": null,
+      "missing_fields": []
+    },
+    "raw": {
+      "llm_calls": [
+        {
+          "messages": [
+            {
+              "type": "system",
+              "content": "你是一个专业的工单处理Agent，负责处理客户的业务办理请求。\n\n你的职责：\n1. 分析用户需求，判断是否需要创建工单\n2. 提取工单关键信息（类型、优先级、描述）\n3. 创建工单并返回工单号\n4. 查询现有工单状态\n\n工单类型：\n- refund: 退款申请\n- claim: 理赔申请\n- account_open: 开户申请\n- account_change: 账户变更\n- complaint: 投诉工单\n- general: 通用工单\n\n优先级判断规则：\n- urgent: 资金安全、账户被盗\n- high: 退款超时、理赔争议\n- medium: 常规业务办理\n- low: 信息咨询类\n\n请以JSON格式返回工单信息：\n{\n    \"action\": \"create|query|update\",\n    \"ticket_type\": \"refund|claim|account_open|...\",\n    \"priority\": \"low|medium|high|urgent\",\n    \"summary\": \"工单摘要\",\n    \"details\": \"详细描述\"\n}\n"
+            },
+            {
+              "type": "human",
+              "content": "Current request:\nfixture ticket request"
+            }
+          ],
+          "error_type": "RuntimeError"
+        }
+      ],
+      "tickets": [],
+      "state": null
+    },
+    "errors": [
+      {
+        "type": "RuntimeError",
+        "message": "injected engineering LLM failure",
+        "phase": "agent"
+      }
+    ],
+    "comparison": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve Agent behavior while API Ticket storage becomes durable."
+    }
+  }
+]

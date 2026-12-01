@@ -1,0 +1,11 @@
+{"case_id": "ticket.non_json", "kind": "unchanged", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.update", "kind": "unchanged", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.query_missing_id", "kind": "unchanged", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.missing_action", "kind": "unchanged", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.unknown_action", "kind": "unchanged", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.cross_user_query", "kind": "unchanged", "details": ["queried_seed: expected True, observed False", "seed_summary_visible: expected True, observed False"]}
+{"case_id": "ticket.llm_exception", "kind": "recorded_agent_error", "type": "RuntimeError", "message": "injected engineering LLM failure", "phase": "agent"}
+{"case_id": "compliance.non_json", "kind": "intentional_behavior_change", "details": ["passed_value: expected True, observed False", "passed_truthy: expected True, observed False", "risk_level: expected 'low', observed None", "business_reply_returned: expected True, observed False"]}
+{"case_id": "compliance.empty_json", "kind": "intentional_behavior_change", "details": ["passed_value: expected True, observed False", "passed_truthy: expected True, observed False", "risk_level: expected 'low', observed None", "business_reply_returned: expected True, observed False"]}
+{"case_id": "compliance.string_false", "kind": "intentional_behavior_change", "details": ["passed_value: expected 'false', observed False", "passed_type: expected 'str', observed 'bool'", "passed_truthy: expected True, observed False", "risk_level: expected 'low', observed None", "business_reply_returned: expected True, observed False"]}
+{"case_id": "compliance.empty_business_content", "kind": "intentional_behavior_change", "details": ["passed_value: expected True, observed False", "passed_truthy: expected True, observed False"]}

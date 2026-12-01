@@ -1,0 +1,33 @@
+{
+  "status": "runtime_blocked",
+  "dependency_imports": {
+    "torch": {
+      "imported": true,
+      "module_path": "D:\\develop\\agent\\smart-cs-multi-agent\\python-impl\\.venv-rag-runtime\\Lib\\site-packages\\torch\\__init__.py",
+      "cpu_sum": 3.0
+    },
+    "sentence_transformers": {
+      "imported": true,
+      "module_path": "D:\\develop\\agent\\smart-cs-multi-agent\\python-impl\\.venv-rag-runtime\\Lib\\site-packages\\sentence_transformers\\__init__.py"
+    },
+    "faiss": {
+      "imported": true,
+      "module_path": "D:\\develop\\agent\\smart-cs-multi-agent\\python-impl\\venv\\Lib\\site-packages\\faiss\\__init__.py"
+    }
+  },
+  "dependencies_importable": true,
+  "model_directory": null,
+  "model_downloaded": false,
+  "real_semantic_provider_executed": false,
+  "blockers": [
+    "human_gold_review_pending",
+    "complete_local_model_path_required"
+  ],
+  "gold_review_counts": {
+    "pending": 36
+  },
+  "gold_gate": "refused_unreviewed_dataset",
+  "model_quality_metrics": null,
+  "formal_comparison": "pending_prerequisites",
+  "scope": "dependency import and CPU arithmetic only; not semantic smoke"
+}

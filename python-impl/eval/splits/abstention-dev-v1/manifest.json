@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-10-08T07:13:28.489584+00:00",
+  "seed": "phase15-abstention-v1",
+  "algorithm": "SHA256(seed|answerable|case_id) ascending per stratum; first floor(n/2) calibration",
+  "dataset_identity": {
+    "dataset_version": "rag-dev-v1-reviewed",
+    "created_at": "2026-10-08T05:29:05.823394+00:00",
+    "source_type": "synthetic_reviewed",
+    "review_status": "fully_reviewed",
+    "corpus_sha256": "b72af1061043c7eeb955f852941f5f795f75e7082999e7e12dc9c7ddfa65c470",
+    "queries_sha256": "88c8c6f7fc47c88dd61c12e11023aa9e07e17036419f12c8e0cf536654cf15c9",
+    "corpus_count": 20,
+    "query_count": 36,
+    "purpose": "development_benchmark",
+    "frozen": true,
+    "gold_status": "human_reviewed_gold",
+    "review_timestamp": "2026-10-08T05:29:05.451389+00:00",
+    "reviewer_identifier": "reviewer-01",
+    "reviews_sha256": "b8340d226b2977b96c8fbf4095fde8443f113c4101a900c0d2cb2656aa5baabb"
+  },
+  "split_sha256": "7383169cf4d9b41ae86f1bfa82b1a733f57df9698aff03baf2c155d768472998",
+  "stratification": "answerable only; no scores, predictions, categories or outcomes used",
+  "selection_policy": "Calibrate only. False abstention <= 0.05; maximize rejection; prefer fewer false abstentions; ties use signal declaration order then lowest threshold.",
+  "signals": [
+    "top1_score",
+    "top1_top2_margin",
+    "reranked_top1_original_similarity"
+  ],
+  "primary_reranker_repetition": 1,
+  "evaluation_targets": {
+    "false_abstention_rate_max": 0.05,
+    "unanswerable_rejection_rate_min": 0.75
+  }
+}

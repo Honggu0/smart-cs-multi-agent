@@ -1,0 +1,458 @@
+[
+  {
+    "case_id": "rag-dev.q005",
+    "repetition": 1,
+    "original_top5": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "top1_changed": true,
+    "promoted_original_rank": 2,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "repetition": 1,
+    "original_top5": [
+      "account-password",
+      "account-phone",
+      "security-lock",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "reranked_top3": [
+      "account-password",
+      "account-phone",
+      "security-lock"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "repetition": 1,
+    "original_top5": [
+      "delivery-track",
+      "delivery-damage",
+      "delivery-address",
+      "ticket-track",
+      "account-phone"
+    ],
+    "reranked_top3": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "repetition": 1,
+    "original_top5": [
+      "delivery-damage",
+      "refund-arrival",
+      "delivery-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "reranked_top3": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "repetition": 1,
+    "original_top5": [
+      "ticket-track",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "reranked_top3": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "repetition": 1,
+    "original_top5": [
+      "refund-eligibility",
+      "payment-failed",
+      "refund-digital",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "reranked_top3": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "top1_changed": true,
+    "promoted_original_rank": 2,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "repetition": 1,
+    "original_top5": [
+      "refund-cancel",
+      "delivery-track",
+      "payment-duplicate",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "reranked_top3": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "repetition": 1,
+    "original_top5": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct",
+      "refund-digital",
+      "refund-cancel"
+    ],
+    "reranked_top3": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "repetition": 2,
+    "original_top5": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "top1_changed": true,
+    "promoted_original_rank": 2,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "repetition": 2,
+    "original_top5": [
+      "account-password",
+      "account-phone",
+      "security-lock",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "reranked_top3": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "repetition": 2,
+    "original_top5": [
+      "delivery-track",
+      "delivery-damage",
+      "delivery-address",
+      "ticket-track",
+      "account-phone"
+    ],
+    "reranked_top3": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "repetition": 2,
+    "original_top5": [
+      "delivery-damage",
+      "refund-arrival",
+      "delivery-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "reranked_top3": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "repetition": 2,
+    "original_top5": [
+      "ticket-track",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "reranked_top3": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "repetition": 2,
+    "original_top5": [
+      "refund-eligibility",
+      "payment-failed",
+      "refund-digital",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "reranked_top3": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "top1_changed": true,
+    "promoted_original_rank": 2,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "repetition": 2,
+    "original_top5": [
+      "refund-cancel",
+      "delivery-track",
+      "payment-duplicate",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "reranked_top3": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "repetition": 2,
+    "original_top5": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct",
+      "refund-digital",
+      "refund-cancel"
+    ],
+    "reranked_top3": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "repetition": 3,
+    "original_top5": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "top1_changed": true,
+    "promoted_original_rank": 2,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "repetition": 3,
+    "original_top5": [
+      "account-password",
+      "account-phone",
+      "security-lock",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "reranked_top3": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "repetition": 3,
+    "original_top5": [
+      "delivery-track",
+      "delivery-damage",
+      "delivery-address",
+      "ticket-track",
+      "account-phone"
+    ],
+    "reranked_top3": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "repetition": 3,
+    "original_top5": [
+      "delivery-damage",
+      "refund-arrival",
+      "delivery-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "reranked_top3": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "repetition": 3,
+    "original_top5": [
+      "ticket-track",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "reranked_top3": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "repetition": 3,
+    "original_top5": [
+      "refund-eligibility",
+      "payment-failed",
+      "refund-digital",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "reranked_top3": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "top1_changed": true,
+    "promoted_original_rank": 2,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "repetition": 3,
+    "original_top5": [
+      "refund-cancel",
+      "delivery-track",
+      "payment-duplicate",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "reranked_top3": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "repetition": 3,
+    "original_top5": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct",
+      "refund-digital",
+      "refund-cancel"
+    ],
+    "reranked_top3": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct"
+    ],
+    "top1_changed": false,
+    "promoted_original_rank": 1,
+    "quality_interpretation": "none; unanswerable nearest-neighbor ordering"
+  }
+]

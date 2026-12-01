@@ -1,0 +1,20 @@
+{
+  "python_executable": "D:\\develop\\agent\\smart-cs-multi-agent\\python-impl\\.venv-rag-runtime\\Scripts\\python.exe",
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "faiss-cpu": "1.15.0",
+    "numpy": "2.4.6"
+  },
+  "configuration_allowlist": {
+    "EMBEDDING_PROVIDER": "sentence_transformers",
+    "EMBEDDING_MODEL": null
+  },
+  "production_environment_modified": false,
+  "isolation": "dedicated venv; inherits base Python and reads production dependency path",
+  "initial_inherited_torch_failure": "OSError / WinError 1114 / c10.dll initialization",
+  "cpu_torch_reinstalled_in_dedicated_environment": true,
+  "secrets_captured": false
+}

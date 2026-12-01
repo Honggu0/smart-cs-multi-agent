@@ -1,0 +1,9 @@
+{
+  "provenance": "manually_authored_synthetic_functional_smoke_not_quality_dataset",
+  "documents": [
+    {"content": "合成演示政策：退款申请需要提供购买记录。", "source": "toy-refund"},
+    {"content": "合成演示流程：账户注册需要填写联系信息。", "source": "toy-account"},
+    {"content": "合成演示说明：物流进度可以通过订单号查询。", "source": "toy-delivery"}
+  ],
+  "queries": ["如何申请退回购买款项？", "怎样注册账户？", "包裹送到哪里了？"]
+}

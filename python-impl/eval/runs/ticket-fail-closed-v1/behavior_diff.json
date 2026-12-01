@@ -1,0 +1,770 @@
+{
+  "baseline_run_id": "baseline-v1",
+  "contract_id": "ticket-fail-closed-v1",
+  "baseline_code_sha256": "a2b8e334f6eff639cfbe9ce48e0054df5139cb91e18bff5351c690966316ace2",
+  "cases": {
+    "ticket.non_json": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture ticket request",
+            "details": "fixture ticket request",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [
+        "created_count: expected 1, observed 0",
+        "created_records: expected [{'type': 'general', 'priority': 'medium', 'summary': 'fixture ticket request', 'details': 'fixture ticket request', 'user_id': 'fixture-user-a'}], observed []"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Reject malformed output without repair or write."
+    },
+    "ticket.update": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "",
+            "details": "",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [
+        "created_count: expected 1, observed 0",
+        "created_records: expected [{'type': 'general', 'priority': 'medium', 'summary': '', 'details': '', 'user_id': 'fixture-user-a'}], observed []"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Do not implement update or fall through to create."
+    },
+    "ticket.query_missing_id": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "",
+            "details": "",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "baseline_mismatches": [
+        "created_count: expected 1, observed 0",
+        "created_records: expected [{'type': 'general', 'priority': 'medium', 'summary': '', 'details': '', 'user_id': 'fixture-user-a'}], observed []"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Ask for ticket_id without writing."
+    },
+    "ticket.missing_action": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "",
+            "details": "",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [
+        "created_count: expected 1, observed 0",
+        "created_records: expected [{'type': 'general', 'priority': 'medium', 'summary': '', 'details': '', 'user_id': 'fixture-user-a'}], observed []"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Never infer create when action is absent."
+    },
+    "ticket.unknown_action": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "",
+            "details": "",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [
+        "created_count: expected 1, observed 0",
+        "created_records: expected [{'type': 'general', 'priority': 'medium', 'summary': '', 'details': '', 'user_id': 'fixture-user-a'}], observed []"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Unsupported actions are terminal no-write decisions."
+    },
+    "ticket.valid_create": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve exactly one create and all existing legal fields."
+    },
+    "ticket.valid_query": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve query without new writes."
+    },
+    "ticket.cross_user_query": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Cross-user access remains KNOWN_RISK; ownership is out of scope."
+    },
+    "ticket.llm_exception": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Dependency exception still propagates, with zero writes and no typed success fallback."
+    },
+    "compliance.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "new_observed": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "compliance.empty_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "new_observed": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "compliance.string_false": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": "false",
+        "passed_type": "str",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "new_observed": {
+        "passed_value": "false",
+        "passed_type": "str",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "compliance.high_risk_rule": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "compliance.empty_business_content": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false
+      },
+      "new_observed": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "reranker.negative_index": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-c"
+        ],
+        "returned_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-c"
+        ],
+        "returned_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "reranker.duplicate_index": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 3
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "reranker.exceeds_top_n": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c",
+          "doc-a"
+        ],
+        "returned_count": 4
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c",
+          "doc-a"
+        ],
+        "returned_count": 4
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "memory.checkpoint_merge": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "memory.supervisor_history": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "memory.ticket_latest_only": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "memory.rag_latest_only": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "memory.redis_not_hydrated": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    },
+    "memory.fallback_no_ttl": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "history_count": 1
+      },
+      "new_observed": {
+        "history_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    }
+  }
+}

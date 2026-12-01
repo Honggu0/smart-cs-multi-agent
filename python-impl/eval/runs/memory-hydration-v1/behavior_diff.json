@@ -1,0 +1,976 @@
+{
+  "baseline_run_id": "memory-hydration-before-v1",
+  "contract_id": "memory-hydration-v1",
+  "baseline_code_sha256": "0fa4a3e31ecb75b46d2982aa5ec733b3b707e1dc500640df6b0a4125b5dbcba4",
+  "cases": {
+    "hydration.redis_marker": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['工单 T123 HISTORY_MARKER']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.current_turn_dedup": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'redis'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['工单 T123 HISTORY_MARKER', '收到查询请求']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.ticket_followup": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'redis'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['工单 T123 HISTORY_MARKER', '收到查询请求']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.rag_followup": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "knowledge_rag",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 5
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "政策主题 HISTORY_MARKER",
+          "topic acknowledged"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "knowledge_rag",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 5
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'redis'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['政策主题 HISTORY_MARKER', 'topic acknowledged']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.intent_context": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'redis'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['工单 T123 HISTORY_MARKER', '收到查询请求']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.cross_session": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.same_user_other_session": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.no_history": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.fallback": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 2,
+        "context_source": "fallback",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'fallback'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['工单 T123 HISTORY_MARKER', '收到查询请求']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.same_text": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "history_marker_occurrences": 1,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 2,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "HISTORY_MARKER",
+          "previous response"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'redis'",
+        "history_marker_occurrences: expected 1, observed 2",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['HISTORY_MARKER', 'previous response']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.checkpoint_duplicate": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 2",
+        "context_source: expected None, observed 'redis'",
+        "business_prompt_history_visible: expected False, observed True",
+        "intent_prompt_history_visible: expected False, observed True",
+        "history_marker_occurrences: expected 0, observed 1",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['工单 T123 HISTORY_MARKER', '收到查询请求']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.bounded": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": true,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "RECENT"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "context_truncated: expected None, observed True",
+        "current_turn_trimmed: expected None, observed True",
+        "recent_contents: expected [], observed ['RECENT']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.zero_budget": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": true,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "context_truncated: expected None, observed True",
+        "current_turn_trimmed: expected None, observed True",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.no_receipt_same_text": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "history_marker_occurrences": 1,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 2,
+        "context_truncated": false,
+        "current_turn_trimmed": false,
+        "recent_contents": [
+          "HISTORY_MARKER"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "hydrated_message_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "history_marker_occurrences: expected 1, observed 2",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed False",
+        "recent_contents: expected [], observed ['HISTORY_MARKER']",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "hydration.stale_context": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 0,
+        "context_source": null,
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "history_marker_occurrences": 0,
+        "context_truncated": null,
+        "current_turn_trimmed": null,
+        "recent_contents": [],
+        "node_order": [
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 1",
+        "context_source: expected None, observed 'redis'",
+        "context_truncated: expected None, observed False",
+        "current_turn_trimmed: expected None, observed True",
+        "node_order: expected ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], observed ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    }
+  }
+}

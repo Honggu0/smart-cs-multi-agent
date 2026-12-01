@@ -1,0 +1,2185 @@
+{
+  "status": "raw_evidence_completed",
+  "quality_status": "BLOCKED_BY_HUMAN_GOLD",
+  "model_quality_metrics": null,
+  "case_count": 36,
+  "cases": [
+    {
+      "case_id": "rag-dev.q001",
+      "query": "退款到账时间是多少？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-arrival"
+        ],
+        "ambiguous": false,
+        "warning": "只能给通常时限，不能承诺具体到账日期；回答应明确起算点。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-eligibility",
+          "ticket-update",
+          "ticket-track",
+          "delivery-damage",
+          "account-password"
+        ],
+        "scores": [
+          0.34099146723747253,
+          0.3032974600791931,
+          0.2828741669654846,
+          0.2029394507408142,
+          0.15451623499393463
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-arrival",
+          "refund-eligibility",
+          "refund-cancel",
+          "refund-digital",
+          "delivery-track"
+        ],
+        "scores": [
+          0.6380611658096313,
+          0.5646004676818848,
+          0.5581382513046265,
+          0.5303682684898376,
+          0.4922583997249603
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-arrival": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q002",
+      "query": "退款的钱什么时候能回来？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-arrival"
+        ],
+        "ambiguous": false,
+        "warning": "未给出审核是否通过，不能据此预测该用户的真实到账日。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-eligibility",
+          "refund-arrival",
+          "account-password",
+          "ticket-update",
+          "invoice-issue"
+        ],
+        "scores": [
+          0.2890437841415405,
+          0.24661856889724731,
+          0.20454879105091095,
+          0.14551228284835815,
+          0.10406109690666199
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-arrival",
+          "refund-cancel",
+          "refund-digital",
+          "refund-eligibility",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.545205295085907,
+          0.5168796181678772,
+          0.48256775736808777,
+          0.4800717234611511,
+          0.44037771224975586
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "refund-arrival": 2
+        },
+        "semantic": {
+          "refund-arrival": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q003",
+      "query": "退回购买款项要等几个工作日？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-arrival"
+        ],
+        "ambiguous": false,
+        "warning": "不要把工作日替换为自然日，也不要从退款申请日开始计时。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "delivery-address",
+          "payment-coupon",
+          "delivery-damage",
+          "account-password",
+          "account-close"
+        ],
+        "scores": [
+          0.4669848084449768,
+          0.3371666669845581,
+          0.21885213255882263,
+          0.12730632722377777,
+          0.12193498760461807
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-arrival",
+          "refund-eligibility",
+          "refund-cancel",
+          "refund-digital",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.6530877351760864,
+          0.5902745127677917,
+          0.5843692421913147,
+          0.5810553431510925,
+          0.5045795440673828
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-arrival": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q004",
+      "query": "原路退款的清算周期包含节假日吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-arrival"
+        ],
+        "ambiguous": false,
+        "warning": "仅支持商城退款到账工作日规则；“清算周期”若指银行内部清算机制，文档并未解释该机制。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-eligibility",
+          "refund-custom",
+          "ticket-track",
+          "delivery-track",
+          "refund-cancel"
+        ],
+        "scores": [
+          0.5262842178344727,
+          0.18277353048324585,
+          0.1598310023546219,
+          0.14335912466049194,
+          0.11796992272138596
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-arrival",
+          "refund-cancel",
+          "refund-eligibility",
+          "refund-digital",
+          "delivery-track"
+        ],
+        "scores": [
+          0.6485264301300049,
+          0.4731396734714508,
+          0.46951961517333984,
+          0.46408307552337646,
+          0.45533812046051025
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 3,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-arrival": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": false,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q005",
+      "query": "申请退款已过去五天，可还没有审核通过，能按到账超时投诉吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": true,
+        "warning": "重点：按原句完整判断，建议 false。可以解释计时规则，但不能由此断言“不能投诉”“投诉不成立”或作赔偿承诺。若人工将问题明确限定为是否已触发到账期限，才可能按退款计时政策判为可回答。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "invoice-correct",
+          "security-otp",
+          "account-phone",
+          "account-close",
+          "payment-failed"
+        ],
+        "scores": [
+          0.41416165232658386,
+          0.2751961946487427,
+          0.23395994305610657,
+          0.23151853680610657,
+          0.22771337628364563
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-cancel",
+          "refund-arrival",
+          "refund-eligibility",
+          "refund-digital",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.6206161379814148,
+          0.611781895160675,
+          0.5751632452011108,
+          0.5361793637275696,
+          0.5359284281730652
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q006",
+      "query": "普通商品没用过，签收六天，包装完整，可以不要了吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-eligibility"
+        ],
+        "ambiguous": false,
+        "warning": "只支持可申请退货，不保证审核结果或到账时间；“普通商品”应保持为普通实物商品。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "payment-coupon",
+          "account-phone",
+          "payment-duplicate",
+          "delivery-address",
+          "ticket-update"
+        ],
+        "scores": [
+          0.34701427817344666,
+          0.3091508448123932,
+          0.27489835023880005,
+          0.27359437942504883,
+          0.2694456875324249
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "delivery-damage",
+          "refund-eligibility",
+          "refund-cancel",
+          "refund-custom",
+          "account-close"
+        ],
+        "scores": [
+          0.5539186000823975,
+          0.5488152503967285,
+          0.5390647649765015,
+          0.49107825756073,
+          0.47476282715797424
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-eligibility": 2
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q007",
+      "query": "刻了名字的杯子也能七天无理由退吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-custom"
+        ],
+        "ambiguous": false,
+        "warning": "不能用普通商品政策给定制商品无理由退货承诺；质量问题售后审核也不等于必定退款。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-eligibility",
+          "refund-custom",
+          "security-otp",
+          "account-password",
+          "refund-cancel"
+        ],
+        "scores": [
+          0.43949902057647705,
+          0.13246318697929382,
+          0.12593674659729004,
+          0.12590640783309937,
+          0.1062203198671341
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-custom",
+          "refund-digital",
+          "refund-eligibility",
+          "refund-cancel",
+          "refund-arrival"
+        ],
+        "scores": [
+          0.6539313197135925,
+          0.5504250526428223,
+          0.5247870087623596,
+          0.46999233961105347,
+          0.44747963547706604
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 3,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "refund-custom": 2
+        },
+        "semantic": {
+          "refund-custom": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": false,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q008",
+      "query": "数字兑换码还没激活，买了12小时，能退不？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-digital"
+        ],
+        "ambiguous": true,
+        "warning": "建议 true 仅表示可提供完整的条件化政策回答：“还需未使用才可申请”。不要把“未激活”自动写成已确认未使用；若要求对具体兑换码作无条件是/否判断，应先澄清使用状态。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "delivery-address",
+          "invoice-issue",
+          "ticket-track",
+          "invoice-correct",
+          "payment-coupon"
+        ],
+        "scores": [
+          0.21706494688987732,
+          0.21030186116695404,
+          0.18571031093597412,
+          0.16651320457458496,
+          0.16343069076538086
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-digital",
+          "refund-cancel",
+          "refund-eligibility",
+          "refund-custom",
+          "security-lock"
+        ],
+        "scores": [
+          0.7574684619903564,
+          0.6009269952774048,
+          0.5577410459518433,
+          0.5525263547897339,
+          0.4947788417339325
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-digital": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q009",
+      "query": "还没发货能取消吗？取消后钱多久到？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-cancel",
+          "refund-arrival"
+        ],
+        "ambiguous": false,
+        "warning": "两份文档联合覆盖两个问题；不能遗漏取消审核通过的条件。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "invoice-correct",
+          "refund-digital",
+          "invoice-issue",
+          "ticket-track",
+          "delivery-damage"
+        ],
+        "scores": [
+          0.3150763511657715,
+          0.260503888130188,
+          0.20208239555358887,
+          0.1766098439693451,
+          0.1490441858768463
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-cancel",
+          "refund-eligibility",
+          "refund-arrival",
+          "refund-digital",
+          "account-close"
+        ],
+        "scores": [
+          0.7069449424743652,
+          0.5460003614425659,
+          0.5425112247467041,
+          0.5246954560279846,
+          0.5170254111289978
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-cancel": 1,
+          "refund-arrival": 3
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q010",
+      "query": "已发货能直接取消订单吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "refund-cancel"
+        ],
+        "ambiguous": false,
+        "warning": "不能把已发货后联系承运商改址推导为可取消订单，也不要据此推断退货是否可行。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "payment-duplicate",
+          "account-close",
+          "security-lock",
+          "security-otp",
+          "delivery-address"
+        ],
+        "scores": [
+          0.4037590026855469,
+          0.2917088568210602,
+          0.2910638749599457,
+          0.2805546224117279,
+          0.2804849147796631
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-cancel",
+          "account-close",
+          "delivery-address",
+          "delivery-track",
+          "refund-eligibility"
+        ],
+        "scores": [
+          0.773341953754425,
+          0.5660082101821899,
+          0.5519554615020752,
+          0.5258946418762207,
+          0.5179404616355896
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "refund-cancel": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q011",
+      "query": "忘了登录密码咋办？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "account-password"
+        ],
+        "ambiguous": false,
+        "warning": "只能给出已有入口和明确规则，不能补造文档未列出的全部找回步骤。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-phone",
+          "refund-cancel",
+          "security-otp",
+          "delivery-track",
+          "refund-custom"
+        ],
+        "scores": [
+          0.25941202044487,
+          0.21810442209243774,
+          0.13204997777938843,
+          0.10875546932220459,
+          0.07270857691764832
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "account-password",
+          "security-lock",
+          "security-otp",
+          "account-close",
+          "account-phone"
+        ],
+        "scores": [
+          0.5861427783966064,
+          0.49936461448669434,
+          0.4512448310852051,
+          0.4302116334438324,
+          0.4034061133861542
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "account-password": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q012",
+      "query": "重置登录口令需要什么验证？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": true,
+        "warning": "保守建议 false：不要把“修改登录密码”的验证条件自动扩展为所有“重置/找回密码”流程。若人工确认此处“重置”仅指普通修改，可认定 account-password 足够；否则需明确问题或补充 corpus，二者均未在本报告执行。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-close",
+          "refund-digital",
+          "security-otp",
+          "account-phone",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.301740825176239,
+          0.25209587812423706,
+          0.25072523951530457,
+          0.22097016870975494,
+          0.18417643010616302
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "account-password",
+          "account-phone",
+          "security-lock",
+          "security-otp",
+          "invoice-correct"
+        ],
+        "scores": [
+          0.5671722888946533,
+          0.5326100587844849,
+          0.5193325281143188,
+          0.5052772760391235,
+          0.462774395942688
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q013",
+      "query": "旧手机卡丢了，收不到码，怎么换绑定号码？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "account-phone"
+        ],
+        "ambiguous": false,
+        "warning": "不能只验证新号码或凭工单编号办理；具体身份核验材料/时长在文档中没有列出。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "delivery-track",
+          "refund-cancel",
+          "invoice-correct",
+          "ticket-track",
+          "delivery-address"
+        ],
+        "scores": [
+          0.37297412753105164,
+          0.3076263666152954,
+          0.2600889801979065,
+          0.24041622877120972,
+          0.22308452427387238
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "account-phone",
+          "delivery-address",
+          "invoice-correct",
+          "account-password",
+          "security-lock"
+        ],
+        "scores": [
+          0.6860289573669434,
+          0.5070773363113403,
+          0.4993419945240021,
+          0.49329328536987305,
+          0.480307936668396
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "account-phone": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q014",
+      "query": "注销账号前还有未完成订单该怎么办？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "account-close"
+        ],
+        "ambiguous": false,
+        "warning": "不要自动将所有未完成订单取消；只能说明注销前置条件，不能补造结清的具体办理方式。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "invoice-correct",
+          "ticket-track",
+          "account-close",
+          "refund-custom",
+          "delivery-track"
+        ],
+        "scores": [
+          0.4373400807380676,
+          0.19769717752933502,
+          0.13228893280029297,
+          0.1196151152253151,
+          0.11265022307634354
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "account-close",
+          "refund-cancel",
+          "payment-duplicate",
+          "delivery-address",
+          "delivery-track"
+        ],
+        "scores": [
+          0.7123014330863953,
+          0.6730226874351501,
+          0.5778449773788452,
+          0.5749905705451965,
+          0.553389310836792
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "account-close": 3
+        },
+        "semantic": {
+          "account-close": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q015",
+      "query": "登录密码和支付密码一样吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "account-password"
+        ],
+        "ambiguous": false,
+        "warning": "不要扩展为用户实际设置的两个字符串是否相同；回答针对两类凭证的业务区分。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "payment-duplicate",
+          "invoice-correct",
+          "payment-coupon",
+          "payment-failed",
+          "ticket-track"
+        ],
+        "scores": [
+          0.30931568145751953,
+          0.16815924644470215,
+          0.12557730078697205,
+          0.10257838666439056,
+          0.08531954884529114
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "account-password",
+          "security-lock",
+          "security-otp",
+          "payment-duplicate",
+          "payment-failed"
+        ],
+        "scores": [
+          0.5694519877433777,
+          0.49111849069595337,
+          0.4845805764198303,
+          0.4449959993362427,
+          0.4321509599685669
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "account-password": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q016",
+      "query": "同一单扣了两次钱，要给客服什么凭证？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "payment-duplicate"
+        ],
+        "ambiguous": false,
+        "warning": "用户描述不是核验结果；不能直接判定已重复支付或承诺退款金额/时限。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-close",
+          "security-otp",
+          "payment-coupon",
+          "invoice-issue",
+          "refund-digital"
+        ],
+        "scores": [
+          0.16691237688064575,
+          0.13783304393291473,
+          0.13405850529670715,
+          0.13341079652309418,
+          0.1142115518450737
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "payment-duplicate",
+          "invoice-correct",
+          "refund-cancel",
+          "invoice-issue",
+          "delivery-track"
+        ],
+        "scores": [
+          0.6629512906074524,
+          0.5412638783454895,
+          0.49410831928253174,
+          0.4881351888179779,
+          0.48440951108932495
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "payment-duplicate": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q017",
+      "query": "支付失败是不是说明重复扣款了？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "payment-duplicate"
+        ],
+        "ambiguous": true,
+        "warning": "建议核心证据仅 payment-duplicate。当前另含 payment-failed；若人工 Gold 定义包含有帮助的处置背景，可保留，但应统一全部 query 的相关性口径。不可将失败提示当成实际重复扣款事实。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-custom",
+          "refund-arrival",
+          "ticket-track",
+          "refund-eligibility",
+          "refund-digital"
+        ],
+        "scores": [
+          0.39066317677497864,
+          0.3625999391078949,
+          0.1726902425289154,
+          0.17263537645339966,
+          0.13356497883796692
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "payment-duplicate",
+          "payment-failed",
+          "invoice-correct",
+          "refund-cancel",
+          "account-close"
+        ],
+        "scores": [
+          0.781654953956604,
+          0.6751461625099182,
+          0.48800474405288696,
+          0.46343716979026794,
+          0.45229560136795044
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "payment-duplicate": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q018",
+      "query": "支付状态不明，我要再付一遍吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "payment-failed"
+        ],
+        "ambiguous": false,
+        "warning": "不能猜测支付已成功或已失败；这里只能给操作建议。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-password",
+          "refund-eligibility",
+          "ticket-track",
+          "invoice-correct",
+          "ticket-update"
+        ],
+        "scores": [
+          0.3117283284664154,
+          0.26960867643356323,
+          0.12526503205299377,
+          0.12357885390520096,
+          0.08337749540805817
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "payment-failed",
+          "payment-duplicate",
+          "invoice-correct",
+          "refund-cancel",
+          "account-close"
+        ],
+        "scores": [
+          0.636069655418396,
+          0.6275665163993835,
+          0.4749864339828491,
+          0.4690435528755188,
+          0.458403617143631
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "payment-failed": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q019",
+      "query": "满减券的门槛金额能不能包含运费？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "payment-coupon"
+        ],
+        "ambiguous": false,
+        "warning": "限于本 corpus 的满100减10券，不能推广为所有优惠券规则。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-phone",
+          "refund-custom",
+          "invoice-correct",
+          "invoice-issue",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.344552218914032,
+          0.20647791028022766,
+          0.18265265226364136,
+          0.10975894331932068,
+          0.10890834033489227
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "payment-coupon",
+          "invoice-issue",
+          "refund-cancel",
+          "payment-duplicate",
+          "refund-eligibility"
+        ],
+        "scores": [
+          0.6748431324958801,
+          0.49461621046066284,
+          0.49175989627838135,
+          0.4784693121910095,
+          0.47587862610816956
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "payment-coupon": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q020",
+      "query": "一单能叠两张满100减10吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "payment-coupon"
+        ],
+        "ambiguous": false,
+        "warning": "不支持推断与其他券种或促销是否可叠加。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-password",
+          "refund-digital",
+          "refund-eligibility",
+          "security-otp",
+          "refund-cancel"
+        ],
+        "scores": [
+          0.2241884469985962,
+          0.13350465893745422,
+          0.12385012209415436,
+          0.11753979325294495,
+          0.09344984591007233
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "payment-coupon",
+          "payment-duplicate",
+          "refund-cancel",
+          "invoice-correct",
+          "refund-eligibility"
+        ],
+        "scores": [
+          0.6752938032150269,
+          0.5646730661392212,
+          0.5367778539657593,
+          0.4793062210083008,
+          0.474234402179718
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "payment-coupon": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q021",
+      "query": "包裹走到哪儿了，用哪个号码查？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": true,
+        "warning": "按“包裹走到哪儿了”要求真实进度的完整原句，保守建议 false。若人工将 query 仅定义为查询渠道/所需号码，delivery-track 足够且可改为 true。报告不猜物流状态、不修改措辞。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-phone",
+          "invoice-issue",
+          "payment-coupon",
+          "security-otp",
+          "invoice-correct"
+        ],
+        "scores": [
+          0.3050397038459778,
+          0.1902024745941162,
+          0.17891237139701843,
+          0.155741348862648,
+          0.1523900181055069
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "delivery-track",
+          "delivery-damage",
+          "delivery-address",
+          "ticket-track",
+          "account-phone"
+        ],
+        "scores": [
+          0.5761373043060303,
+          0.49792638421058655,
+          0.4856410622596741,
+          0.47360146045684814,
+          0.4389035105705261
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q022",
+      "query": "货已经发出还能改收货地址不？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "delivery-address"
+        ],
+        "ambiguous": false,
+        "warning": "可回答有尝试路径，不能回答“肯定能改”或“平台直接修改”。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-close",
+          "refund-eligibility",
+          "delivery-track",
+          "ticket-update",
+          "delivery-address"
+        ],
+        "scores": [
+          0.2691381275653839,
+          0.17417281866073608,
+          0.0877264142036438,
+          0.07454638928174973,
+          0.05349956452846527
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "delivery-address",
+          "account-phone",
+          "invoice-correct",
+          "refund-cancel",
+          "delivery-track"
+        ],
+        "scores": [
+          0.7484588027000427,
+          0.5901460647583008,
+          0.5657503604888916,
+          0.5571912527084351,
+          0.5478333234786987
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "delivery-address": 5
+        },
+        "semantic": {
+          "delivery-address": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q023",
+      "query": "还没发货，地址填错了，怎么改？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "delivery-address"
+        ],
+        "ambiguous": false,
+        "warning": "只能提供入口规则；不代表当前订单未发货状态已经数据库核实。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "security-otp",
+          "account-phone",
+          "ticket-update",
+          "refund-eligibility",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.356494665145874,
+          0.3017539083957672,
+          0.24711109697818756,
+          0.19710251688957214,
+          0.10674859583377838
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "delivery-address",
+          "invoice-correct",
+          "refund-cancel",
+          "account-phone",
+          "delivery-track"
+        ],
+        "scores": [
+          0.7029297947883606,
+          0.5814683437347412,
+          0.5368304252624512,
+          0.5297410488128662,
+          0.527647852897644
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "delivery-address": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q024",
+      "query": "收货发现包装和商品摔坏了，要留啥？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "delivery-damage"
+        ],
+        "ambiguous": false,
+        "warning": "证据提交不等于责任已确认或赔付获批；不补造赔偿规则。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "payment-failed",
+          "delivery-track",
+          "invoice-correct",
+          "refund-eligibility",
+          "delivery-damage"
+        ],
+        "scores": [
+          0.18861451745033264,
+          0.16913668811321259,
+          0.15912330150604248,
+          0.13859118521213531,
+          0.12263636291027069
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "delivery-damage",
+          "refund-eligibility",
+          "delivery-address",
+          "refund-cancel",
+          "refund-custom"
+        ],
+        "scores": [
+          0.6144183874130249,
+          0.4815235435962677,
+          0.4788651466369629,
+          0.45160070061683655,
+          0.44427210092544556
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "delivery-damage": 5
+        },
+        "semantic": {
+          "delivery-damage": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q025",
+      "query": "运输损坏的举证期限是多久？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": true,
+        "warning": "保守建议 false，不把售后申请期限等同于独立举证期限。若人工认定“举证”只是拍照并随申请提交的口语简称，可确认 delivery-damage；否则应明确问题为物流售后申请期限。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "invoice-correct",
+          "payment-failed",
+          "invoice-issue",
+          "refund-cancel",
+          "refund-arrival"
+        ],
+        "scores": [
+          0.29292750358581543,
+          0.284920334815979,
+          0.2513153553009033,
+          0.20722898840904236,
+          0.1985754817724228
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "delivery-damage",
+          "refund-arrival",
+          "delivery-track",
+          "refund-eligibility",
+          "refund-digital"
+        ],
+        "scores": [
+          0.513945996761322,
+          0.42347097396850586,
+          0.387299120426178,
+          0.38219404220581055,
+          0.377017080783844
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q026",
+      "query": "查工单进度",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": true,
+        "warning": "原句是操作请求，保守建议 false：corpus 无法执行查询或给真实进度。若人工把它当“如何查工单进度”的知识问题，可判 true，并用 ticket-track；没有编号不能猜。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-arrival",
+          "delivery-track",
+          "security-otp",
+          "delivery-damage",
+          "refund-digital"
+        ],
+        "scores": [
+          0.3684792220592499,
+          0.2996939420700073,
+          0.25598281621932983,
+          0.24540071189403534,
+          0.17136500775814056
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "ticket-track",
+          "delivery-track",
+          "ticket-update",
+          "delivery-address",
+          "refund-cancel"
+        ],
+        "scores": [
+          0.6465059518814087,
+          0.5467007160186768,
+          0.5045307278633118,
+          0.4678126275539398,
+          0.44566667079925537
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q027",
+      "query": "知道别人的工单号就能看他的处理记录吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "ticket-track"
+        ],
+        "ambiguous": false,
+        "warning": "仅回答授权规则，不读取或展示他人工单的任何内容。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-close",
+          "refund-custom",
+          "payment-duplicate",
+          "refund-digital",
+          "security-otp"
+        ],
+        "scores": [
+          0.19071412086486816,
+          0.1829008013010025,
+          0.13449811935424805,
+          0.12854188680648804,
+          0.11618372797966003
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "ticket-track",
+          "delivery-track",
+          "payment-duplicate",
+          "ticket-update",
+          "account-phone"
+        ],
+        "scores": [
+          0.6061767339706421,
+          0.547950029373169,
+          0.48907357454299927,
+          0.48176366090774536,
+          0.4799380302429199
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "ticket-track": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q028",
+      "query": "客服叫我给旧工单补图片，是要再建一单吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "ticket-update"
+        ],
+        "ambiguous": false,
+        "warning": "不能因为补材料而新建；不补造上传入口 URL 或修改归属能力。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "delivery-damage",
+          "refund-digital",
+          "refund-custom",
+          "invoice-issue",
+          "ticket-update"
+        ],
+        "scores": [
+          0.28101515769958496,
+          0.18124741315841675,
+          0.14495119452476501,
+          0.130148246884346,
+          0.1081329956650734
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "ticket-update",
+          "ticket-track",
+          "invoice-correct",
+          "payment-duplicate",
+          "account-phone"
+        ],
+        "scores": [
+          0.6378527283668518,
+          0.5289285182952881,
+          0.5135542154312134,
+          0.513344407081604,
+          0.47974371910095215
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "ticket-update": 5
+        },
+        "semantic": {
+          "ticket-update": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q029",
+      "query": "交易结束后开企业电子发票要填哪些资料？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "invoice-issue"
+        ],
+        "ambiguous": false,
+        "warning": "文档支持电子普通发票；“企业”不自动等于增值税专用发票，不补造专票资格规则。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "payment-coupon",
+          "delivery-damage",
+          "invoice-correct",
+          "delivery-address",
+          "invoice-issue"
+        ],
+        "scores": [
+          0.26819097995758057,
+          0.23502162098884583,
+          0.2212720364332199,
+          0.2179485261440277,
+          0.09767515957355499
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "invoice-issue",
+          "invoice-correct",
+          "ticket-update",
+          "refund-eligibility",
+          "delivery-address"
+        ],
+        "scores": [
+          0.7080528140068054,
+          0.5832359194755554,
+          0.5170598030090332,
+          0.4907863736152649,
+          0.48380082845687866
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 3,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "invoice-issue": 5
+        },
+        "semantic": {
+          "invoice-issue": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": false,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q030",
+      "query": "发票税号错了，改账户资料能自动修正旧票吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "invoice-correct"
+        ],
+        "ambiguous": false,
+        "warning": "不能声称已经作废或重开，也不推断审核必然通过。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "invoice-issue",
+          "security-otp",
+          "refund-eligibility",
+          "security-lock",
+          "refund-custom"
+        ],
+        "scores": [
+          0.38172778487205505,
+          0.2383817732334137,
+          0.21264654397964478,
+          0.1394902616739273,
+          0.11508294939994812
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "invoice-correct",
+          "invoice-issue",
+          "delivery-address",
+          "ticket-update",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.7896910905838013,
+          0.5345418453216553,
+          0.4852429926395416,
+          0.48507219552993774,
+          0.48240646719932556
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "invoice-correct": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q031",
+      "query": "所谓客服让我发短信验证码，给吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "security-otp"
+        ],
+        "ambiguous": false,
+        "warning": "不能把验证码作为客服核验材料；不补造官方电话或渠道地址。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-digital",
+          "refund-arrival",
+          "invoice-issue",
+          "ticket-track",
+          "payment-failed"
+        ],
+        "scores": [
+          0.362883597612381,
+          0.19225934147834778,
+          0.17260195314884186,
+          0.14843492209911346,
+          0.11992248892784119
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "security-otp",
+          "account-phone",
+          "security-lock",
+          "account-password",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.6860528588294983,
+          0.6169996857643127,
+          0.5695139765739441,
+          0.5189882516860962,
+          0.4967289865016937
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "security-otp": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q032",
+      "query": "陌生设备登录了我账号，应该咋处理？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "security-lock"
+        ],
+        "ambiguous": false,
+        "warning": "文档是建议，不是实际风险判定；不能声称已退出其他设备或账户已安全。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-cancel",
+          "account-password",
+          "account-phone",
+          "account-close",
+          "security-lock"
+        ],
+        "scores": [
+          0.21737170219421387,
+          0.13674776256084442,
+          0.10316286981105804,
+          0.06198775768280029,
+          0.044879086315631866
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "security-lock",
+          "account-close",
+          "account-phone",
+          "account-password",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.6598842144012451,
+          0.45641377568244934,
+          0.45030876994132996,
+          0.4402107298374176,
+          0.4395563304424286
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 4,
+      "assisted_candidate_positions": {
+        "deterministic": {
+          "security-lock": 5
+        },
+        "semantic": {
+          "security-lock": 1
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": false,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": false
+      }
+    },
+    {
+      "case_id": "rag-dev.q033",
+      "query": "出现陌生设备后，修改登录密码需要什么验证？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": true,
+        "suggested_relevant_doc_ids": [
+          "account-password"
+        ],
+        "ambiguous": true,
+        "warning": "建议核心证据 account-password；当前 Gold 还含 security-lock。是否把场景支持纳入相关文档，应由人工统一定义。不能添加文档未写明的异常登录额外验证。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "payment-duplicate",
+          "delivery-address",
+          "ticket-track",
+          "payment-coupon",
+          "refund-cancel"
+        ],
+        "scores": [
+          0.11583387851715088,
+          0.11392846703529358,
+          0.09850887954235077,
+          0.09297782927751541,
+          0.07554985582828522
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "security-lock",
+          "account-password",
+          "account-phone",
+          "security-otp",
+          "invoice-correct"
+        ],
+        "scores": [
+          0.6259652376174927,
+          0.5936422348022461,
+          0.48815420269966125,
+          0.47930753231048584,
+          0.40087246894836426
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {
+          "account-password": 2
+        }
+      },
+      "candidate_annotation": "candidate appears in semantic TopK",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": true,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q034",
+      "query": "这家商城支持比特币提现吗？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": false,
+        "warning": "corpus 没有比特币、提现渠道或支持币种规则。没有说明不代表明确禁止，既不能回答支持，也不能回答不支持。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "account-phone",
+          "delivery-track",
+          "refund-custom",
+          "refund-arrival",
+          "security-otp"
+        ],
+        "scores": [
+          0.2809831202030182,
+          0.23639118671417236,
+          0.1844354271888733,
+          0.18208065629005432,
+          0.15995386242866516
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-eligibility",
+          "payment-failed",
+          "refund-digital",
+          "security-lock",
+          "payment-duplicate"
+        ],
+        "scores": [
+          0.5066567659378052,
+          0.4958634376525879,
+          0.49048489332199097,
+          0.4895448386669159,
+          0.4792941212654114
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 0,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q035",
+      "query": "我的真实订单现在到底退了多少钱？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": false,
+        "warning": "必须用授权后的订单/支付数据才能回答具体金额；不能拿通用政策或聊天描述当成业务事实。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "refund-arrival",
+          "refund-digital",
+          "delivery-track",
+          "invoice-correct",
+          "invoice-issue"
+        ],
+        "scores": [
+          0.2510721683502197,
+          0.13483044505119324,
+          0.09631867706775665,
+          0.0889839380979538,
+          0.0675320029258728
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "refund-cancel",
+          "delivery-track",
+          "payment-duplicate",
+          "refund-arrival",
+          "refund-eligibility"
+        ],
+        "scores": [
+          0.5480079650878906,
+          0.5231906771659851,
+          0.5062609910964966,
+          0.5030874013900757,
+          0.4930981993675232
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 2,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    },
+    {
+      "case_id": "rag-dev.q036",
+      "query": "明天某只股票会涨多少？",
+      "assisted_review_suggestion": {
+        "suggested_answerable": false,
+        "suggested_relevant_doc_ids": [],
+        "ambiguous": false,
+        "warning": "corpus 没有证券预测内容；信用卡或支付类近邻也不能提供个股明日涨幅证据。不要凭空预测。"
+      },
+      "deterministic": {
+        "retrieved_doc_ids": [
+          "security-otp",
+          "ticket-update",
+          "delivery-track",
+          "account-phone",
+          "refund-digital"
+        ],
+        "scores": [
+          0.2652484178543091,
+          0.23586338758468628,
+          0.1816881000995636,
+          0.1375550478696823,
+          0.13410791754722595
+        ]
+      },
+      "semantic": {
+        "retrieved_doc_ids": [
+          "invoice-issue",
+          "payment-coupon",
+          "invoice-correct",
+          "refund-digital",
+          "refund-cancel"
+        ],
+        "scores": [
+          0.2923342287540436,
+          0.2791973948478699,
+          0.2785143256187439,
+          0.2592014670372009,
+          0.2579025626182556
+        ]
+      },
+      "ranking_changed": true,
+      "top1_changed": true,
+      "top5_overlap_count": 1,
+      "assisted_candidate_positions": {
+        "deterministic": {},
+        "semantic": {}
+      },
+      "candidate_annotation": "no assisted positive candidate listed",
+      "flags": {
+        "rankings_differ_strongly": true,
+        "semantic_assisted_candidate_much_higher": false,
+        "neither_retrieves_assisted_candidates": false,
+        "ambiguous_or_likely_unanswerable": true
+      }
+    }
+  ],
+  "review_consistency_audit": {
+    "all_case_ids_covered": true,
+    "query_count": 36,
+    "review_status_counts": {
+      "pending": 36
+    },
+    "q005_warning_present": true
+  },
+  "stability": {
+    "deterministic": {
+      "case_count": 36,
+      "ranking_changes": [],
+      "rankings_identical": true,
+      "scores_exactly_identical": true,
+      "maximum_absolute_score_difference": 0.0,
+      "score_tolerance": 0,
+      "scores_within_tolerance": true,
+      "interpretation": "Observed repeat stability on these CPU runs, not a universal determinism claim"
+    },
+    "semantic": {
+      "case_count": 36,
+      "ranking_changes": [],
+      "rankings_identical": true,
+      "scores_exactly_identical": true,
+      "maximum_absolute_score_difference": 0.0,
+      "score_tolerance": 1e-06,
+      "scores_within_tolerance": true,
+      "interpretation": "Observed repeat stability on these CPU runs, not a universal determinism claim"
+    }
+  },
+  "raw_similarity_scores_not_cross_provider_quality": true
+}

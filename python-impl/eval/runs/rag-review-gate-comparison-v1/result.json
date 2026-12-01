@@ -1,0 +1,7 @@
+{
+  "status": "pending_prerequisites",
+  "reason": "Gold remains pending human review; real semantic runtime is blocked. Formal A/B not executed.",
+  "metrics": null,
+  "model_quality_metrics": null,
+  "semantic_provider_executed": false
+}

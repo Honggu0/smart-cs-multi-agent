@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "class_name": "SentenceTransformer",
+  "dimension": 1024,
+  "device": "cpu",
+  "shape": [
+    1,
+    1024
+  ],
+  "finite": true,
+  "non_zero": true,
+  "l2_normalized": true,
+  "norms": [
+    1.0000001192092896
+  ],
+  "norm_range": [
+    1.0000001192092896,
+    1.0000001192092896
+  ]
+}

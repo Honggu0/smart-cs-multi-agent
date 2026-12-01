@@ -1,0 +1,43 @@
+{
+  "schema": "ticket_tool_boundary_v1",
+  "created_at": "2026-10-11T12:02:24.392795+00:00",
+  "production_identity": {
+    "method": "sha256_manifest",
+    "aggregate_sha256": "22b738e0dee96a489cd170b60cd76ffc678385cc1cafe45d2cc30188e5bf268a",
+    "files": {
+      ".env.example": "203a552d1cbb98315da0c929ef41330181ee4d45018d93d5b9afa77e19278463",
+      "agents/__init__.py": "9e56d22fe1a798f9931818731a4f2ad03776860dc130b7c18d93d5898a195c9f",
+      "agents/compliance_checker.py": "a5cb3b64f58c55bc501cf259c4551f8ced209f80a73b080d01ad2f45e832a696",
+      "agents/intent_router.py": "d7145edc4bfcca03f1d76a9bcee267bac7ee7275a0e0bb2bf41b512d8128a71a",
+      "agents/knowledge_rag.py": "19adce747117220e17f7c926be64383e9faa72295043f7699e362b236ceabeb8",
+      "agents/supervisor.py": "43674374098360a6dc829bf7f5c5a922962deb421307e51591a00cc2a78b3a8e",
+      "agents/ticket_handler.py": "df36484f5c27d8ba9be832cdf9faad1387e6276382c0f8532ae28fb49e1cdf46",
+      "api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "api/main.py": "01e042d89c3c0c8320a5aaa635035dbbedd0845d3165293b76da6e85f5751891",
+      "Dockerfile": "9047f814a751720301657e36d3c86562bfa944d4bd9609e1074fbe98d569e31a",
+      "frontend/app.js": "39f711fa8cf79b6fbcfda8e19028342d457094c4d0dd70b07b8709bb1182bc65",
+      "frontend/index.html": "98646788fa20ae5ef4c31a5b625781dd81fb6384da02c0bbdc6b5f87dc41518e",
+      "frontend/styles.css": "961c7204ec901fe2f773018c1c5276846ef6df7432fd188fea6da7d571aff642",
+      "mcp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mcp/mcp_server.py": "1443e97cfc848efa67b59d535bd361d9dbb5cc1623b25147cbf3b373d03fd613",
+      "mcp/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory/__init__.py": "5367bee20a18f88c51230b3d09c47c8314bcaf59e4c4a358f427dadd78a5a37b",
+      "memory/context.py": "e0f846f91bc4ba6ab05945ad12858e3fa3297682d1cb165d3aa46a95098a72e0",
+      "memory/embeddings.py": "7225f78d6f70b0312c2259da5e1aa804d27aa4529d7c6c130fb2faa65a7e8c80",
+      "memory/entities.py": "933beca2f1fbbc897a39e2f5f6d849a5187065c7d4f8d12acc9bd7d236aaa7eb",
+      "memory/long_term.py": "8c143b7a65841d8b78bca9d08566afd3821f96d657e334104c7248f9f582f6b3",
+      "memory/short_term.py": "f7ae0d00c0ae4815d2f07d2572779f226b52e8c98fefa0432add58cb789bffd1",
+      "memory/working_memory.py": "1b4d4f001ff49c7c4a6de58d64dcf901e70516b76e3b58191b14b9b84b72f80f",
+      "requirements-embedding.txt": "f3c090784ced60547dd9819d2dca4f379311a8d54ddbddf0b49b22b780a744e2",
+      "requirements.txt": "0614ee23af58f9a8a66990931a4211d80ac1d2788211d8305df0092039316d22",
+      "tracing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tracing/otel_config.py": "7c10a8f0ce22d18292792478a3fb1b717a7cecdaa4484f74e366e92d842572fc"
+    }
+  },
+  "status": "completed",
+  "model_quality_metrics": null,
+  "artifact_sha256": {
+    "result.json": "c321cdb190d8fe403ac1943cc656fbb3ff8017dcc6ae00009ab43716125b0ba4",
+    "source_snapshot.json": "ae2b0be1203d287654d7ed05deb97c13014c2f14c9f44c0e404694b66828569b"
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "contract_id": "supervisor-policy-regression-v1",
+  "baseline_run_id": "intent-router-integration-regression-v2",
+  "baseline_code_sha256": "915a053777e8c88385a9cc7fbf3e616d2c1e5d751a8ed7207faa3ed8240b61f1",
+  "fixture_sha256": "5550a43c411f64767240e2b433c75b1f8a60ae6d9133dbff5ac04ca9bd08d017",
+  "allowed_changed_production_files": [
+    "agents/supervisor.py"
+  ],
+  "expectations": {
+    "ticket.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.update": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.query_missing_id": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.missing_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.unknown_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.valid_create": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.valid_query": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.cross_user_query": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "ticket.llm_exception": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "compliance.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "compliance.empty_json": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "compliance.string_false": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "compliance.high_risk_rule": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "compliance.empty_business_content": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "reranker.negative_index": {
+      "intentional": false,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "reranker.duplicate_index": {
+      "intentional": false,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "reranker.exceeds_top_n": {
+      "intentional": false,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "memory.checkpoint_merge": {
+      "intentional": true,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ],
+        "supervisor_context_has_first_turn": true
+      },
+      "rationale": "Remove exactly the Supervisor classification call; adopt validated suggested_agent with no free override. Historical business, memory storage and component contracts remain; absent Supervisor prompt is an intentional observation change."
+    },
+    "memory.supervisor_history": {
+      "intentional": true,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ],
+        "supervisor_context_has_first_turn": true
+      },
+      "rationale": "Remove exactly the Supervisor classification call; adopt validated suggested_agent with no free override. Historical business, memory storage and component contracts remain; absent Supervisor prompt is an intentional observation change."
+    },
+    "memory.ticket_latest_only": {
+      "intentional": true,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ],
+        "supervisor_context_has_first_turn": true
+      },
+      "rationale": "Remove exactly the Supervisor classification call; adopt validated suggested_agent with no free override. Historical business, memory storage and component contracts remain; absent Supervisor prompt is an intentional observation change."
+    },
+    "memory.rag_latest_only": {
+      "intentional": true,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "knowledge_rag",
+        "llm_call_counts": [
+          5,
+          5
+        ],
+        "supervisor_context_has_first_turn": true
+      },
+      "rationale": "Remove exactly the Supervisor classification call; adopt validated suggested_agent with no free override. Historical business, memory storage and component contracts remain; absent Supervisor prompt is an intentional observation change."
+    },
+    "memory.redis_not_hydrated": {
+      "intentional": true,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ],
+        "supervisor_context_has_first_turn": true
+      },
+      "rationale": "Remove exactly the Supervisor classification call; adopt validated suggested_agent with no free override. Historical business, memory storage and component contracts remain; absent Supervisor prompt is an intentional observation change."
+    },
+    "memory.fallback_no_ttl": {
+      "intentional": false,
+      "expected_after": {
+        "history_count": 1
+      },
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "engineering tests; no live human Gold approval or model quality measurement",
+  "command": ".\\venv\\Scripts\\python.exe -B -m unittest discover -s eval/tests -q",
+  "tests_run": 269,
+  "passed": 268,
+  "skipped": 1,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 60.005,
+  "ruff_check": "passed: eval",
+  "ruff_format_check": "passed: eval/retrieval and eval/tests/test_gold_review_gate.py",
+  "model_quality_metrics": null
+}

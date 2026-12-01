@@ -1,0 +1,101 @@
+{
+  "contract_id": "ticket-fail-closed-v1",
+  "baseline_run_id": "baseline-v1",
+  "baseline_code_sha256": "a2b8e334f6eff639cfbe9ce48e0054df5139cb91e18bff5351c690966316ace2",
+  "fixture_sha256": "5550a43c411f64767240e2b433c75b1f8a60ae6d9133dbff5ac04ca9bd08d017",
+  "allowed_changed_production_files": [
+    "agents/ticket_handler.py"
+  ],
+  "expectations": {
+    "ticket.non_json": {
+      "intentional": true,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "invalid_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Reject malformed output without repair or write."
+    },
+    "ticket.update": {
+      "intentional": true,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "unsupported_action",
+        "llm_call_count": 1,
+        "error_type": null,
+        "seed_status": "created"
+      },
+      "rationale": "Do not implement update or fall through to create."
+    },
+    "ticket.query_missing_id": {
+      "intentional": true,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ],
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Ask for ticket_id without writing."
+    },
+    "ticket.missing_action": {
+      "intentional": true,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "invalid_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Never infer create when action is absent."
+    },
+    "ticket.unknown_action": {
+      "intentional": true,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "unsupported_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Unsupported actions are terminal no-write decisions."
+    },
+    "ticket.valid_create": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve exactly one create and all existing legal fields."
+    },
+    "ticket.valid_query": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve query without new writes."
+    },
+    "ticket.cross_user_query": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1
+      },
+      "rationale": "Cross-user access remains KNOWN_RISK; ownership is out of scope."
+    },
+    "ticket.llm_exception": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": null
+      },
+      "rationale": "Dependency exception still propagates, with zero writes and no typed success fallback."
+    }
+  }
+}

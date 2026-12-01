@@ -1,0 +1,15 @@
+{
+  "signal": "top1_score",
+  "threshold": 0.545205295085907,
+  "sample_count": 18,
+  "answerable_count": 14,
+  "unanswerable_count": 4,
+  "answerable_accept_rate": 1.0,
+  "unanswerable_reject_rate": 0.5,
+  "false_abstention_count": 0,
+  "false_accept_count": 2,
+  "false_abstention_rate": 0.0,
+  "false_acceptance_rate": 0.5,
+  "balanced_accuracy": 0.75,
+  "feasible": true
+}

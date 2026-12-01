@@ -1,0 +1,979 @@
+{
+  "baseline_run_id": "intent-router-main-regression-v1",
+  "contract_id": "intent-router-integration-regression-v2",
+  "baseline_code_sha256": "4761180e99d64e62c9de34269e967447fd8d73114fba8ec9903671dfbfea5dab",
+  "cases": {
+    "ticket.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.update": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.query_missing_id": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.missing_action": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.unknown_action": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.valid_create": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.valid_query": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.cross_user_query": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "ticket.llm_exception": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "compliance.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "compliance.empty_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "compliance.string_false": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "compliance.high_risk_rule": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "compliance.empty_business_content": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "reranker.negative_index": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "reranker.duplicate_index": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "reranker.exceeds_top_n": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "memory.checkpoint_merge": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          4,
+          4
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Original Memory observation fields unchanged; newly captured node order and one extra model call explicitly describe integration."
+    },
+    "memory.supervisor_history": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          4,
+          4
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Original Memory observation fields unchanged; newly captured node order and one extra model call explicitly describe integration."
+    },
+    "memory.ticket_latest_only": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          4,
+          4
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Original Memory observation fields unchanged; newly captured node order and one extra model call explicitly describe integration."
+    },
+    "memory.rag_latest_only": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "knowledge_rag",
+        "llm_call_counts": [
+          6,
+          6
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Original Memory observation fields unchanged; newly captured node order and one extra model call explicitly describe integration."
+    },
+    "memory.redis_not_hydrated": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          4,
+          4
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Original Memory observation fields unchanged; newly captured node order and one extra model call explicitly describe integration."
+    },
+    "memory.fallback_no_ttl": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "history_count": 1
+      },
+      "new_observed": {
+        "history_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen behavior."
+    }
+  }
+}

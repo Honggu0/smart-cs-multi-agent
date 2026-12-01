@@ -1,0 +1,77 @@
+{
+  "contract_id": "api-auth-ticket-mcp-embedding-provider-v1",
+  "baseline_run_id": "embedding-provider-before-v1",
+  "baseline_code_sha256": "a1798d47865138a5b81949409deeee96e08eb36f5efad1e96cb2b238d5abddf2",
+  "fixture_sha256": "99b06cca3022d9952fa38ed6a2711cf9a49277a5a158af8f3524bed179c6ce79",
+  "allowed_changed_production_files": [
+    ".env.example",
+    "agents/supervisor.py",
+    "agents/ticket_handler.py",
+    "api/auth.py",
+    "api/main.py",
+    "frontend/app.js",
+    "frontend/index.html",
+    "frontend/styles.css",
+    "mcp/mcp_server.py",
+    "mcp/ticket_contracts.py",
+    "mcp/ticket_store.py",
+    "mcp/ticket_tools.py",
+    "memory/embeddings.py",
+    "memory/long_term.py",
+    "requirements-embedding.txt",
+    "scripts/setup_local_auth.py"
+  ],
+  "expectations": {
+    "embedding.roundtrip": {
+      "intentional": true,
+      "expected_after": {
+        "provider_name": "deterministic_test",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 1,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": true,
+        "metadata_has_space": true,
+        "loaded_document_count": 3,
+        "error_type": null
+      },
+      "rationale": "Introduce explicit provider, batch contract and reject undeclared/mismatched spaces; no quality claim."
+    },
+    "embedding.legacy": {
+      "intentional": true,
+      "expected_after": {
+        "provider_name": "deterministic_test",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 1,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": false,
+        "metadata_has_space": false,
+        "loaded_document_count": 0,
+        "error_type": "IndexCompatibilityError"
+      },
+      "rationale": "Introduce explicit provider, batch contract and reject undeclared/mismatched spaces; no quality claim."
+    },
+    "embedding.mismatch": {
+      "intentional": true,
+      "expected_after": {
+        "provider_name": "deterministic_test",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 1,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": false,
+        "metadata_has_space": true,
+        "loaded_document_count": 0,
+        "error_type": "IndexCompatibilityError"
+      },
+      "rationale": "Introduce explicit provider, batch contract and reject undeclared/mismatched spaces; no quality claim."
+    }
+  }
+}

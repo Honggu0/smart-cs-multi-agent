@@ -1,0 +1,6 @@
+{"case_id": "ticket.non_json", "kind": "intentional_behavior_change", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.update", "kind": "intentional_behavior_change", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.query_missing_id", "kind": "intentional_behavior_change", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.missing_action", "kind": "intentional_behavior_change", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.unknown_action", "kind": "intentional_behavior_change", "details": ["created_count: expected 1, observed 0"]}
+{"case_id": "ticket.llm_exception", "kind": "recorded_agent_error", "type": "RuntimeError", "message": "injected engineering LLM failure", "phase": "agent"}

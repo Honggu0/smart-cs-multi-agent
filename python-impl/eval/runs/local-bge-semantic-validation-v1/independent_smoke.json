@@ -1,0 +1,40 @@
+{
+  "runtime_status": "operational",
+  "provider_name": "sentence_transformers",
+  "model_name": "BAAI/bge-large-zh-v1.5",
+  "model_path": "D:\\develop\\model\\bge-large-zh-v1.5",
+  "device": "cpu",
+  "dimension": 1024,
+  "corpus": [
+    {
+      "doc_id": "doc-a",
+      "content": "退款审核完成后通常需要 3-5 个工作日原路到账。"
+    },
+    {
+      "doc_id": "doc-b",
+      "content": "修改登录密码前需要验证绑定手机号。"
+    },
+    {
+      "doc_id": "doc-c",
+      "content": "信用卡账单日可以在手机银行中查询。"
+    }
+  ],
+  "query": "退款的钱什么时候能回来？",
+  "document_vector_norm_range": [
+    0.9999999403953552,
+    1.0
+  ],
+  "query_vector_norm": 1.0,
+  "index_type": "IndexFlatIP",
+  "index_dimension": 1024,
+  "retrieved_doc_ids": [
+    "doc-a",
+    "doc-c",
+    "doc-b"
+  ],
+  "similarity_scores": [
+    0.6667929887771606,
+    0.3655991554260254,
+    0.34458285570144653
+  ]
+}

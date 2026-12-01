@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "api.auth.unauthenticated_chat",
+    "http_status": 200,
+    "graph_call_count": 1,
+    "memory_write_count": 2,
+    "memory_read_count": 0,
+    "private_history_visible": false,
+    "graph_user_id": "synthetic-a",
+    "raw_response": {
+      "response": "synthetic-reply",
+      "session_id": "d3986fc3-ee02-4f2f-b327-a91a3d1b018f",
+      "intent": "unknown",
+      "compliance_passed": false,
+      "trace_steps": []
+    },
+    "classification": "KNOWN_RISK"
+  },
+  {
+    "case_id": "api.auth.unauthenticated_history",
+    "http_status": 200,
+    "graph_call_count": 0,
+    "memory_write_count": 0,
+    "memory_read_count": 1,
+    "private_history_visible": true,
+    "graph_user_id": null,
+    "raw_response": {
+      "session_id": "synthetic-legacy-session",
+      "messages": [
+        {
+          "role": "user",
+          "content": "synthetic-private-history"
+        }
+      ]
+    },
+    "classification": "KNOWN_RISK"
+  },
+  {
+    "case_id": "api.auth.spoofed_user",
+    "http_status": 200,
+    "graph_call_count": 1,
+    "memory_write_count": 2,
+    "memory_read_count": 0,
+    "private_history_visible": false,
+    "graph_user_id": "synthetic-a",
+    "raw_response": {
+      "response": "synthetic-reply",
+      "session_id": "b93ba93f-16da-4c7d-89cd-604f8dbe21a7",
+      "intent": "unknown",
+      "compliance_passed": false,
+      "trace_steps": []
+    },
+    "classification": "KNOWN_RISK"
+  },
+  {
+    "case_id": "api.auth.cross_owner_history",
+    "http_status": 200,
+    "graph_call_count": 0,
+    "memory_write_count": 0,
+    "memory_read_count": 1,
+    "private_history_visible": true,
+    "graph_user_id": null,
+    "raw_response": {
+      "session_id": "synthetic-legacy-session",
+      "messages": [
+        {
+          "role": "user",
+          "content": "synthetic-private-history"
+        }
+      ]
+    },
+    "classification": "KNOWN_RISK"
+  }
+]

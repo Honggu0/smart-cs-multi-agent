@@ -1,0 +1,1286 @@
+{
+  "baseline_run_id": "intent-router-component-before-v1",
+  "contract_id": "intent-router-validation-v1",
+  "baseline_code_sha256": "a207244ad01c75f4431ca5e3b05d3f8092d4d3c9597282f42123604e5a085a86",
+  "cases": {
+    "intent.valid_consultation": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_transaction": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_compliance": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_zero": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_one": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_entities": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.valid_unknown": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.non_json": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.0,
+        "entities": {},
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'unknown', observed None",
+        "secondary_intent: expected 'unknown', observed None",
+        "confidence: expected 0.0, observed None",
+        "entities: expected {}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.empty_string": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.0,
+        "entities": {},
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'unknown', observed None",
+        "secondary_intent: expected 'unknown', observed None",
+        "confidence: expected 0.0, observed None",
+        "entities: expected {}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.array": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "AttributeError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "error_type: expected 'AttributeError', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.null": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "AttributeError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "error_type: expected 'AttributeError', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_primary_intent": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'unknown', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_secondary_intent": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'unknown', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_confidence": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.0, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_entities": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {},
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.missing_suggested_agent": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.illegal_primary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "ValueError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "error_type: expected 'ValueError', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.null_primary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "ValueError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "error_type: expected 'ValueError', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.numeric_primary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "ValueError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "error_type: expected 'ValueError', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.blank_secondary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "  ",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected '  ', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.null_secondary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": null,
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.list_secondary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": [],
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected [], observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.numeric_secondary": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": 1,
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 1, observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_high": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 2,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 2, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_negative": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": -0.1,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected -0.1, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_string": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": "0.8",
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected '0.8', observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_null": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": null,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_int_zero": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_int_one": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 1, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_bool": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": true,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected True, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.confidence_nan": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": NaN,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected nan, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.agent_refund_agent": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "refund_agent",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'refund_agent', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.agent_planner": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "planner",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'planner', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.agent_unknown_agent": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "unknown_agent",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'unknown_agent', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_list": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": [],
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected [], observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_string": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": "fixture",
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected 'fixture', observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_null": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": null,
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.entities_nested": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": {
+            "id": "fixture"
+          }
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'order': {'id': 'fixture'}}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.extra_field": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.9, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.duplicate_key": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.5,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [
+        "primary_intent: expected 'consultation', observed None",
+        "secondary_intent: expected 'product_inquiry', observed None",
+        "confidence: expected 0.5, observed None",
+        "entities: expected {'product': 'fixture product'}, observed None",
+        "suggested_agent: expected 'knowledge_rag', observed None"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    },
+    "intent.llm_exception": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Strict invalid decision exposes no route; valid fields and propagated dependency error remain unchanged. Before was measured in this stage, not historical baseline-v1."
+    }
+  }
+}

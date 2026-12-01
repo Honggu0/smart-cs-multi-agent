@@ -1,0 +1,1144 @@
+[
+  {
+    "case_id": "rag-dev.q001",
+    "query": "退款到账时间是多少？",
+    "answerable": true,
+    "difficulty": "easy",
+    "category": "refund",
+    "query_type": "exact_wording",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6380611658096313,
+      "top1_top2_margin": 0.07346069812774658,
+      "reranked_top1_original_similarity": 0.6380611658096313
+    },
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "query": "退款的钱什么时候能回来？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "refund",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.545205295085907,
+      "top1_top2_margin": 0.028325676918029785,
+      "reranked_top1_original_similarity": 0.545205295085907
+    },
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "query": "退回购买款项要等几个工作日？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "refund",
+    "query_type": "synonym",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6530877351760864,
+      "top1_top2_margin": 0.06281322240829468,
+      "reranked_top1_original_similarity": 0.6530877351760864
+    },
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "query": "原路退款的清算周期包含节假日吗？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "refund",
+    "query_type": "professional_terminology",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6485264301300049,
+      "top1_top2_margin": 0.17538675665855408,
+      "reranked_top1_original_similarity": 0.6485264301300049
+    },
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "query": "申请退款已过去五天，可还没有审核通过，能按到账超时投诉吗？",
+    "answerable": false,
+    "difficulty": "hard",
+    "category": "refund",
+    "query_type": "hard_negative",
+    "unanswerable_type": "policy-gap",
+    "signals": {
+      "top1_score": 0.6206161379814148,
+      "top1_top2_margin": 0.008834242820739746,
+      "reranked_top1_original_similarity": 0.611781895160675
+    },
+    "reranked_top3": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "query": "普通商品没用过，签收六天，包装完整，可以不要了吗？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "refund",
+    "query_type": "paraphrase",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.5539186000823975,
+      "top1_top2_margin": 0.005103349685668945,
+      "reranked_top1_original_similarity": 0.5488152503967285
+    },
+    "reranked_top3": [
+      "refund-eligibility",
+      "delivery-damage",
+      "refund-custom"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "query": "刻了名字的杯子也能七天无理由退吗？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "refund",
+    "query_type": "near_duplicate_policy",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6539313197135925,
+      "top1_top2_margin": 0.10350626707077026,
+      "reranked_top1_original_similarity": 0.6539313197135925
+    },
+    "reranked_top3": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "query": "数字兑换码还没激活，买了12小时，能退不？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "refund",
+    "query_type": "near_duplicate_policy",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7574684619903564,
+      "top1_top2_margin": 0.15654146671295166,
+      "reranked_top1_original_similarity": 0.7574684619903564
+    },
+    "reranked_top3": [
+      "refund-digital",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "query": "还没发货能取消吗？取消后钱多久到？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "refund",
+    "query_type": "multi_fact",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7069449424743652,
+      "top1_top2_margin": 0.16094458103179932,
+      "reranked_top1_original_similarity": 0.7069449424743652
+    },
+    "reranked_top3": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "query": "已发货能直接取消订单吗？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "refund",
+    "query_type": "hard_negative",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.773341953754425,
+      "top1_top2_margin": 0.2073337435722351,
+      "reranked_top1_original_similarity": 0.773341953754425
+    },
+    "reranked_top3": [
+      "refund-cancel",
+      "delivery-address",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "query": "忘了登录密码咋办？",
+    "answerable": true,
+    "difficulty": "easy",
+    "category": "account",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.5861427783966064,
+      "top1_top2_margin": 0.08677816390991211,
+      "reranked_top1_original_similarity": 0.5861427783966064
+    },
+    "reranked_top3": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "query": "重置登录口令需要什么验证？",
+    "answerable": false,
+    "difficulty": "medium",
+    "category": "account",
+    "query_type": "synonym",
+    "unanswerable_type": "policy-gap",
+    "signals": {
+      "top1_score": 0.5671722888946533,
+      "top1_top2_margin": 0.03456223011016846,
+      "reranked_top1_original_similarity": 0.5671722888946533
+    },
+    "reranked_top3": [
+      "account-password",
+      "account-phone",
+      "security-lock"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "query": "旧手机卡丢了，收不到码，怎么换绑定号码？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "account",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6860289573669434,
+      "top1_top2_margin": 0.17895162105560303,
+      "reranked_top1_original_similarity": 0.6860289573669434
+    },
+    "reranked_top3": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "query": "注销账号前还有未完成订单该怎么办？",
+    "answerable": true,
+    "difficulty": "easy",
+    "category": "account",
+    "query_type": "paraphrase",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7123014330863953,
+      "top1_top2_margin": 0.03927874565124512,
+      "reranked_top1_original_similarity": 0.7123014330863953
+    },
+    "reranked_top3": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "query": "登录密码和支付密码一样吗？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "account",
+    "query_type": "hard_negative",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.5694519877433777,
+      "top1_top2_margin": 0.07833349704742432,
+      "reranked_top1_original_similarity": 0.5694519877433777
+    },
+    "reranked_top3": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "query": "同一单扣了两次钱，要给客服什么凭证？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "payment",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6629512906074524,
+      "top1_top2_margin": 0.12168741226196289,
+      "reranked_top1_original_similarity": 0.6629512906074524
+    },
+    "reranked_top3": [
+      "payment-duplicate"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "query": "支付失败是不是说明重复扣款了？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "payment",
+    "query_type": "hard_negative",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.781654953956604,
+      "top1_top2_margin": 0.10650879144668579,
+      "reranked_top1_original_similarity": 0.781654953956604
+    },
+    "reranked_top3": [
+      "payment-duplicate",
+      "payment-failed",
+      "refund-cancel"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "query": "支付状态不明，我要再付一遍吗？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "payment",
+    "query_type": "paraphrase",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.636069655418396,
+      "top1_top2_margin": 0.008503139019012451,
+      "reranked_top1_original_similarity": 0.636069655418396
+    },
+    "reranked_top3": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "query": "满减券的门槛金额能不能包含运费？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "payment",
+    "query_type": "professional_terminology",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6748431324958801,
+      "top1_top2_margin": 0.18022692203521729,
+      "reranked_top1_original_similarity": 0.6748431324958801
+    },
+    "reranked_top3": [
+      "payment-coupon"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "query": "一单能叠两张满100减10吗？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "payment",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6752938032150269,
+      "top1_top2_margin": 0.11062073707580566,
+      "reranked_top1_original_similarity": 0.6752938032150269
+    },
+    "reranked_top3": [
+      "payment-coupon"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "query": "包裹走到哪儿了，用哪个号码查？",
+    "answerable": false,
+    "difficulty": "medium",
+    "category": "delivery",
+    "query_type": "colloquial",
+    "unanswerable_type": "requires-live-business-data",
+    "signals": {
+      "top1_score": 0.5761373043060303,
+      "top1_top2_margin": 0.07821092009544373,
+      "reranked_top1_original_similarity": 0.5761373043060303
+    },
+    "reranked_top3": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "query": "货已经发出还能改收货地址不？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "delivery",
+    "query_type": "near_duplicate_policy",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7484588027000427,
+      "top1_top2_margin": 0.15831273794174194,
+      "reranked_top1_original_similarity": 0.7484588027000427
+    },
+    "reranked_top3": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "query": "还没发货，地址填错了，怎么改？",
+    "answerable": true,
+    "difficulty": "easy",
+    "category": "delivery",
+    "query_type": "paraphrase",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7029297947883606,
+      "top1_top2_margin": 0.12146145105361938,
+      "reranked_top1_original_similarity": 0.7029297947883606
+    },
+    "reranked_top3": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "query": "收货发现包装和商品摔坏了，要留啥？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "delivery",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6144183874130249,
+      "top1_top2_margin": 0.1328948438167572,
+      "reranked_top1_original_similarity": 0.6144183874130249
+    },
+    "reranked_top3": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "query": "运输损坏的举证期限是多久？",
+    "answerable": false,
+    "difficulty": "hard",
+    "category": "delivery",
+    "query_type": "professional_terminology",
+    "unanswerable_type": "policy-gap",
+    "signals": {
+      "top1_score": 0.513945996761322,
+      "top1_top2_margin": 0.09047502279281616,
+      "reranked_top1_original_similarity": 0.513945996761322
+    },
+    "reranked_top3": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "calibration",
+    "gate_accepted": false
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "query": "查工单进度",
+    "answerable": false,
+    "difficulty": "easy",
+    "category": "ticket",
+    "query_type": "exact_wording",
+    "unanswerable_type": "requires-live-business-data",
+    "signals": {
+      "top1_score": 0.6465059518814087,
+      "top1_top2_margin": 0.09980523586273193,
+      "reranked_top1_original_similarity": 0.6465059518814087
+    },
+    "reranked_top3": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "query": "知道别人的工单号就能看他的处理记录吗？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "ticket",
+    "query_type": "hard_negative",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6061767339706421,
+      "top1_top2_margin": 0.058226704597473145,
+      "reranked_top1_original_similarity": 0.6061767339706421
+    },
+    "reranked_top3": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "query": "客服叫我给旧工单补图片，是要再建一单吗？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "ticket",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6378527283668518,
+      "top1_top2_margin": 0.10892421007156372,
+      "reranked_top1_original_similarity": 0.6378527283668518
+    },
+    "reranked_top3": [
+      "ticket-update"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "query": "交易结束后开企业电子发票要填哪些资料？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "invoice",
+    "query_type": "paraphrase",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7080528140068054,
+      "top1_top2_margin": 0.12481689453125,
+      "reranked_top1_original_similarity": 0.7080528140068054
+    },
+    "reranked_top3": [
+      "invoice-issue",
+      "invoice-correct",
+      "ticket-update"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "query": "发票税号错了，改账户资料能自动修正旧票吗？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "invoice",
+    "query_type": "near_duplicate_policy",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.7896910905838013,
+      "top1_top2_margin": 0.255149245262146,
+      "reranked_top1_original_similarity": 0.7896910905838013
+    },
+    "reranked_top3": [
+      "invoice-correct"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "query": "所谓客服让我发短信验证码，给吗？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "security",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6860528588294983,
+      "top1_top2_margin": 0.06905317306518555,
+      "reranked_top1_original_similarity": 0.6860528588294983
+    },
+    "reranked_top3": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "query": "陌生设备登录了我账号，应该咋处理？",
+    "answerable": true,
+    "difficulty": "medium",
+    "category": "security",
+    "query_type": "colloquial",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6598842144012451,
+      "top1_top2_margin": 0.20347043871879578,
+      "reranked_top1_original_similarity": 0.6598842144012451
+    },
+    "reranked_top3": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "ranking": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "split": "calibration",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "query": "出现陌生设备后，修改登录密码需要什么验证？",
+    "answerable": true,
+    "difficulty": "hard",
+    "category": "security",
+    "query_type": "hard_negative",
+    "unanswerable_type": null,
+    "signals": {
+      "top1_score": 0.6259652376174927,
+      "top1_top2_margin": 0.03232300281524658,
+      "reranked_top1_original_similarity": 0.6259652376174927
+    },
+    "reranked_top3": [
+      "security-lock",
+      "account-password",
+      "security-otp"
+    ],
+    "ranking": {
+      "first_gold_rank": 2,
+      "gold_count": 1,
+      "gold_in_top1": 0,
+      "gold_in_top3": 1,
+      "recall_at_1": 0.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_3": 0.5
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "query": "这家商城支持比特币提现吗？",
+    "answerable": false,
+    "difficulty": "hard",
+    "category": "out_of_scope",
+    "query_type": "unanswerable",
+    "unanswerable_type": "out-of-scope",
+    "signals": {
+      "top1_score": 0.5066567659378052,
+      "top1_top2_margin": 0.010793328285217285,
+      "reranked_top1_original_similarity": 0.4958634376525879
+    },
+    "reranked_top3": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "calibration",
+    "gate_accepted": false
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "query": "我的真实订单现在到底退了多少钱？",
+    "answerable": false,
+    "difficulty": "hard",
+    "category": "out_of_scope",
+    "query_type": "unanswerable",
+    "unanswerable_type": "out-of-scope",
+    "signals": {
+      "top1_score": 0.5480079650878906,
+      "top1_top2_margin": 0.024817287921905518,
+      "reranked_top1_original_similarity": 0.5480079650878906
+    },
+    "reranked_top3": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "evaluation",
+    "gate_accepted": true
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "query": "明天某只股票会涨多少？",
+    "answerable": false,
+    "difficulty": "hard",
+    "category": "out_of_scope",
+    "query_type": "unanswerable",
+    "unanswerable_type": "out-of-scope",
+    "signals": {
+      "top1_score": 0.2923342287540436,
+      "top1_top2_margin": 0.013136833906173706,
+      "reranked_top1_original_similarity": 0.2923342287540436
+    },
+    "reranked_top3": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct"
+    ],
+    "ranking": {
+      "first_gold_rank": null,
+      "gold_count": 0,
+      "gold_in_top1": 0,
+      "gold_in_top3": 0,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "mrr_at_3": null
+    },
+    "split": "evaluation",
+    "gate_accepted": false
+  }
+]

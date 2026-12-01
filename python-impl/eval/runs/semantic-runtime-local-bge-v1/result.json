@@ -1,0 +1,126 @@
+{
+  "status": "completed",
+  "real_semantic_provider_executed": true,
+  "provider_name": "sentence_transformers",
+  "model_name": "D:\\develop\\model\\bge-large-zh-v1.5",
+  "dimension": 1024,
+  "device": "cpu",
+  "document_count": 3,
+  "batch_count": 1,
+  "query_count": 3,
+  "index_dimension": 1024,
+  "vector_norm_range": [
+    0.9999999403953552,
+    1.0
+  ],
+  "document_vector_norms": [
+    1.0,
+    0.9999999403953552,
+    1.0
+  ],
+  "query_vector_norms": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "retrieved_doc_ids": [
+    [
+      "29de4f076d07",
+      "f4fa1a0bb8e9",
+      "e046ba5b2d33"
+    ],
+    [
+      "e046ba5b2d33",
+      "f4fa1a0bb8e9",
+      "29de4f076d07"
+    ],
+    [
+      "f4fa1a0bb8e9",
+      "e046ba5b2d33",
+      "29de4f076d07"
+    ]
+  ],
+  "results": [
+    {
+      "query": "如何申请退回购买款项？",
+      "results": [
+        {
+          "id": "29de4f076d07",
+          "content": "合成演示政策：退款申请需要提供购买记录。",
+          "source": "toy-refund",
+          "metadata": {},
+          "score": 0.6242002248764038
+        },
+        {
+          "id": "f4fa1a0bb8e9",
+          "content": "合成演示说明：物流进度可以通过订单号查询。",
+          "source": "toy-delivery",
+          "metadata": {},
+          "score": 0.3849446475505829
+        },
+        {
+          "id": "e046ba5b2d33",
+          "content": "合成演示流程：账户注册需要填写联系信息。",
+          "source": "toy-account",
+          "metadata": {},
+          "score": 0.3833126425743103
+        }
+      ]
+    },
+    {
+      "query": "怎样注册账户？",
+      "results": [
+        {
+          "id": "e046ba5b2d33",
+          "content": "合成演示流程：账户注册需要填写联系信息。",
+          "source": "toy-account",
+          "metadata": {},
+          "score": 0.5437999963760376
+        },
+        {
+          "id": "f4fa1a0bb8e9",
+          "content": "合成演示说明：物流进度可以通过订单号查询。",
+          "source": "toy-delivery",
+          "metadata": {},
+          "score": 0.2935345768928528
+        },
+        {
+          "id": "29de4f076d07",
+          "content": "合成演示政策：退款申请需要提供购买记录。",
+          "source": "toy-refund",
+          "metadata": {},
+          "score": 0.25557979941368103
+        }
+      ]
+    },
+    {
+      "query": "包裹送到哪里了？",
+      "results": [
+        {
+          "id": "f4fa1a0bb8e9",
+          "content": "合成演示说明：物流进度可以通过订单号查询。",
+          "source": "toy-delivery",
+          "metadata": {},
+          "score": 0.48879092931747437
+        },
+        {
+          "id": "e046ba5b2d33",
+          "content": "合成演示流程：账户注册需要填写联系信息。",
+          "source": "toy-account",
+          "metadata": {},
+          "score": 0.35203424096107483
+        },
+        {
+          "id": "29de4f076d07",
+          "content": "合成演示政策：退款申请需要提供购买记录。",
+          "source": "toy-refund",
+          "metadata": {},
+          "score": 0.3035799264907837
+        }
+      ]
+    }
+  ],
+  "development_total_ms": 1855.6408000004012,
+  "metrics": null,
+  "model_quality_metrics": null
+}

@@ -1,0 +1,18 @@
+{
+  "fixture_version": "v1",
+  "evaluation_kind": "engineering_failure_characterization",
+  "model": "FakeLLM",
+  "source_identity_method": "sha256_manifest",
+  "checkpoint": "production MemorySaver for graph cases",
+  "redis": "RecordingRedis or forced-unavailable fallback",
+  "retrieval": "StaticRetriever; no quality claim",
+  "network": "blocked",
+  "oracle": "frozen baseline plus separate after-contract",
+  "future_contract": "desired_future_behavior; descriptive only",
+  "model_quality_metrics": null,
+  "real_quality_evaluation": "not implemented",
+  "mode": "engineering",
+  "suite": "all",
+  "external_llm_calls": 0,
+  "comparison_contract_sha256": "65065776601eaf6d54ca16dada7d359f36c8e8be28e4235a30f816e0df4f419a"
+}

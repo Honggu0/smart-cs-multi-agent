@@ -1,0 +1,901 @@
+{
+  "baseline_run_id": "memory-hydration-v1",
+  "contract_id": "session-entities-hydration-regression-v1",
+  "baseline_code_sha256": "884446d179dddaaffc82087f8a1252eb3e03c487d7ec29718211bc6e5cb9048e",
+  "cases": {
+    "hydration.redis_marker": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.current_turn_dedup": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.ticket_followup": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.rag_followup": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "政策主题 HISTORY_MARKER",
+          "topic acknowledged"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "knowledge_rag",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 5
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "政策主题 HISTORY_MARKER",
+          "topic acknowledged"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "knowledge_rag",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 5
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.intent_context": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.cross_session": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.same_user_other_session": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.no_history": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.fallback": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 2,
+        "context_source": "fallback",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 0,
+        "hydrated_message_count": 2,
+        "context_source": "fallback",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.same_text": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 2,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "HISTORY_MARKER",
+          "previous response"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 2,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "HISTORY_MARKER",
+          "previous response"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.checkpoint_duplicate": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 2,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 1,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "工单 T123 HISTORY_MARKER",
+          "收到查询请求"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.bounded": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": true,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "RECENT"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": true,
+        "current_turn_trimmed": true,
+        "recent_contents": [
+          "RECENT"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.zero_budget": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": true,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": true,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.no_receipt_same_text": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 2,
+        "context_truncated": false,
+        "current_turn_trimmed": false,
+        "recent_contents": [
+          "HISTORY_MARKER"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 1,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": true,
+        "intent_prompt_history_visible": true,
+        "business_context_marker_occurrences": 1,
+        "history_marker_occurrences": 2,
+        "context_truncated": false,
+        "current_turn_trimmed": false,
+        "recent_contents": [
+          "HISTORY_MARKER"
+        ],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    },
+    "hydration.stale_context": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "new_observed": {
+        "redis_read_count": 1,
+        "hydrated_message_count": 0,
+        "context_source": "redis",
+        "current_turn_occurrences": 1,
+        "cross_session_leak": false,
+        "business_prompt_history_visible": false,
+        "intent_prompt_history_visible": false,
+        "business_context_marker_occurrences": 0,
+        "history_marker_occurrences": 0,
+        "context_truncated": false,
+        "current_turn_trimmed": true,
+        "recent_contents": [],
+        "node_order": [
+          "hydrate_context",
+          "intent_router",
+          "intent_gate",
+          "supervisor",
+          "ticket_handler",
+          "compliance_check",
+          "synthesize"
+        ],
+        "side_effect_count": 0,
+        "llm_call_count": 3
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve preceding frozen behavior without changing fixtures."
+    }
+  }
+}

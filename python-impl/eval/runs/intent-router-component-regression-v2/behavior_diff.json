@@ -1,0 +1,1105 @@
+{
+  "baseline_run_id": "intent-router-validation-v1",
+  "contract_id": "intent-router-component-regression-v2",
+  "baseline_code_sha256": "4761180e99d64e62c9de34269e967447fd8d73114fba8ec9903671dfbfea5dab",
+  "cases": {
+    "intent.valid_consultation": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.valid_transaction": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.valid_compliance": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.valid_zero": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.valid_one": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.valid_entities": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.valid_unknown": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.empty_string": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.array": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.null": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.missing_primary_intent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.missing_secondary_intent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.missing_confidence": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.missing_entities": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.missing_suggested_agent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.illegal_primary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.null_primary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.numeric_primary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.blank_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.null_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.list_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.numeric_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_high": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_negative": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_string": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_null": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_int_zero": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_int_one": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_bool": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.confidence_nan": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.agent_refund_agent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.agent_planner": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.agent_unknown_agent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.entities_list": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.entities_string": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.entities_null": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.entities_nested": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.extra_field": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.duplicate_key": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    },
+    "intent.llm_exception": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve frozen component fields; only Graph Supervisor file changes."
+    }
+  }
+}

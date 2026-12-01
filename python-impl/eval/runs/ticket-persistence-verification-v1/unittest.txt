@@ -1,0 +1,505 @@
+test_accepted_quality_does_not_hide_rejected_positives (test_abstention.AbstentionTests.test_accepted_quality_does_not_hide_rejected_positives) ... ok
+test_confusion_metrics_and_threshold_equality (test_abstention.AbstentionTests.test_confusion_metrics_and_threshold_equality) ... ok
+test_empty_denominators_and_decision (test_abstention.AbstentionTests.test_empty_denominators_and_decision) ... ok
+test_heldout_poison_cannot_change_calibration_choice (test_abstention.AbstentionTests.test_heldout_poison_cannot_change_calibration_choice) ... ok
+test_live_business_annotation_takes_priority_over_original_category (test_abstention.AbstentionTests.test_live_business_annotation_takes_priority_over_original_category) ... ok
+test_signals_use_original_score_of_reranked_top1 (test_abstention.AbstentionTests.test_signals_use_original_score_of_reranked_top1) ... ok
+test_similarity_overlap_may_force_accept_all (test_abstention.AbstentionTests.test_similarity_overlap_may_force_accept_all) ... ok
+test_split_deterministic_disjoint_stratified_and_order_independent (test_abstention.AbstentionTests.test_split_deterministic_disjoint_stratified_and_order_independent) ... ok
+test_split_freeze_no_overwrite_and_tamper_refusal (test_abstention.AbstentionTests.test_split_freeze_no_overwrite_and_tamper_refusal) ... ok
+test_sweep_includes_accept_all_and_reject_all_and_feasible_choice (test_abstention.AbstentionTests.test_sweep_includes_accept_all_and_reject_all_and_feasible_choice) ... ok
+test_auth_all_sensitive_http_routes_require_token (test_api_auth.APIAuthTests.test_auth_all_sensitive_http_routes_require_token) ... ok
+test_auth_authenticated_raw_tool_endpoint_still_cannot_bypass_ticket_boundary (test_api_auth.APIAuthTests.test_auth_authenticated_raw_tool_endpoint_still_cannot_bypass_ticket_boundary) ... ok
+test_auth_cross_owner_or_unsigned_session_denied_before_read_write_or_graph (test_api_auth.APIAuthTests.test_auth_cross_owner_or_unsigned_session_denied_before_read_write_or_graph) ... ok
+test_auth_health_and_static_page_remain_public (test_api_auth.APIAuthTests.test_auth_health_and_static_page_remain_public) ... Executing <Task pending name='Task-21' coro=<APIAuthTests.test_auth_health_and_static_page_remain_public() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_api_auth.py:339> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.140 seconds
+ok
+test_auth_me_reports_server_identity_not_body_identity (test_api_auth.APIAuthTests.test_auth_me_reports_server_identity_not_body_identity) ... ok
+test_auth_spoofed_body_user_denied_before_rest_or_sse (test_api_auth.APIAuthTests.test_auth_spoofed_body_user_denied_before_rest_or_sse) ... ok
+test_auth_ticket_owner_comes_from_token_in_real_graph (test_api_auth.APIAuthTests.test_auth_ticket_owner_comes_from_token_in_real_graph) ... ok
+test_auth_unknown_or_wrong_scheme_cannot_access (test_api_auth.APIAuthTests.test_auth_unknown_or_wrong_scheme_cannot_access) ... ok
+test_auth_valid_rest_uses_principal_and_same_owner_can_resume (test_api_auth.APIAuthTests.test_auth_valid_rest_uses_principal_and_same_owner_can_resume) ... ok
+test_auth_valid_sse_runs_real_graph_and_saves_owner_history (test_api_auth.APIAuthTests.test_auth_valid_sse_runs_real_graph_and_saves_owner_history) ... ok
+test_auth_config_invalid_or_ambiguous_credentials_rejected (test_api_auth.AuthContractTests.test_auth_config_invalid_or_ambiguous_credentials_rejected) ... ok
+test_auth_missing_or_malformed_config_fails_closed_without_error_payload (test_api_auth.AuthContractTests.test_auth_missing_or_malformed_config_fails_closed_without_error_payload) ... ok
+test_auth_provisioning_is_exclusive_and_stores_only_token_digests_in_server_config (test_api_auth.AuthContractTests.test_auth_provisioning_is_exclusive_and_stores_only_token_digests_in_server_config) ... ok
+test_auth_session_binding_tamper_and_rotation (test_api_auth.AuthContractTests.test_auth_session_binding_tamper_and_rotation) ... ok
+test_auth_tokens_are_bound_to_unique_principals (test_api_auth.AuthContractTests.test_auth_tokens_are_bound_to_unique_principals) ... ok
+test_eval_comparison_run_exit_status_matches_regression_counts (test_behavior_diff.BehaviorDiffTests.test_eval_comparison_run_exit_status_matches_regression_counts) ... Executing <Task pending name='Task-126' coro=<BehaviorDiffTests.test_eval_comparison_run_exit_status_matches_regression_counts() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_behavior_diff.py:85> wait_for=<Task pending name='Task-130' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 1.172 seconds
+Executing <Task pending name='Task-126' coro=<BehaviorDiffTests.test_eval_comparison_run_exit_status_matches_regression_counts() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_behavior_diff.py:85> wait_for=<Task pending name='Task-204' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.109 seconds
+Executing <Task finished name='Task-126' coro=<BehaviorDiffTests.test_eval_comparison_run_exit_status_matches_regression_counts() done, defined at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_behavior_diff.py:83> result=None created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 1.797 seconds
+ok
+test_eval_contract_accepts_only_declared_intentional_changes (test_behavior_diff.BehaviorDiffTests.test_eval_contract_accepts_only_declared_intentional_changes) ... Executing <Task pending name='Task-501' coro=<BehaviorDiffTests.test_eval_contract_accepts_only_declared_intentional_changes() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_behavior_diff.py:25> wait_for=<Task pending name='Task-505' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.156 seconds
+ok
+test_eval_declared_case_still_detects_wrong_status_retry_and_extra_writes (test_behavior_diff.BehaviorDiffTests.test_eval_declared_case_still_detects_wrong_status_retry_and_extra_writes) ... ok
+test_eval_reference_field_regression_and_framework_exception_are_not_allowed (test_behavior_diff.BehaviorDiffTests.test_eval_reference_field_regression_and_framework_exception_are_not_allowed) ... ok
+test_compliance_empty_business_content (test_characterization.CurrentBehaviorTests.test_compliance_empty_business_content)
+compliance.empty_business_content [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_compliance_empty_json (test_characterization.CurrentBehaviorTests.test_compliance_empty_json)
+compliance.empty_json [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_compliance_high_risk_rule (test_characterization.CurrentBehaviorTests.test_compliance_high_risk_rule)
+compliance.high_risk_rule [REFERENCE_BEHAVIOR]: freeze current, not future behavior ... ok
+test_compliance_non_json (test_characterization.CurrentBehaviorTests.test_compliance_non_json)
+compliance.non_json [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_compliance_string_false (test_characterization.CurrentBehaviorTests.test_compliance_string_false)
+compliance.string_false [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_memory_checkpoint_merge (test_characterization.CurrentBehaviorTests.test_memory_checkpoint_merge)
+memory.checkpoint_merge [REFERENCE_BEHAVIOR]: freeze current, not future behavior ... Executing <Task pending name='Task-911' coro=<test_for.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_characterization.py:18> wait_for=<Task pending name='Task-915' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.110 seconds
+ok
+test_memory_fallback_no_ttl (test_characterization.CurrentBehaviorTests.test_memory_fallback_no_ttl)
+memory.fallback_no_ttl [KNOWN_RISK]: freeze current, not future behavior ... ok
+test_memory_rag_latest_only (test_characterization.CurrentBehaviorTests.test_memory_rag_latest_only)
+memory.rag_latest_only [KNOWN_RISK]: freeze current, not future behavior ... ok
+test_memory_redis_not_hydrated (test_characterization.CurrentBehaviorTests.test_memory_redis_not_hydrated)
+memory.redis_not_hydrated [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_memory_supervisor_history (test_characterization.CurrentBehaviorTests.test_memory_supervisor_history)
+memory.supervisor_history [REFERENCE_BEHAVIOR]: freeze current, not future behavior ... ok
+test_memory_ticket_latest_only (test_characterization.CurrentBehaviorTests.test_memory_ticket_latest_only)
+memory.ticket_latest_only [KNOWN_RISK]: freeze current, not future behavior ... ok
+test_reranker_duplicate_index (test_characterization.CurrentBehaviorTests.test_reranker_duplicate_index)
+reranker.duplicate_index [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_reranker_exceeds_top_n (test_characterization.CurrentBehaviorTests.test_reranker_exceeds_top_n)
+reranker.exceeds_top_n [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_reranker_negative_index (test_characterization.CurrentBehaviorTests.test_reranker_negative_index)
+reranker.negative_index [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_ticket_cross_user_query (test_characterization.CurrentBehaviorTests.test_ticket_cross_user_query)
+ticket.cross_user_query [KNOWN_RISK]: freeze current, not future behavior ... ok
+test_ticket_llm_exception (test_characterization.CurrentBehaviorTests.test_ticket_llm_exception)
+ticket.llm_exception [REFERENCE_BEHAVIOR]: freeze current, not future behavior ... ok
+test_ticket_missing_action (test_characterization.CurrentBehaviorTests.test_ticket_missing_action)
+ticket.missing_action [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_ticket_non_json (test_characterization.CurrentBehaviorTests.test_ticket_non_json)
+ticket.non_json [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_ticket_query_missing_id (test_characterization.CurrentBehaviorTests.test_ticket_query_missing_id)
+ticket.query_missing_id [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_ticket_unknown_action (test_characterization.CurrentBehaviorTests.test_ticket_unknown_action)
+ticket.unknown_action [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_ticket_update (test_characterization.CurrentBehaviorTests.test_ticket_update)
+ticket.update [KNOWN_BUG]: freeze current, not future behavior ... ok
+test_ticket_valid_create (test_characterization.CurrentBehaviorTests.test_ticket_valid_create)
+ticket.valid_create [REFERENCE_BEHAVIOR]: freeze current, not future behavior ... ok
+test_ticket_valid_query (test_characterization.CurrentBehaviorTests.test_ticket_valid_query)
+ticket.valid_query [REFERENCE_BEHAVIOR]: freeze current, not future behavior ... ok
+test_compliance_contract_dependency_errors_propagate_without_retry (test_compliance_validation.DecisionTests.test_compliance_contract_dependency_errors_propagate_without_retry) ... ok
+test_compliance_contract_empty_content_never_means_success_or_calls_llm (test_compliance_validation.DecisionTests.test_compliance_contract_empty_content_never_means_success_or_calls_llm) ... ok
+test_compliance_contract_graph_cannot_release_invalid_decision_content (test_compliance_validation.DecisionTests.test_compliance_contract_graph_cannot_release_invalid_decision_content) ... ok
+test_compliance_contract_hard_rules_short_circuit_semantic_review (test_compliance_validation.DecisionTests.test_compliance_contract_hard_rules_short_circuit_semantic_review) ... ok
+test_compliance_contract_result_cannot_encode_successful_failure (test_compliance_validation.DecisionTests.test_compliance_contract_result_cannot_encode_successful_failure) ... ok
+test_compliance_contract_valid_decisions_retain_explicit_bool (test_compliance_validation.DecisionTests.test_compliance_contract_valid_decisions_retain_explicit_bool) ... ok
+test_compliance_schema_array (test_compliance_validation.DecisionTests.test_compliance_schema_array)
+compliance.schema.array: invalid decision must never authorize content release ... ok
+test_compliance_schema_duplicate_passed (test_compliance_validation.DecisionTests.test_compliance_schema_duplicate_passed)
+compliance.schema.duplicate_passed: invalid decision must never authorize content release ... ok
+test_compliance_schema_empty_json (test_compliance_validation.DecisionTests.test_compliance_schema_empty_json)
+compliance.schema.empty_json: invalid decision must never authorize content release ... ok
+test_compliance_schema_extra_field (test_compliance_validation.DecisionTests.test_compliance_schema_extra_field)
+compliance.schema.extra_field: invalid decision must never authorize content release ... ok
+test_compliance_schema_extra_violation_field (test_compliance_validation.DecisionTests.test_compliance_schema_extra_violation_field)
+compliance.schema.extra_violation_field: invalid decision must never authorize content release ... ok
+test_compliance_schema_incomplete_violation (test_compliance_validation.DecisionTests.test_compliance_schema_incomplete_violation)
+compliance.schema.incomplete_violation: invalid decision must never authorize content release ... ok
+test_compliance_schema_integer_one (test_compliance_validation.DecisionTests.test_compliance_schema_integer_one)
+compliance.schema.integer_one: invalid decision must never authorize content release ... ok
+test_compliance_schema_integer_zero (test_compliance_validation.DecisionTests.test_compliance_schema_integer_zero)
+compliance.schema.integer_zero: invalid decision must never authorize content release ... ok
+test_compliance_schema_missing_passed (test_compliance_validation.DecisionTests.test_compliance_schema_missing_passed)
+compliance.schema.missing_passed: invalid decision must never authorize content release ... ok
+test_compliance_schema_missing_risk (test_compliance_validation.DecisionTests.test_compliance_schema_missing_risk)
+compliance.schema.missing_risk: invalid decision must never authorize content release ... ok
+test_compliance_schema_missing_violations (test_compliance_validation.DecisionTests.test_compliance_schema_missing_violations)
+compliance.schema.missing_violations: invalid decision must never authorize content release ... ok
+test_compliance_schema_non_json (test_compliance_validation.DecisionTests.test_compliance_schema_non_json)
+compliance.schema.non_json: invalid decision must never authorize content release ... ok
+test_compliance_schema_null (test_compliance_validation.DecisionTests.test_compliance_schema_null)
+compliance.schema.null: invalid decision must never authorize content release ... ok
+test_compliance_schema_null_passed (test_compliance_validation.DecisionTests.test_compliance_schema_null_passed)
+compliance.schema.null_passed: invalid decision must never authorize content release ... ok
+test_compliance_schema_null_risk (test_compliance_validation.DecisionTests.test_compliance_schema_null_risk)
+compliance.schema.null_risk: invalid decision must never authorize content release ... ok
+test_compliance_schema_numeric_suggestion (test_compliance_validation.DecisionTests.test_compliance_schema_numeric_suggestion)
+compliance.schema.numeric_suggestion: invalid decision must never authorize content release ... ok
+test_compliance_schema_numeric_violation (test_compliance_validation.DecisionTests.test_compliance_schema_numeric_violation)
+compliance.schema.numeric_violation: invalid decision must never authorize content release ... ok
+test_compliance_schema_object_violations (test_compliance_validation.DecisionTests.test_compliance_schema_object_violations)
+compliance.schema.object_violations: invalid decision must never authorize content release ... ok
+test_compliance_schema_string_false (test_compliance_validation.DecisionTests.test_compliance_schema_string_false)
+compliance.schema.string_false: invalid decision must never authorize content release ... ok
+test_compliance_schema_string_true (test_compliance_validation.DecisionTests.test_compliance_schema_string_true)
+compliance.schema.string_true: invalid decision must never authorize content release ... ok
+test_compliance_schema_string_violations (test_compliance_validation.DecisionTests.test_compliance_schema_string_violations)
+compliance.schema.string_violations: invalid decision must never authorize content release ... ok
+test_compliance_schema_unknown_risk (test_compliance_validation.DecisionTests.test_compliance_schema_unknown_risk)
+compliance.schema.unknown_risk: invalid decision must never authorize content release ... ok
+test_embedding_legacy (test_embedding_provider.EmbeddingEngineeringTests.test_embedding_legacy)
+embedding.legacy ... ok
+test_embedding_mismatch (test_embedding_provider.EmbeddingEngineeringTests.test_embedding_mismatch)
+embedding.mismatch ... ok
+test_embedding_roundtrip (test_embedding_provider.EmbeddingEngineeringTests.test_embedding_roundtrip)
+embedding.roundtrip ... ok
+test_embedding_active_provider_mutation_rejected (test_embedding_provider.EmbeddingTests.test_embedding_active_provider_mutation_rejected) ... ok
+test_embedding_batch_and_query_boundaries (test_embedding_provider.EmbeddingTests.test_embedding_batch_and_query_boundaries) ... ok
+test_embedding_configuration_explicit_test_and_no_silent_fallback (test_embedding_provider.EmbeddingTests.test_embedding_configuration_explicit_test_and_no_silent_fallback) ... ok
+test_embedding_corrupt_missing_and_inconsistent_index_rejected (test_embedding_provider.EmbeddingTests.test_embedding_corrupt_missing_and_inconsistent_index_rejected) ... ok
+test_embedding_declared_dimension_validated (test_embedding_provider.EmbeddingTests.test_embedding_declared_dimension_validated) ... ok
+test_embedding_dependency_error_propagates_without_document_mutation (test_embedding_provider.EmbeddingTests.test_embedding_dependency_error_propagates_without_document_mutation) ... ok
+test_embedding_invalid_batch_never_mutates_index_or_documents (test_embedding_provider.EmbeddingTests.test_embedding_invalid_batch_never_mutates_index_or_documents) ... ok
+test_embedding_invalid_query_never_reaches_faiss (test_embedding_provider.EmbeddingTests.test_embedding_invalid_query_never_reaches_faiss) ... ok
+test_embedding_keyword_fallback_and_empty_index_unchanged (test_embedding_provider.EmbeddingTests.test_embedding_keyword_fallback_and_empty_index_unchanged) ... ok
+test_embedding_knowledge_chunks_are_one_batch (test_embedding_provider.EmbeddingTests.test_embedding_knowledge_chunks_are_one_batch) ... ok
+test_embedding_live_local_semantic_smoke (test_embedding_provider.EmbeddingTests.test_embedding_live_local_semantic_smoke) ... skipped 'Opt-in local model smoke; no default download/model dependency'
+test_embedding_model_constructor_failure_propagates (test_embedding_provider.EmbeddingTests.test_embedding_model_constructor_failure_propagates) ... ok
+test_embedding_norm_is_enforced_even_for_large_unnormalized_vectors (test_embedding_provider.EmbeddingTests.test_embedding_norm_is_enforced_even_for_large_unnormalized_vectors) ... ok
+test_embedding_persistence_compatibility_fields_and_legacy_rejection (test_embedding_provider.EmbeddingTests.test_embedding_persistence_compatibility_fields_and_legacy_rejection) ... ok
+test_embedding_real_sdk_adapter_contract_without_model_download (test_embedding_provider.EmbeddingTests.test_embedding_real_sdk_adapter_contract_without_model_download) ... ok
+test_embedding_rebuild_requires_explicit_source_reingestion (test_embedding_provider.EmbeddingTests.test_embedding_rebuild_requires_explicit_source_reingestion) ... ok
+test_embedding_test_provider_contract_and_rng_isolation (test_embedding_provider.EmbeddingTests.test_embedding_test_provider_contract_and_rng_isolation) ... ok
+test_review_checklist_false_note_blank_and_unknown_gold_refuse_freeze (test_gold_review_gate.GoldReviewGateTests.test_review_checklist_false_note_blank_and_unknown_gold_refuse_freeze) ... ok
+test_review_freeze_uses_only_explicit_human_fields_and_is_immutable (test_gold_review_gate.GoldReviewGateTests.test_review_freeze_uses_only_explicit_human_fields_and_is_immutable) ... ok
+test_review_packet_is_pending_and_q005_focused_without_gold_changes (test_gold_review_gate.GoldReviewGateTests.test_review_packet_is_pending_and_q005_focused_without_gold_changes) ... ok
+test_review_pending_query_blocks_even_with_updated_matching_hashes (test_gold_review_gate.GoldReviewGateTests.test_review_pending_query_blocks_even_with_updated_matching_hashes) ... ok
+test_review_pending_rejected_and_missing_rows_refuse_freeze (test_gold_review_gate.GoldReviewGateTests.test_review_pending_rejected_and_missing_rows_refuse_freeze) ... ok
+test_review_record_mutation_and_pending_rows_block_scoring (test_gold_review_gate.GoldReviewGateTests.test_review_record_mutation_and_pending_rows_block_scoring) ... ok
+test_review_runtime_blocked_evidence_cannot_qualify (test_gold_review_gate.GoldReviewGateTests.test_review_runtime_blocked_evidence_cannot_qualify) ... ok
+test_review_summary_receipt_cannot_bypass_candidate_manifest (test_gold_review_gate.GoldReviewGateTests.test_review_summary_receipt_cannot_bypass_candidate_manifest) ... ok
+test_eval_case_ids_unique_and_classifications_explicit (test_harness.ContractTests.test_eval_case_ids_unique_and_classifications_explicit) ... ok
+test_eval_empty_and_duplicate_dataset_rejected (test_harness.ContractTests.test_eval_empty_and_duplicate_dataset_rejected) ... ok
+test_eval_environment_excludes_secrets (test_harness.ContractTests.test_eval_environment_excludes_secrets) ... ok
+test_eval_metrics_preserve_json_types (test_harness.ContractTests.test_eval_metrics_preserve_json_types) ... ok
+test_eval_network_guard_blocks_and_restores (test_harness.ContractTests.test_eval_network_guard_blocks_and_restores) ... ok
+test_eval_quality_mode_explicitly_unavailable (test_harness.ContractTests.test_eval_quality_mode_explicitly_unavailable) ... usage: eval.run [-h] [--run-id RUN_ID] [--mode {engineering,quality}]
+                [--suite {ticket,compliance,reranker,memory,intent,integration,policy,hydration,entities,embedding}]
+                [--fixture FIXTURE] [--verify VERIFY]
+                [--comparison-contract COMPARISON_CONTRACT]
+eval.run: error: Real model quality evaluation is not implemented; no quality metrics available
+ok
+test_eval_schema_rejects_quality_fixture_or_unknown_classification (test_harness.ContractTests.test_eval_schema_rejects_quality_fixture_or_unknown_classification) ... ok
+test_eval_drift_and_harness_errors_retained_without_secret_text (test_harness.ExecutionTests.test_eval_drift_and_harness_errors_retained_without_secret_text) ... Executing <Task finished name='Task-1545' coro=<ExecutionTests.test_eval_drift_and_harness_errors_retained_without_secret_text() done, defined at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_harness.py:144> result=None created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 1.344 seconds
+ok
+test_eval_fake_llm_records_and_rejects_script_mismatch (test_harness.ExecutionTests.test_eval_fake_llm_records_and_rejects_script_mismatch) ... ok
+test_eval_invalid_run_id_and_partial_baseline_rejected (test_harness.ExecutionTests.test_eval_invalid_run_id_and_partial_baseline_rejected) ... ok
+test_eval_reserved_incomplete_directory_cannot_be_reused (test_harness.ExecutionTests.test_eval_reserved_incomplete_directory_cannot_be_reused) ... Executing <Task finished name='Task-1560' coro=<ExecutionTests.test_eval_reserved_incomplete_directory_cannot_be_reused() done, defined at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_harness.py:138> result=None created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.407 seconds
+ok
+test_eval_run_immutable_manifest_integrity_and_repeatability (test_harness.ExecutionTests.test_eval_run_immutable_manifest_integrity_and_repeatability) ... Executing <Task finished name='Task-1565' coro=<ExecutionTests.test_eval_run_immutable_manifest_integrity_and_repeatability() done, defined at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_harness.py:102> result=None created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 2.688 seconds
+ok
+test_api_invalid_intent_returns_clarification_without_response_schema_error (test_intent_api_integration.IntentAPIIntegrationTests.test_api_invalid_intent_returns_clarification_without_response_schema_error) ... ok
+test_api_invalid_intent_stream_reports_actual_nodes_and_successful_delivery (test_intent_api_integration.IntentAPIIntegrationTests.test_api_invalid_intent_stream_reports_actual_nodes_and_successful_delivery) ... ok
+test_api_valid_route_preserves_legacy_response_field (test_intent_api_integration.IntentAPIIntegrationTests.test_api_valid_route_preserves_legacy_response_field) ... ok
+test_integration_intent_dependency_error_propagates_without_business_or_retry (test_intent_integration.IntegrationTests.test_integration_intent_dependency_error_propagates_without_business_or_retry) ... ok
+test_integration_invalid_intent (test_intent_integration.IntegrationTests.test_integration_invalid_intent)
+integration.invalid_intent: frozen old Graph versus integrated Graph execution ... ok
+test_integration_invalid_schema_cases_never_call_supervisor_or_business (test_intent_integration.IntegrationTests.test_integration_invalid_schema_cases_never_call_supervisor_or_business) ... Executing <Task pending name='Task-1669' coro=<IntegrationTests.test_integration_invalid_schema_cases_never_call_supervisor_or_business() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:81> wait_for=<Task pending name='Task-1742' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.156 seconds
+Executing <Task pending name='Task-1669' coro=<IntegrationTests.test_integration_invalid_schema_cases_never_call_supervisor_or_business() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:81> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:898, Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:427> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.188 seconds
+Executing <Task pending name='Task-1669' coro=<IntegrationTests.test_integration_invalid_schema_cases_never_call_supervisor_or_business() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:81> wait_for=<Task pending name='Task-1766' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.156 seconds
+Executing <Task pending name='Task-1669' coro=<IntegrationTests.test_integration_invalid_schema_cases_never_call_supervisor_or_business() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:81> wait_for=<Task pending name='Task-1802' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_integration_invalid_supervisor (test_intent_integration.IntegrationTests.test_integration_invalid_supervisor)
+integration.invalid_supervisor: frozen old Graph versus integrated Graph execution ... ok
+test_integration_missing_or_malformed_state_cannot_bypass_gate (test_intent_integration.IntegrationTests.test_integration_missing_or_malformed_state_cannot_bypass_gate) ... ok
+test_integration_one_confidence (test_intent_integration.IntegrationTests.test_integration_one_confidence)
+integration.one_confidence: frozen old Graph versus integrated Graph execution ... ok
+test_integration_partial_second_turn_clears_checkpoint_route_and_business_results (test_intent_integration.IntegrationTests.test_integration_partial_second_turn_clears_checkpoint_route_and_business_results) ... ok
+test_integration_stale_previous_route (test_intent_integration.IntegrationTests.test_integration_stale_previous_route)
+integration.stale_previous_route: frozen old Graph versus integrated Graph execution ... ok
+test_integration_supervisor_override (test_intent_integration.IntegrationTests.test_integration_supervisor_override)
+integration.supervisor_override: frozen old Graph versus integrated Graph execution ... ok
+test_integration_supervisor_policy_uses_validated_route_without_llm_override (test_intent_integration.IntegrationTests.test_integration_supervisor_policy_uses_validated_route_without_llm_override) ... ok
+test_integration_valid_compliance (test_intent_integration.IntegrationTests.test_integration_valid_compliance)
+integration.valid_compliance: frozen old Graph versus integrated Graph execution ... Executing <Task pending name='Task-2336' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:202> wait_for=<Task pending name='Task-2340' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.110 seconds
+ok
+test_integration_valid_knowledge (test_intent_integration.IntegrationTests.test_integration_valid_knowledge)
+integration.valid_knowledge: frozen old Graph versus integrated Graph execution ... Executing <Task pending name='Task-2374' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:202> wait_for=<Task pending name='Task-2378' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_integration_valid_ticket (test_intent_integration.IntegrationTests.test_integration_valid_ticket)
+integration.valid_ticket: frozen old Graph versus integrated Graph execution ... ok
+test_integration_zero_confidence (test_intent_integration.IntegrationTests.test_integration_zero_confidence)
+integration.zero_confidence: frozen old Graph versus integrated Graph execution ... Executing <Task pending name='Task-2458' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_intent_integration.py:202> wait_for=<Task pending name='Task-2462' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_intent_agent_planner (test_intent_validation.IntentTests.test_intent_agent_planner)
+intent.agent_planner: measured component before versus strict decision after ... ok
+test_intent_agent_refund_agent (test_intent_validation.IntentTests.test_intent_agent_refund_agent)
+intent.agent_refund_agent: measured component before versus strict decision after ... ok
+test_intent_agent_unknown_agent (test_intent_validation.IntentTests.test_intent_agent_unknown_agent)
+intent.agent_unknown_agent: measured component before versus strict decision after ... ok
+test_intent_array (test_intent_validation.IntentTests.test_intent_array)
+intent.array: measured component before versus strict decision after ... ok
+test_intent_blank_secondary (test_intent_validation.IntentTests.test_intent_blank_secondary)
+intent.blank_secondary: measured component before versus strict decision after ... ok
+test_intent_confidence_bool (test_intent_validation.IntentTests.test_intent_confidence_bool)
+intent.confidence_bool: measured component before versus strict decision after ... ok
+test_intent_confidence_high (test_intent_validation.IntentTests.test_intent_confidence_high)
+intent.confidence_high: measured component before versus strict decision after ... ok
+test_intent_confidence_int_one (test_intent_validation.IntentTests.test_intent_confidence_int_one)
+intent.confidence_int_one: measured component before versus strict decision after ... ok
+test_intent_confidence_int_zero (test_intent_validation.IntentTests.test_intent_confidence_int_zero)
+intent.confidence_int_zero: measured component before versus strict decision after ... ok
+test_intent_confidence_nan (test_intent_validation.IntentTests.test_intent_confidence_nan)
+intent.confidence_nan: measured component before versus strict decision after ... ok
+test_intent_confidence_negative (test_intent_validation.IntentTests.test_intent_confidence_negative)
+intent.confidence_negative: measured component before versus strict decision after ... ok
+test_intent_confidence_null (test_intent_validation.IntentTests.test_intent_confidence_null)
+intent.confidence_null: measured component before versus strict decision after ... ok
+test_intent_confidence_string (test_intent_validation.IntentTests.test_intent_confidence_string)
+intent.confidence_string: measured component before versus strict decision after ... ok
+test_intent_contract_dependency_error_propagates_without_retry (test_intent_validation.IntentTests.test_intent_contract_dependency_error_propagates_without_retry) ... ok
+test_intent_contract_frozen_nan_case_compares_content_but_rejects_field_drift (test_intent_validation.IntentTests.test_intent_contract_frozen_nan_case_compares_content_but_rejects_field_drift) ... ok
+test_intent_contract_invalid_output_clears_stale_route_without_echoing_input (test_intent_validation.IntentTests.test_intent_contract_invalid_output_clears_stale_route_without_echoing_input) ... ok
+test_intent_contract_model_rejects_incoherent_result_and_complex_entities (test_intent_validation.IntentTests.test_intent_contract_model_rejects_incoherent_result_and_complex_entities) ... ok
+test_intent_contract_router_is_now_registered_in_real_graph (test_intent_validation.IntentTests.test_intent_contract_router_is_now_registered_in_real_graph) ... ok
+test_intent_duplicate_key (test_intent_validation.IntentTests.test_intent_duplicate_key)
+intent.duplicate_key: measured component before versus strict decision after ... ok
+test_intent_empty_string (test_intent_validation.IntentTests.test_intent_empty_string)
+intent.empty_string: measured component before versus strict decision after ... ok
+test_intent_entities_list (test_intent_validation.IntentTests.test_intent_entities_list)
+intent.entities_list: measured component before versus strict decision after ... ok
+test_intent_entities_nested (test_intent_validation.IntentTests.test_intent_entities_nested)
+intent.entities_nested: measured component before versus strict decision after ... ok
+test_intent_entities_null (test_intent_validation.IntentTests.test_intent_entities_null)
+intent.entities_null: measured component before versus strict decision after ... ok
+test_intent_entities_string (test_intent_validation.IntentTests.test_intent_entities_string)
+intent.entities_string: measured component before versus strict decision after ... ok
+test_intent_extra_field (test_intent_validation.IntentTests.test_intent_extra_field)
+intent.extra_field: measured component before versus strict decision after ... ok
+test_intent_illegal_primary (test_intent_validation.IntentTests.test_intent_illegal_primary)
+intent.illegal_primary: measured component before versus strict decision after ... ok
+test_intent_list_secondary (test_intent_validation.IntentTests.test_intent_list_secondary)
+intent.list_secondary: measured component before versus strict decision after ... ok
+test_intent_llm_exception (test_intent_validation.IntentTests.test_intent_llm_exception)
+intent.llm_exception: measured component before versus strict decision after ... ok
+test_intent_missing_confidence (test_intent_validation.IntentTests.test_intent_missing_confidence)
+intent.missing_confidence: measured component before versus strict decision after ... ok
+test_intent_missing_entities (test_intent_validation.IntentTests.test_intent_missing_entities)
+intent.missing_entities: measured component before versus strict decision after ... ok
+test_intent_missing_primary_intent (test_intent_validation.IntentTests.test_intent_missing_primary_intent)
+intent.missing_primary_intent: measured component before versus strict decision after ... ok
+test_intent_missing_secondary_intent (test_intent_validation.IntentTests.test_intent_missing_secondary_intent)
+intent.missing_secondary_intent: measured component before versus strict decision after ... ok
+test_intent_missing_suggested_agent (test_intent_validation.IntentTests.test_intent_missing_suggested_agent)
+intent.missing_suggested_agent: measured component before versus strict decision after ... ok
+test_intent_non_json (test_intent_validation.IntentTests.test_intent_non_json)
+intent.non_json: measured component before versus strict decision after ... ok
+test_intent_null (test_intent_validation.IntentTests.test_intent_null)
+intent.null: measured component before versus strict decision after ... ok
+test_intent_null_primary (test_intent_validation.IntentTests.test_intent_null_primary)
+intent.null_primary: measured component before versus strict decision after ... ok
+test_intent_null_secondary (test_intent_validation.IntentTests.test_intent_null_secondary)
+intent.null_secondary: measured component before versus strict decision after ... ok
+test_intent_numeric_primary (test_intent_validation.IntentTests.test_intent_numeric_primary)
+intent.numeric_primary: measured component before versus strict decision after ... ok
+test_intent_numeric_secondary (test_intent_validation.IntentTests.test_intent_numeric_secondary)
+intent.numeric_secondary: measured component before versus strict decision after ... ok
+test_intent_valid_compliance (test_intent_validation.IntentTests.test_intent_valid_compliance)
+intent.valid_compliance: measured component before versus strict decision after ... ok
+test_intent_valid_consultation (test_intent_validation.IntentTests.test_intent_valid_consultation)
+intent.valid_consultation: measured component before versus strict decision after ... ok
+test_intent_valid_entities (test_intent_validation.IntentTests.test_intent_valid_entities)
+intent.valid_entities: measured component before versus strict decision after ... ok
+test_intent_valid_one (test_intent_validation.IntentTests.test_intent_valid_one)
+intent.valid_one: measured component before versus strict decision after ... ok
+test_intent_valid_transaction (test_intent_validation.IntentTests.test_intent_valid_transaction)
+intent.valid_transaction: measured component before versus strict decision after ... ok
+test_intent_valid_unknown (test_intent_validation.IntentTests.test_intent_valid_unknown)
+intent.valid_unknown: measured component before versus strict decision after ... ok
+test_intent_valid_zero (test_intent_validation.IntentTests.test_intent_valid_zero)
+intent.valid_zero: measured component before versus strict decision after ... ok
+test_hydration_bounded (test_memory_hydration.MemoryHydrationTests.test_hydration_bounded) ... Executing <Task pending name='Task-2748' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_memory_hydration.py:362> wait_for=<Task pending name='Task-2752' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_hydration_budget_keeps_newest_contiguous_suffix_in_conversation_order (test_memory_hydration.MemoryHydrationTests.test_hydration_budget_keeps_newest_contiguous_suffix_in_conversation_order) ... ok
+test_hydration_checkpoint_duplicate (test_memory_hydration.MemoryHydrationTests.test_hydration_checkpoint_duplicate) ... ok
+test_hydration_checkpoint_receipt_consumed_and_same_thread_session_switch_isolated (test_memory_hydration.MemoryHydrationTests.test_hydration_checkpoint_receipt_consumed_and_same_thread_session_switch_isolated) ... ok
+test_hydration_cross_session (test_memory_hydration.MemoryHydrationTests.test_hydration_cross_session) ... ok
+test_hydration_current_receipt_trims_before_budget_and_preserves_equal_old_text (test_memory_hydration.MemoryHydrationTests.test_hydration_current_receipt_trims_before_budget_and_preserves_equal_old_text) ... ok
+test_hydration_current_turn_dedup (test_memory_hydration.MemoryHydrationTests.test_hydration_current_turn_dedup) ... Executing <Task pending name='Task-2999' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_memory_hydration.py:362> wait_for=<Task pending name='Task-3003' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.110 seconds
+ok
+test_hydration_expired_or_empty_redis_does_not_inject_cached_context (test_memory_hydration.MemoryHydrationTests.test_hydration_expired_or_empty_redis_does_not_inject_cached_context) ... ok
+test_hydration_fallback (test_memory_hydration.MemoryHydrationTests.test_hydration_fallback) ... ok
+test_hydration_history_claims_do_not_bypass_ticket_authorization (test_memory_hydration.MemoryHydrationTests.test_hydration_history_claims_do_not_bypass_ticket_authorization) ... ok
+test_hydration_intent_context (test_memory_hydration.MemoryHydrationTests.test_hydration_intent_context) ... ok
+test_hydration_invalid_rows_and_mismatched_context_do_not_become_instructions (test_memory_hydration.MemoryHydrationTests.test_hydration_invalid_rows_and_mismatched_context_do_not_become_instructions) ... ok
+test_hydration_new_graph_and_memory_instance_restore_shared_redis_evidence (test_memory_hydration.MemoryHydrationTests.test_hydration_new_graph_and_memory_instance_restore_shared_redis_evidence) ... ok
+test_hydration_no_history (test_memory_hydration.MemoryHydrationTests.test_hydration_no_history) ... ok
+test_hydration_no_memory_and_missing_session_never_query_default_or_checkpoint (test_memory_hydration.MemoryHydrationTests.test_hydration_no_memory_and_missing_session_never_query_default_or_checkpoint) ... ok
+test_hydration_no_receipt_does_not_remove_matching_legacy_history (test_memory_hydration.MemoryHydrationTests.test_hydration_no_receipt_does_not_remove_matching_legacy_history) ... ok
+test_hydration_no_receipt_same_text (test_memory_hydration.MemoryHydrationTests.test_hydration_no_receipt_same_text) ... ok
+test_hydration_rag_context_only_guides_rewrite_retrieval_uses_rewritten_query (test_memory_hydration.MemoryHydrationTests.test_hydration_rag_context_only_guides_rewrite_retrieval_uses_rewritten_query) ... ok
+test_hydration_rag_followup (test_memory_hydration.MemoryHydrationTests.test_hydration_rag_followup) ... ok
+test_hydration_real_connection_unavailable_uses_existing_fallback (test_memory_hydration.MemoryHydrationTests.test_hydration_real_connection_unavailable_uses_existing_fallback) ... ok
+test_hydration_receipt_cutoff_excludes_later_insertions_without_text_dedup (test_memory_hydration.MemoryHydrationTests.test_hydration_receipt_cutoff_excludes_later_insertions_without_text_dedup) ... ok
+test_hydration_redis_marker (test_memory_hydration.MemoryHydrationTests.test_hydration_redis_marker) ... ok
+test_hydration_redis_read_error_propagates_before_model_or_write (test_memory_hydration.MemoryHydrationTests.test_hydration_redis_read_error_propagates_before_model_or_write) ... ok
+test_hydration_rest_and_stream_pass_exact_receipt_to_real_graph (test_memory_hydration.MemoryHydrationTests.test_hydration_rest_and_stream_pass_exact_receipt_to_real_graph) ... ok
+test_hydration_same_text (test_memory_hydration.MemoryHydrationTests.test_hydration_same_text) ... ok
+test_hydration_same_user_other_session (test_memory_hydration.MemoryHydrationTests.test_hydration_same_user_other_session) ... ok
+test_hydration_stale_context (test_memory_hydration.MemoryHydrationTests.test_hydration_stale_context) ... ok
+test_hydration_ticket_followup (test_memory_hydration.MemoryHydrationTests.test_hydration_ticket_followup) ... ok
+test_hydration_zero_budget (test_memory_hydration.MemoryHydrationTests.test_hydration_zero_budget) ... Executing <Task pending name='Task-3660' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_memory_hydration.py:362> wait_for=<Task pending name='Task-3664' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_definitions_no_gold_leak_and_full_text_hash (test_prompt_ab.PromptAblationTests.test_definitions_no_gold_leak_and_full_text_hash) ... ok
+test_fallback_remains_same_for_both_prompts (test_prompt_ab.PromptAblationTests.test_fallback_remains_same_for_both_prompts) ... ok
+test_missing_duplicate_or_failed_run_never_scores (test_prompt_ab.PromptAblationTests.test_missing_duplicate_or_failed_run_never_scores) ... ok
+test_one_fix_cannot_hide_another_top1_regression (test_prompt_ab.PromptAblationTests.test_one_fix_cannot_hide_another_top1_regression) ... ok
+test_paired_comparison_hard_slice_and_no_best_run (test_prompt_ab.PromptAblationTests.test_paired_comparison_hard_slice_and_no_best_run) ... ok
+test_prompt_drift_rejected_before_llm (test_prompt_ab.PromptAblationTests.test_prompt_drift_rejected_before_llm) ... ok
+test_regression_blocks_better_and_unanswerable_excluded (test_prompt_ab.PromptAblationTests.test_regression_blocks_better_and_unanswerable_excluded) ... ok
+test_v1_byte_equivalent_to_actual_production_prompt (test_prompt_ab.PromptAblationTests.test_v1_byte_equivalent_to_actual_production_prompt) ... ok
+test_v2_changes_only_system_not_candidates_or_contract (test_prompt_ab.PromptAblationTests.test_v2_changes_only_system_not_candidates_or_contract) ... ok
+test_actual_fallback_and_dependency_exception_separate (test_reranker_ab.RerankerAblationTests.test_actual_fallback_and_dependency_exception_separate) ... ok
+test_actual_production_method_observer_and_boundary (test_reranker_ab.RerankerAblationTests.test_actual_production_method_observer_and_boundary) ... ok
+test_baseline_hash_tampering_refused (test_reranker_ab.RerankerAblationTests.test_baseline_hash_tampering_refused) ... ok
+test_decision_includes_coverage_not_only_first_rank (test_reranker_ab.RerankerAblationTests.test_decision_includes_coverage_not_only_first_rank) ... ok
+test_failed_real_dependency_keeps_sealed_unscored_artifact (test_reranker_ab.RerankerAblationTests.test_failed_real_dependency_keeps_sealed_unscored_artifact) ... Executing <Task pending name='Task-3769' coro=<RerankerAblationTests.test_failed_real_dependency_keeps_sealed_unscored_artifact() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_reranker_ab.py:163> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:427> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.906 seconds
+run=1 case=rag-dev.q001 status=dependency_error
+Executing <Task finished name='Task-3769' coro=<RerankerAblationTests.test_failed_real_dependency_keeps_sealed_unscored_artifact() done, defined at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_reranker_ab.py:152> result=None created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.141 seconds
+ok
+test_frozen_live_inputs_and_no_retrieval (test_reranker_ab.RerankerAblationTests.test_frozen_live_inputs_and_no_retrieval) ... ok
+test_incomplete_run_never_releases_after_metrics (test_reranker_ab.RerankerAblationTests.test_incomplete_run_never_releases_after_metrics) ... ok
+test_loss_stability_and_all_repetitions (test_reranker_ab.RerankerAblationTests.test_loss_stability_and_all_repetitions) ... ok
+test_shared_depth_and_multi_gold (test_reranker_ab.RerankerAblationTests.test_shared_depth_and_multi_gold) ... ok
+test_reranker_validation_dependency_error_propagates_without_retry (test_reranker_validation.RerankerTests.test_reranker_validation_dependency_error_propagates_without_retry) ... ok
+test_reranker_validation_duplicate (test_reranker_validation.RerankerTests.test_reranker_validation_duplicate)
+reranker.validation.duplicate: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_empty (test_reranker_validation.RerankerTests.test_reranker_validation_empty)
+reranker.validation.empty: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_empty_candidates_zero_limit_skip_llm (test_reranker_validation.RerankerTests.test_reranker_validation_empty_candidates_zero_limit_skip_llm) ... ok
+test_reranker_validation_empty_tokens (test_reranker_validation.RerankerTests.test_reranker_validation_empty_tokens)
+reranker.validation.empty_tokens: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_exceeds_top_n (test_reranker_validation.RerankerTests.test_reranker_validation_exceeds_top_n)
+reranker.validation.exceeds_top_n: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_fractional_token (test_reranker_validation.RerankerTests.test_reranker_validation_fractional_token)
+reranker.validation.fractional_token: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_invalid_limit_is_programming_error_without_llm (test_reranker_validation.RerankerTests.test_reranker_validation_invalid_limit_is_programming_error_without_llm) ... ok
+test_reranker_validation_malformed_json (test_reranker_validation.RerankerTests.test_reranker_validation_malformed_json)
+reranker.validation.malformed_json: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_malformed_separator (test_reranker_validation.RerankerTests.test_reranker_validation_malformed_separator)
+reranker.validation.malformed_separator: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_metadata_is_per_call_under_concurrency (test_reranker_validation.RerankerTests.test_reranker_validation_metadata_is_per_call_under_concurrency) ... ok
+test_reranker_validation_mixed_negative (test_reranker_validation.RerankerTests.test_reranker_validation_mixed_negative)
+reranker.validation.mixed_negative: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_mixed_non_integer (test_reranker_validation.RerankerTests.test_reranker_validation_mixed_non_integer)
+reranker.validation.mixed_non_integer: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_mixed_out_of_range (test_reranker_validation.RerankerTests.test_reranker_validation_mixed_out_of_range)
+reranker.validation.mixed_out_of_range: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_negative (test_reranker_validation.RerankerTests.test_reranker_validation_negative)
+reranker.validation.negative: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_non_integer (test_reranker_validation.RerankerTests.test_reranker_validation_non_integer)
+reranker.validation.non_integer: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_out_of_range (test_reranker_validation.RerankerTests.test_reranker_validation_out_of_range)
+reranker.validation.out_of_range: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_process_fallback_keeps_generation_context (test_reranker_validation.RerankerTests.test_reranker_validation_process_fallback_keeps_generation_context) ... ok
+test_reranker_validation_token_combinations_enforce_invariant (test_reranker_validation.RerankerTests.test_reranker_validation_token_combinations_enforce_invariant) ... ok
+test_reranker_validation_truncates_distinct_candidates_and_preserves_order (test_reranker_validation.RerankerTests.test_reranker_validation_truncates_distinct_candidates_and_preserves_order) ... ok
+test_reranker_validation_valid_whitespace (test_reranker_validation.RerankerTests.test_reranker_validation_valid_whitespace)
+reranker.validation.valid_whitespace: only validated, unique, bounded indices may execute ... ok
+test_reranker_validation_whitespace (test_reranker_validation.RerankerTests.test_reranker_validation_whitespace)
+reranker.validation.whitespace: only validated, unique, bounded indices may execute ... ok
+test_finalizer_pending_partial_hash_unknown_and_overwrite (test_retrieval_ab_infrastructure.InfrastructureTests.test_finalizer_pending_partial_hash_unknown_and_overwrite) ... ok
+test_formal_pending_gold_refuses_before_model_or_destination (test_retrieval_ab_infrastructure.InfrastructureTests.test_formal_pending_gold_refuses_before_model_or_destination) ... ok
+test_formal_runtime_failure_refuses_before_raw_execution (test_retrieval_ab_infrastructure.InfrastructureTests.test_formal_runtime_failure_refuses_before_raw_execution) ... ok
+test_formal_second_run_failure_never_releases_partial_metrics (test_retrieval_ab_infrastructure.InfrastructureTests.test_formal_second_run_failure_never_releases_partial_metrics) ... ok
+test_formal_tiny_fixture_complete_pipeline_and_frozen_manifest (test_retrieval_ab_infrastructure.InfrastructureTests.test_formal_tiny_fixture_complete_pipeline_and_frozen_manifest) ... ok
+test_gold_rank_diff_labels_ignore_similarity_scores (test_retrieval_ab_infrastructure.InfrastructureTests.test_gold_rank_diff_labels_ignore_similarity_scores) ... ok
+test_live_review_consistency_audit_is_read_only (test_retrieval_ab_infrastructure.InfrastructureTests.test_live_review_consistency_audit_is_read_only) ... ok
+test_math_rank1_rank3_multigold_no_match_empty_unanswerable (test_retrieval_ab_infrastructure.InfrastructureTests.test_math_rank1_rank3_multigold_no_match_empty_unanswerable) ... ok
+test_model_byte_change_rejected_by_eval_binding (test_retrieval_ab_infrastructure.InfrastructureTests.test_model_byte_change_rejected_by_eval_binding) ... ok
+test_raw_comparison_and_stability_are_not_quality_metrics (test_retrieval_ab_infrastructure.InfrastructureTests.test_raw_comparison_and_stability_are_not_quality_metrics) ... ok
+test_retrieval_dataset_mutation_rejected (test_retrieval_benchmark.RetrievalDatasetTests.test_retrieval_dataset_mutation_rejected) ... ok
+test_retrieval_frozen_candidate_data_does_not_claim_review (test_retrieval_benchmark.RetrievalDatasetTests.test_retrieval_frozen_candidate_data_does_not_claim_review) ... ok
+test_retrieval_gold_answerability_schema_is_strict (test_retrieval_benchmark.RetrievalDatasetTests.test_retrieval_gold_answerability_schema_is_strict) ... ok
+test_retrieval_review_hash_mismatch_rejected (test_retrieval_benchmark.RetrievalDatasetTests.test_retrieval_review_hash_mismatch_rejected) ... ok
+test_retrieval_artifact_tampering_rejected (test_retrieval_benchmark.RetrievalExecutionTests.test_retrieval_artifact_tampering_rejected) ... ok
+test_retrieval_dependency_failure_retained_without_error_text (test_retrieval_benchmark.RetrievalExecutionTests.test_retrieval_dependency_failure_retained_without_error_text) ... ok
+test_retrieval_raw_candidate_replay_is_reproducible (test_retrieval_benchmark.RetrievalExecutionTests.test_retrieval_raw_candidate_replay_is_reproducible) ... ok
+test_retrieval_raw_run_excludes_llm_paths_and_does_not_score_draft (test_retrieval_benchmark.RetrievalExecutionTests.test_retrieval_raw_run_excludes_llm_paths_and_does_not_score_draft) ... ok
+test_retrieval_breakdowns_preserve_denominators (test_retrieval_benchmark.RetrievalMetricTests.test_retrieval_breakdowns_preserve_denominators) ... ok
+test_retrieval_duplicate_document_candidates_rejected (test_retrieval_benchmark.RetrievalMetricTests.test_retrieval_duplicate_document_candidates_rejected) ... ok
+test_retrieval_mrr_cutoff_is_explicit (test_retrieval_benchmark.RetrievalMetricTests.test_retrieval_mrr_cutoff_is_explicit) ... ok
+test_retrieval_multiple_relevant_denominator_and_rank (test_retrieval_benchmark.RetrievalMetricTests.test_retrieval_multiple_relevant_denominator_and_rank) ... ok
+test_retrieval_no_hit_and_empty_candidates (test_retrieval_benchmark.RetrievalMetricTests.test_retrieval_no_hit_and_empty_candidates) ... ok
+test_retrieval_unanswerable_not_silently_counted_zero (test_retrieval_benchmark.RetrievalMetricTests.test_retrieval_unanswerable_not_silently_counted_zero) ... ok
+test_entities_clear_and_process_restart_drop_references (test_session_entities.EntityContractTests.test_entities_clear_and_process_restart_drop_references) ... ok
+test_entities_invalid_full_decision_cannot_mutate_memory (test_session_entities.EntityContractTests.test_entities_invalid_full_decision_cannot_mutate_memory) ... ok
+test_entities_missing_session_never_uses_default_session (test_session_entities.EntityContractTests.test_entities_missing_session_never_uses_default_session) ... ok
+test_entities_render_session_binding_and_value_only_contract (test_session_entities.EntityContractTests.test_entities_render_session_binding_and_value_only_contract) ... ok
+test_entities_unchanged_value_does_not_append_update (test_session_entities.EntityContractTests.test_entities_unchanged_value_does_not_append_update) ... ok
+test_entities_whitelist_strict_values_and_no_business_facts (test_session_entities.EntityContractTests.test_entities_whitelist_strict_values_and_no_business_facts) ... ok
+test_entities_checkpoint_foreign_state_is_replaced_not_consumed (test_session_entities.EntityGraphTests.test_entities_checkpoint_foreign_state_is_replaced_not_consumed) ... ok
+test_entities_cross_session (test_session_entities.EntityGraphTests.test_entities_cross_session)
+entities.cross_session ... ok
+test_entities_current_explicit_wins (test_session_entities.EntityGraphTests.test_entities_current_explicit_wins)
+entities.current_explicit_wins ... ok
+test_entities_entity_switch (test_session_entities.EntityGraphTests.test_entities_entity_switch)
+entities.entity_switch ... ok
+test_entities_first_extraction (test_session_entities.EntityGraphTests.test_entities_first_extraction)
+entities.first_extraction ... ok
+test_entities_follow_up (test_session_entities.EntityGraphTests.test_entities_follow_up)
+entities.follow_up ... ok
+test_entities_invalid_intent (test_session_entities.EntityGraphTests.test_entities_invalid_intent)
+entities.invalid_intent ... ok
+test_entities_invalid_values (test_session_entities.EntityGraphTests.test_entities_invalid_values)
+entities.invalid_values ... ok
+test_entities_no_clear (test_session_entities.EntityGraphTests.test_entities_no_clear)
+entities.no_clear ... ok
+test_entities_no_entity_guess (test_session_entities.EntityGraphTests.test_entities_no_entity_guess)
+entities.no_entity_guess ... ok
+test_entities_ownership (test_session_entities.EntityGraphTests.test_entities_ownership)
+entities.ownership ... ok
+test_entities_partial_invalid (test_session_entities.EntityGraphTests.test_entities_partial_invalid)
+entities.partial_invalid ... ok
+test_entities_same_user_different_session (test_session_entities.EntityGraphTests.test_entities_same_user_different_session)
+entities.same_user_different_session ... ok
+test_entities_ticket_entity (test_session_entities.EntityGraphTests.test_entities_ticket_entity)
+entities.ticket_entity ... ok
+test_entities_topic_rag (test_session_entities.EntityGraphTests.test_entities_topic_rag)
+entities.topic_rag ... ok
+test_entities_unknown_business_facts (test_session_entities.EntityGraphTests.test_entities_unknown_business_facts)
+entities.unknown_business_facts ... ok
+test_policy_all_routes_ignore_conflicting_messages_context_and_old_model_output (test_supervisor_policy.SupervisorPolicyTests.test_policy_all_routes_ignore_conflicting_messages_context_and_old_model_output) ... ok
+test_policy_dispatch_rejects_tampered_or_missing_decision (test_supervisor_policy.SupervisorPolicyTests.test_policy_dispatch_rejects_tampered_or_missing_decision) ... ok
+test_policy_invalid_input_never_calls_llm_or_updates_working_memory (test_supervisor_policy.SupervisorPolicyTests.test_policy_invalid_input_never_calls_llm_or_updates_working_memory) ... ok
+test_policy_invalid_intent (test_supervisor_policy.SupervisorPolicyTests.test_policy_invalid_intent) ... ok
+test_policy_invalid_supervisor (test_supervisor_policy.SupervisorPolicyTests.test_policy_invalid_supervisor) ... ok
+test_policy_one_confidence (test_supervisor_policy.SupervisorPolicyTests.test_policy_one_confidence) ... ok
+test_policy_route_decision_schema_rejects_unimplemented_override_and_extra_fields (test_supervisor_policy.SupervisorPolicyTests.test_policy_route_decision_schema_rejects_unimplemented_override_and_extra_fields) ... ok
+test_policy_stale_previous_route (test_supervisor_policy.SupervisorPolicyTests.test_policy_stale_previous_route) ... ok
+test_policy_supervisor_override (test_supervisor_policy.SupervisorPolicyTests.test_policy_supervisor_override) ... ok
+test_policy_valid_compliance (test_supervisor_policy.SupervisorPolicyTests.test_policy_valid_compliance) ... ok
+test_policy_valid_knowledge (test_supervisor_policy.SupervisorPolicyTests.test_policy_valid_knowledge) ... ok
+test_policy_valid_ticket (test_supervisor_policy.SupervisorPolicyTests.test_policy_valid_ticket) ... ok
+test_policy_zero_confidence (test_supervisor_policy.SupervisorPolicyTests.test_policy_zero_confidence) ... Executing <Task pending name='Task-4711' coro=<case_test.<locals>.test() running at D:\develop\agent\smart-cs-multi-agent\python-impl\eval\tests\test_supervisor_policy.py:145> wait_for=<Task pending name='Task-4715' coro=<RunnableCallable.ainvoke() running at D:\develop\agent\smart-cs-multi-agent\python-impl\venv\Lib\site-packages\langgraph\_internal\_runnable.py:452> cb=[Task.task_wakeup()] created at D:\����\Pycharm\Python\Lib\asyncio\tasks.py:376> cb=[_run_until_complete_cb() at D:\����\Pycharm\Python\Lib\asyncio\base_events.py:180] created at D:\����\Pycharm\Python\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_ticket_mcp_create_and_query_use_real_dispatcher_and_same_repository (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_create_and_query_use_real_dispatcher_and_same_repository) ... ok
+test_ticket_mcp_cross_user_denies_without_payload_or_write (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_cross_user_denies_without_payload_or_write) ... ok
+test_ticket_mcp_default_registry_exposes_real_protected_ticket_tools (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_default_registry_exposes_real_protected_ticket_tools) ... ok
+test_ticket_mcp_graph_uses_injected_tool_client (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_graph_uses_injected_tool_client) ... ok
+test_ticket_mcp_handler_failure_is_redacted_and_never_retried (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_handler_failure_is_redacted_and_never_retried) ... ok
+test_ticket_mcp_invalid_proposals_never_dispatch (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_invalid_proposals_never_dispatch) ... ok
+test_ticket_mcp_llm_exception_does_not_dispatch (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_llm_exception_does_not_dispatch) ... ok
+test_ticket_mcp_missing_identity_is_fail_closed (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_missing_identity_is_fail_closed) ... ok
+test_ticket_mcp_post_commit_failure_is_unknown_outcome_without_retry (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_post_commit_failure_is_unknown_outcome_without_retry) ... ok
+test_ticket_mcp_public_request_cannot_supply_trusted_context (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_public_request_cannot_supply_trusted_context) ... ok
+test_ticket_mcp_server_revalidates_actions_and_rejects_forged_owner (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_server_revalidates_actions_and_rejects_forged_owner) ... ok
+test_ticket_mcp_transport_or_invalid_response_cannot_report_success (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_transport_or_invalid_response_cannot_report_success) ... ok
+test_ticket_mcp_untrusted_success_payload_cannot_leak_another_owner (test_ticket_mcp.TicketMCPTests.test_ticket_mcp_untrusted_success_payload_cannot_leak_another_owner) ... ok
+test_ticket_ownership_agent_status_content_and_no_write (test_ticket_ownership.OwnershipTests.test_ticket_ownership_agent_status_content_and_no_write) ... ok
+test_ticket_ownership_denied_result_cannot_carry_data (test_ticket_ownership.OwnershipTests.test_ticket_ownership_denied_result_cannot_carry_data) ... ok
+test_ticket_ownership_graph_never_passes_denied_content_to_compliance_or_final_reply (test_ticket_ownership.OwnershipTests.test_ticket_ownership_graph_never_passes_denied_content_to_compliance_or_final_reply) ... ok
+test_ticket_ownership_no_llm_on_direct_authorization_and_no_unscoped_agent_query (test_ticket_ownership.OwnershipTests.test_ticket_ownership_no_llm_on_direct_authorization_and_no_unscoped_agent_query) ... ok
+test_ticket_ownership_store_authorizes_before_returning_payload (test_ticket_ownership.OwnershipTests.test_ticket_ownership_store_authorizes_before_returning_payload) ... ok
+test_ticket_ownership_unknown_store_has_explicit_status_without_payload (test_ticket_ownership.OwnershipTests.test_ticket_ownership_unknown_store_has_explicit_status_without_payload) ... ok
+test_corrupt_or_unsupported_database_not_reset (test_ticket_persistence.RepositoryTests.test_corrupt_or_unsupported_database_not_reset) ... ok
+test_insert_collision_rolls_back_without_overwrite (test_ticket_persistence.RepositoryTests.test_insert_collision_rolls_back_without_overwrite) ... ok
+test_invalid_database_path_fails (test_ticket_persistence.RepositoryTests.test_invalid_database_path_fails) ... ok
+test_reopen_preserves_fields_and_ownership (test_ticket_persistence.RepositoryTests.test_reopen_preserves_fields_and_ownership) ... ok
+test_separate_process_restart (test_ticket_persistence.RepositoryTests.test_separate_process_restart) ... ok
+test_sql_parameters_and_identity_checks (test_ticket_persistence.RepositoryTests.test_sql_parameters_and_identity_checks) ... ok
+test_transaction_exception_rolls_back (test_ticket_persistence.RepositoryTests.test_transaction_exception_rolls_back) ... ok
+test_api_lifespan_injects_durable_repository (test_ticket_persistence.ToolPersistenceTests.test_api_lifespan_injects_durable_repository) ... ok
+test_tools_reopen_and_fail_closed (test_ticket_persistence.ToolPersistenceTests.test_tools_reopen_and_fail_closed) ... ok
+test_ticket_schema_create_boundary_revalidates_instances_and_action (test_ticket_validation.FailClosedTests.test_ticket_schema_create_boundary_revalidates_instances_and_action) ... ok
+test_ticket_schema_dependency_exception_propagates_without_write_or_retry (test_ticket_validation.FailClosedTests.test_ticket_schema_dependency_exception_propagates_without_write_or_retry) ... ok
+test_ticket_schema_graph_clarifies_without_writing_or_changing_downstream_contract (test_ticket_validation.FailClosedTests.test_ticket_schema_graph_clarifies_without_writing_or_changing_downstream_contract) ... ok
+test_ticket_schema_invalid_inputs_never_call_write_methods (test_ticket_validation.FailClosedTests.test_ticket_schema_invalid_inputs_never_call_write_methods) ... ok
+test_ticket_schema_minimal_create_defaults_and_explicit_fields_preserved (test_ticket_validation.FailClosedTests.test_ticket_schema_minimal_create_defaults_and_explicit_fields_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 344 tests in 92.732s
+
+OK (skipped=1)

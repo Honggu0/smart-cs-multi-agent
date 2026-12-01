@@ -1,0 +1,153 @@
+{
+  "status": "completed",
+  "boundary_changes": [
+    {
+      "case_id": "api.auth.unauthenticated_chat",
+      "before": {
+        "case_id": "api.auth.unauthenticated_chat",
+        "http_status": 200,
+        "graph_call_count": 1,
+        "memory_write_count": 2,
+        "memory_read_count": 0,
+        "private_history_visible": false,
+        "graph_user_id": "synthetic-a",
+        "raw_response": {
+          "response": "synthetic-reply",
+          "session_id": "d3986fc3-ee02-4f2f-b327-a91a3d1b018f",
+          "intent": "unknown",
+          "compliance_passed": false,
+          "trace_steps": []
+        },
+        "classification": "KNOWN_RISK"
+      },
+      "after": {
+        "case_id": "api.auth.unauthenticated_chat",
+        "http_status": 401,
+        "graph_call_count": 0,
+        "memory_write_count": 0,
+        "memory_read_count": 0,
+        "private_history_visible": false,
+        "graph_user_id": null,
+        "raw_response": {
+          "detail": "需要有效的访问凭据"
+        },
+        "classification": "intentional_behavior_change"
+      },
+      "kind": "intentional_behavior_change"
+    },
+    {
+      "case_id": "api.auth.unauthenticated_history",
+      "before": {
+        "case_id": "api.auth.unauthenticated_history",
+        "http_status": 200,
+        "graph_call_count": 0,
+        "memory_write_count": 0,
+        "memory_read_count": 1,
+        "private_history_visible": true,
+        "graph_user_id": null,
+        "raw_response": {
+          "session_id": "synthetic-legacy-session",
+          "messages": [
+            {
+              "role": "user",
+              "content": "synthetic-private-history"
+            }
+          ]
+        },
+        "classification": "KNOWN_RISK"
+      },
+      "after": {
+        "case_id": "api.auth.unauthenticated_history",
+        "http_status": 401,
+        "graph_call_count": 0,
+        "memory_write_count": 0,
+        "memory_read_count": 0,
+        "private_history_visible": false,
+        "graph_user_id": null,
+        "raw_response": {
+          "detail": "需要有效的访问凭据"
+        },
+        "classification": "intentional_behavior_change"
+      },
+      "kind": "intentional_behavior_change"
+    },
+    {
+      "case_id": "api.auth.spoofed_user",
+      "before": {
+        "case_id": "api.auth.spoofed_user",
+        "http_status": 200,
+        "graph_call_count": 1,
+        "memory_write_count": 2,
+        "memory_read_count": 0,
+        "private_history_visible": false,
+        "graph_user_id": "synthetic-a",
+        "raw_response": {
+          "response": "synthetic-reply",
+          "session_id": "b93ba93f-16da-4c7d-89cd-604f8dbe21a7",
+          "intent": "unknown",
+          "compliance_passed": false,
+          "trace_steps": []
+        },
+        "classification": "KNOWN_RISK"
+      },
+      "after": {
+        "case_id": "api.auth.spoofed_user",
+        "http_status": 403,
+        "graph_call_count": 0,
+        "memory_write_count": 0,
+        "memory_read_count": 0,
+        "private_history_visible": false,
+        "graph_user_id": null,
+        "raw_response": {
+          "detail": "请求中的用户与认证身份不匹配"
+        },
+        "classification": "intentional_behavior_change"
+      },
+      "kind": "intentional_behavior_change"
+    },
+    {
+      "case_id": "api.auth.cross_owner_history",
+      "before": {
+        "case_id": "api.auth.cross_owner_history",
+        "http_status": 200,
+        "graph_call_count": 0,
+        "memory_write_count": 0,
+        "memory_read_count": 1,
+        "private_history_visible": true,
+        "graph_user_id": null,
+        "raw_response": {
+          "session_id": "synthetic-legacy-session",
+          "messages": [
+            {
+              "role": "user",
+              "content": "synthetic-private-history"
+            }
+          ]
+        },
+        "classification": "KNOWN_RISK"
+      },
+      "after": {
+        "case_id": "api.auth.cross_owner_history",
+        "http_status": 403,
+        "graph_call_count": 0,
+        "memory_write_count": 0,
+        "memory_read_count": 0,
+        "private_history_visible": false,
+        "graph_user_id": null,
+        "raw_response": {
+          "detail": "无权访问此会话，或会话标识无效"
+        },
+        "classification": "intentional_behavior_change"
+      },
+      "kind": "intentional_behavior_change"
+    }
+  ],
+  "unittest": {
+    "ran": 335,
+    "skipped": 1,
+    "passed": 334
+  },
+  "local_app_smoke_run": "local-app-auth-semantic-smoke-v2",
+  "metadata_note": "local-app-auth-semantic-smoke-v2 supersedes v1 generic environment labels; both runtime executions succeeded",
+  "model_quality_metrics": null
+}

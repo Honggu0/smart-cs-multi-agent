@@ -1,0 +1,1139 @@
+{
+  "baseline_run_id": "supervisor-policy-regression-v1",
+  "contract_id": "memory-hydration-regression-v1",
+  "baseline_code_sha256": "0fa4a3e31ecb75b46d2982aa5ec733b3b707e1dc500640df6b0a4125b5dbcba4",
+  "cases": {
+    "ticket.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.update": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.query_missing_id": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.missing_action": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.unknown_action": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.valid_create": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.valid_query": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.cross_user_query": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "ticket.llm_exception": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "new_observed": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "compliance.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "compliance.empty_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "compliance.string_false": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "compliance.high_risk_rule": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "compliance.empty_business_content": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "new_observed": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "reranker.negative_index": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "reranker.duplicate_index": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "reranker.exceeds_top_n": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "new_observed": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    },
+    "memory.checkpoint_merge": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 2",
+        "redis_marker_in_prompt: expected False, observed True",
+        "node_order: expected [['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']], observed [['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "memory.supervisor_history": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 2",
+        "redis_marker_in_prompt: expected False, observed True",
+        "node_order: expected [['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']], observed [['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "memory.ticket_latest_only": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 2",
+        "redis_marker_in_prompt: expected False, observed True",
+        "node_order: expected [['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']], observed [['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "memory.rag_latest_only": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "knowledge_rag",
+        "llm_call_counts": [
+          5,
+          5
+        ]
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "knowledge_rag",
+        "llm_call_counts": [
+          5,
+          5
+        ]
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 2",
+        "redis_marker_in_prompt: expected False, observed True",
+        "node_order: expected [['intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], ['intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize']], observed [['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize']]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "memory.redis_not_hydrated": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 0,
+        "redis_marker_in_prompt": false,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "new_observed": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "baseline_mismatches": [
+        "redis_read_count: expected 0, observed 2",
+        "redis_marker_in_prompt: expected False, observed True",
+        "node_order: expected [['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']], observed [['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize']]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "memory.fallback_no_ttl": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "history_count": 1
+      },
+      "new_observed": {
+        "history_count": 1
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve existing component/failure behavior; no unrelated production changes."
+    }
+  }
+}

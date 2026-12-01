@@ -1,0 +1,54 @@
+[
+  {
+    "case_id": "api.auth.unauthenticated_chat",
+    "http_status": 401,
+    "graph_call_count": 0,
+    "memory_write_count": 0,
+    "memory_read_count": 0,
+    "private_history_visible": false,
+    "graph_user_id": null,
+    "raw_response": {
+      "detail": "需要有效的访问凭据"
+    },
+    "classification": "intentional_behavior_change"
+  },
+  {
+    "case_id": "api.auth.unauthenticated_history",
+    "http_status": 401,
+    "graph_call_count": 0,
+    "memory_write_count": 0,
+    "memory_read_count": 0,
+    "private_history_visible": false,
+    "graph_user_id": null,
+    "raw_response": {
+      "detail": "需要有效的访问凭据"
+    },
+    "classification": "intentional_behavior_change"
+  },
+  {
+    "case_id": "api.auth.spoofed_user",
+    "http_status": 403,
+    "graph_call_count": 0,
+    "memory_write_count": 0,
+    "memory_read_count": 0,
+    "private_history_visible": false,
+    "graph_user_id": null,
+    "raw_response": {
+      "detail": "请求中的用户与认证身份不匹配"
+    },
+    "classification": "intentional_behavior_change"
+  },
+  {
+    "case_id": "api.auth.cross_owner_history",
+    "http_status": 403,
+    "graph_call_count": 0,
+    "memory_write_count": 0,
+    "memory_read_count": 0,
+    "private_history_visible": false,
+    "graph_user_id": null,
+    "raw_response": {
+      "detail": "无权访问此会话，或会话标识无效"
+    },
+    "classification": "intentional_behavior_change"
+  }
+]

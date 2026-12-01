@@ -1,0 +1,2195 @@
+[
+  {
+    "case_id": "rag-dev.q001",
+    "query": "退款到账时间是多少？",
+    "category": "refund",
+    "difficulty": "easy",
+    "query_type": "exact_wording",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-arrival"
+    ],
+    "retrieved_doc_ids": [
+      "refund-eligibility",
+      "ticket-update",
+      "ticket-track",
+      "delivery-damage",
+      "account-password"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.34099146723747253
+      },
+      {
+        "rank": 2,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.3032974600791931
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.2828741669654846
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.2029394507408142
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.15451623499393463
+      }
+    ],
+    "scores": [
+      0.34099146723747253,
+      0.3032974600791931,
+      0.2828741669654846,
+      0.2029394507408142,
+      0.15451623499393463
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "query": "退款的钱什么时候能回来？",
+    "category": "refund",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-arrival"
+    ],
+    "retrieved_doc_ids": [
+      "refund-eligibility",
+      "refund-arrival",
+      "account-password",
+      "ticket-update",
+      "invoice-issue"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.2890437841415405
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.24661856889724731
+      },
+      {
+        "rank": 3,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.20454879105091095
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.14551228284835815
+      },
+      {
+        "rank": 5,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.10406109690666199
+      }
+    ],
+    "scores": [
+      0.2890437841415405,
+      0.24661856889724731,
+      0.20454879105091095,
+      0.14551228284835815,
+      0.10406109690666199
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "query": "退回购买款项要等几个工作日？",
+    "category": "refund",
+    "difficulty": "medium",
+    "query_type": "synonym",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-arrival"
+    ],
+    "retrieved_doc_ids": [
+      "delivery-address",
+      "payment-coupon",
+      "delivery-damage",
+      "account-password",
+      "account-close"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.4669848084449768
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.3371666669845581
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.21885213255882263
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.12730632722377777
+      },
+      {
+        "rank": 5,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.12193498760461807
+      }
+    ],
+    "scores": [
+      0.4669848084449768,
+      0.3371666669845581,
+      0.21885213255882263,
+      0.12730632722377777,
+      0.12193498760461807
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "query": "原路退款的清算周期包含节假日吗？",
+    "category": "refund",
+    "difficulty": "hard",
+    "query_type": "professional_terminology",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-arrival"
+    ],
+    "retrieved_doc_ids": [
+      "refund-eligibility",
+      "refund-custom",
+      "ticket-track",
+      "delivery-track",
+      "refund-cancel"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.5262842178344727
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.18277353048324585
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.1598310023546219
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.14335912466049194
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.11796992272138596
+      }
+    ],
+    "scores": [
+      0.5262842178344727,
+      0.18277353048324585,
+      0.1598310023546219,
+      0.14335912466049194,
+      0.11796992272138596
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "query": "申请退款已过去五天，可还没有审核通过，能按到账超时投诉吗？",
+    "category": "refund",
+    "difficulty": "hard",
+    "query_type": "hard_negative",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-arrival"
+    ],
+    "retrieved_doc_ids": [
+      "invoice-correct",
+      "security-otp",
+      "account-phone",
+      "account-close",
+      "payment-failed"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.41416165232658386
+      },
+      {
+        "rank": 2,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.2751961946487427
+      },
+      {
+        "rank": 3,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.23395994305610657
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.23151853680610657
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.22771337628364563
+      }
+    ],
+    "scores": [
+      0.41416165232658386,
+      0.2751961946487427,
+      0.23395994305610657,
+      0.23151853680610657,
+      0.22771337628364563
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "query": "普通商品没用过，签收六天，包装完整，可以不要了吗？",
+    "category": "refund",
+    "difficulty": "medium",
+    "query_type": "paraphrase",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-eligibility"
+    ],
+    "retrieved_doc_ids": [
+      "payment-coupon",
+      "account-phone",
+      "payment-duplicate",
+      "delivery-address",
+      "ticket-update"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.34701427817344666
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.3091508448123932
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.27489835023880005
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.27359437942504883
+      },
+      {
+        "rank": 5,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.2694456875324249
+      }
+    ],
+    "scores": [
+      0.34701427817344666,
+      0.3091508448123932,
+      0.27489835023880005,
+      0.27359437942504883,
+      0.2694456875324249
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "query": "刻了名字的杯子也能七天无理由退吗？",
+    "category": "refund",
+    "difficulty": "hard",
+    "query_type": "near_duplicate_policy",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-custom"
+    ],
+    "retrieved_doc_ids": [
+      "refund-eligibility",
+      "refund-custom",
+      "security-otp",
+      "account-password",
+      "refund-cancel"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.43949902057647705
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.13246318697929382
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.12593674659729004
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.12590640783309937
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.1062203198671341
+      }
+    ],
+    "scores": [
+      0.43949902057647705,
+      0.13246318697929382,
+      0.12593674659729004,
+      0.12590640783309937,
+      0.1062203198671341
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "query": "数字兑换码还没激活，买了12小时，能退不？",
+    "category": "refund",
+    "difficulty": "hard",
+    "query_type": "near_duplicate_policy",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-digital"
+    ],
+    "retrieved_doc_ids": [
+      "delivery-address",
+      "invoice-issue",
+      "ticket-track",
+      "invoice-correct",
+      "payment-coupon"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.21706494688987732
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.21030186116695404
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.18571031093597412
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.16651320457458496
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.16343069076538086
+      }
+    ],
+    "scores": [
+      0.21706494688987732,
+      0.21030186116695404,
+      0.18571031093597412,
+      0.16651320457458496,
+      0.16343069076538086
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "query": "还没发货能取消吗？取消后钱多久到？",
+    "category": "refund",
+    "difficulty": "hard",
+    "query_type": "multi_fact",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "retrieved_doc_ids": [
+      "invoice-correct",
+      "refund-digital",
+      "invoice-issue",
+      "ticket-track",
+      "delivery-damage"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.3150763511657715
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.260503888130188
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.20208239555358887
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.1766098439693451
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.1490441858768463
+      }
+    ],
+    "scores": [
+      0.3150763511657715,
+      0.260503888130188,
+      0.20208239555358887,
+      0.1766098439693451,
+      0.1490441858768463
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "query": "已发货能直接取消订单吗？",
+    "category": "refund",
+    "difficulty": "hard",
+    "query_type": "hard_negative",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "refund-cancel"
+    ],
+    "retrieved_doc_ids": [
+      "payment-duplicate",
+      "account-close",
+      "security-lock",
+      "security-otp",
+      "delivery-address"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.4037590026855469
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.2917088568210602
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.2910638749599457
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.2805546224117279
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.2804849147796631
+      }
+    ],
+    "scores": [
+      0.4037590026855469,
+      0.2917088568210602,
+      0.2910638749599457,
+      0.2805546224117279,
+      0.2804849147796631
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "query": "忘了登录密码咋办？",
+    "category": "account",
+    "difficulty": "easy",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "account-password"
+    ],
+    "retrieved_doc_ids": [
+      "account-phone",
+      "refund-cancel",
+      "security-otp",
+      "delivery-track",
+      "refund-custom"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.25941202044487
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.21810442209243774
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.13204997777938843
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.10875546932220459
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.07270857691764832
+      }
+    ],
+    "scores": [
+      0.25941202044487,
+      0.21810442209243774,
+      0.13204997777938843,
+      0.10875546932220459,
+      0.07270857691764832
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "query": "重置登录口令需要什么验证？",
+    "category": "account",
+    "difficulty": "medium",
+    "query_type": "synonym",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "account-password"
+    ],
+    "retrieved_doc_ids": [
+      "account-close",
+      "refund-digital",
+      "security-otp",
+      "account-phone",
+      "payment-duplicate"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.301740825176239
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.25209587812423706
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.25072523951530457
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.22097016870975494
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.18417643010616302
+      }
+    ],
+    "scores": [
+      0.301740825176239,
+      0.25209587812423706,
+      0.25072523951530457,
+      0.22097016870975494,
+      0.18417643010616302
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "query": "旧手机卡丢了，收不到码，怎么换绑定号码？",
+    "category": "account",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "account-phone"
+    ],
+    "retrieved_doc_ids": [
+      "delivery-track",
+      "refund-cancel",
+      "invoice-correct",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.37297412753105164
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.3076263666152954
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.2600889801979065
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.24041622877120972
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.22308452427387238
+      }
+    ],
+    "scores": [
+      0.37297412753105164,
+      0.3076263666152954,
+      0.2600889801979065,
+      0.24041622877120972,
+      0.22308452427387238
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "query": "注销账号前还有未完成订单该怎么办？",
+    "category": "account",
+    "difficulty": "easy",
+    "query_type": "paraphrase",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "account-close"
+    ],
+    "retrieved_doc_ids": [
+      "invoice-correct",
+      "ticket-track",
+      "account-close",
+      "refund-custom",
+      "delivery-track"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.4373400807380676
+      },
+      {
+        "rank": 2,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.19769717752933502
+      },
+      {
+        "rank": 3,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.13228893280029297
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.1196151152253151
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.11265022307634354
+      }
+    ],
+    "scores": [
+      0.4373400807380676,
+      0.19769717752933502,
+      0.13228893280029297,
+      0.1196151152253151,
+      0.11265022307634354
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "query": "登录密码和支付密码一样吗？",
+    "category": "account",
+    "difficulty": "hard",
+    "query_type": "hard_negative",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "account-password"
+    ],
+    "retrieved_doc_ids": [
+      "payment-duplicate",
+      "invoice-correct",
+      "payment-coupon",
+      "payment-failed",
+      "ticket-track"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.30931568145751953
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.16815924644470215
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.12557730078697205
+      },
+      {
+        "rank": 4,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.10257838666439056
+      },
+      {
+        "rank": 5,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.08531954884529114
+      }
+    ],
+    "scores": [
+      0.30931568145751953,
+      0.16815924644470215,
+      0.12557730078697205,
+      0.10257838666439056,
+      0.08531954884529114
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "query": "同一单扣了两次钱，要给客服什么凭证？",
+    "category": "payment",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "payment-duplicate"
+    ],
+    "retrieved_doc_ids": [
+      "account-close",
+      "security-otp",
+      "payment-coupon",
+      "invoice-issue",
+      "refund-digital"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.16691237688064575
+      },
+      {
+        "rank": 2,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.13783304393291473
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.13405850529670715
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.13341079652309418
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.1142115518450737
+      }
+    ],
+    "scores": [
+      0.16691237688064575,
+      0.13783304393291473,
+      0.13405850529670715,
+      0.13341079652309418,
+      0.1142115518450737
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "query": "支付失败是不是说明重复扣款了？",
+    "category": "payment",
+    "difficulty": "hard",
+    "query_type": "multi_fact",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "payment-duplicate",
+      "payment-failed"
+    ],
+    "retrieved_doc_ids": [
+      "refund-custom",
+      "refund-arrival",
+      "ticket-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.39066317677497864
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.3625999391078949
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.1726902425289154
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.17263537645339966
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.13356497883796692
+      }
+    ],
+    "scores": [
+      0.39066317677497864,
+      0.3625999391078949,
+      0.1726902425289154,
+      0.17263537645339966,
+      0.13356497883796692
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "query": "支付状态不明，我要再付一遍吗？",
+    "category": "payment",
+    "difficulty": "medium",
+    "query_type": "paraphrase",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "payment-failed"
+    ],
+    "retrieved_doc_ids": [
+      "account-password",
+      "refund-eligibility",
+      "ticket-track",
+      "invoice-correct",
+      "ticket-update"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.3117283284664154
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.26960867643356323
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.12526503205299377
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.12357885390520096
+      },
+      {
+        "rank": 5,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.08337749540805817
+      }
+    ],
+    "scores": [
+      0.3117283284664154,
+      0.26960867643356323,
+      0.12526503205299377,
+      0.12357885390520096,
+      0.08337749540805817
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "query": "满减券的门槛金额能不能包含运费？",
+    "category": "payment",
+    "difficulty": "medium",
+    "query_type": "professional_terminology",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "payment-coupon"
+    ],
+    "retrieved_doc_ids": [
+      "account-phone",
+      "refund-custom",
+      "invoice-correct",
+      "invoice-issue",
+      "payment-duplicate"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.344552218914032
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.20647791028022766
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.18265265226364136
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.10975894331932068
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.10890834033489227
+      }
+    ],
+    "scores": [
+      0.344552218914032,
+      0.20647791028022766,
+      0.18265265226364136,
+      0.10975894331932068,
+      0.10890834033489227
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "query": "一单能叠两张满100减10吗？",
+    "category": "payment",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "payment-coupon"
+    ],
+    "retrieved_doc_ids": [
+      "account-password",
+      "refund-digital",
+      "refund-eligibility",
+      "security-otp",
+      "refund-cancel"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.2241884469985962
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.13350465893745422
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.12385012209415436
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.11753979325294495
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.09344984591007233
+      }
+    ],
+    "scores": [
+      0.2241884469985962,
+      0.13350465893745422,
+      0.12385012209415436,
+      0.11753979325294495,
+      0.09344984591007233
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "query": "包裹走到哪儿了，用哪个号码查？",
+    "category": "delivery",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "delivery-track"
+    ],
+    "retrieved_doc_ids": [
+      "account-phone",
+      "invoice-issue",
+      "payment-coupon",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.3050397038459778
+      },
+      {
+        "rank": 2,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.1902024745941162
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.17891237139701843
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.155741348862648
+      },
+      {
+        "rank": 5,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.1523900181055069
+      }
+    ],
+    "scores": [
+      0.3050397038459778,
+      0.1902024745941162,
+      0.17891237139701843,
+      0.155741348862648,
+      0.1523900181055069
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "query": "货已经发出还能改收货地址不？",
+    "category": "delivery",
+    "difficulty": "hard",
+    "query_type": "near_duplicate_policy",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "delivery-address"
+    ],
+    "retrieved_doc_ids": [
+      "account-close",
+      "refund-eligibility",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.2691381275653839
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.17417281866073608
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.0877264142036438
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.07454638928174973
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.05349956452846527
+      }
+    ],
+    "scores": [
+      0.2691381275653839,
+      0.17417281866073608,
+      0.0877264142036438,
+      0.07454638928174973,
+      0.05349956452846527
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "query": "还没发货，地址填错了，怎么改？",
+    "category": "delivery",
+    "difficulty": "easy",
+    "query_type": "paraphrase",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "delivery-address"
+    ],
+    "retrieved_doc_ids": [
+      "security-otp",
+      "account-phone",
+      "ticket-update",
+      "refund-eligibility",
+      "payment-duplicate"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.356494665145874
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.3017539083957672
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.24711109697818756
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.19710251688957214
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.10674859583377838
+      }
+    ],
+    "scores": [
+      0.356494665145874,
+      0.3017539083957672,
+      0.24711109697818756,
+      0.19710251688957214,
+      0.10674859583377838
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "query": "收货发现包装和商品摔坏了，要留啥？",
+    "category": "delivery",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "delivery-damage"
+    ],
+    "retrieved_doc_ids": [
+      "payment-failed",
+      "delivery-track",
+      "invoice-correct",
+      "refund-eligibility",
+      "delivery-damage"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.18861451745033264
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.16913668811321259
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.15912330150604248
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.13859118521213531
+      },
+      {
+        "rank": 5,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.12263636291027069
+      }
+    ],
+    "scores": [
+      0.18861451745033264,
+      0.16913668811321259,
+      0.15912330150604248,
+      0.13859118521213531,
+      0.12263636291027069
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "query": "运输损坏的举证期限是多久？",
+    "category": "delivery",
+    "difficulty": "hard",
+    "query_type": "professional_terminology",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "delivery-damage"
+    ],
+    "retrieved_doc_ids": [
+      "invoice-correct",
+      "payment-failed",
+      "invoice-issue",
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.29292750358581543
+      },
+      {
+        "rank": 2,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.284920334815979
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.2513153553009033
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.20722898840904236
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.1985754817724228
+      }
+    ],
+    "scores": [
+      0.29292750358581543,
+      0.284920334815979,
+      0.2513153553009033,
+      0.20722898840904236,
+      0.1985754817724228
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "query": "查工单进度",
+    "category": "ticket",
+    "difficulty": "easy",
+    "query_type": "exact_wording",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "ticket-track"
+    ],
+    "retrieved_doc_ids": [
+      "refund-arrival",
+      "delivery-track",
+      "security-otp",
+      "delivery-damage",
+      "refund-digital"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.3684792220592499
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.2996939420700073
+      },
+      {
+        "rank": 3,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.25598281621932983
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.24540071189403534
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.17136500775814056
+      }
+    ],
+    "scores": [
+      0.3684792220592499,
+      0.2996939420700073,
+      0.25598281621932983,
+      0.24540071189403534,
+      0.17136500775814056
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "query": "知道别人的工单号就能看他的处理记录吗？",
+    "category": "ticket",
+    "difficulty": "hard",
+    "query_type": "hard_negative",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "ticket-track"
+    ],
+    "retrieved_doc_ids": [
+      "account-close",
+      "refund-custom",
+      "payment-duplicate",
+      "refund-digital",
+      "security-otp"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.19071412086486816
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.1829008013010025
+      },
+      {
+        "rank": 3,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.13449811935424805
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.12854188680648804
+      },
+      {
+        "rank": 5,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.11618372797966003
+      }
+    ],
+    "scores": [
+      0.19071412086486816,
+      0.1829008013010025,
+      0.13449811935424805,
+      0.12854188680648804,
+      0.11618372797966003
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "query": "客服叫我给旧工单补图片，是要再建一单吗？",
+    "category": "ticket",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "ticket-update"
+    ],
+    "retrieved_doc_ids": [
+      "delivery-damage",
+      "refund-digital",
+      "refund-custom",
+      "invoice-issue",
+      "ticket-update"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.28101515769958496
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.18124741315841675
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.14495119452476501
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.130148246884346
+      },
+      {
+        "rank": 5,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.1081329956650734
+      }
+    ],
+    "scores": [
+      0.28101515769958496,
+      0.18124741315841675,
+      0.14495119452476501,
+      0.130148246884346,
+      0.1081329956650734
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "query": "交易结束后开企业电子发票要填哪些资料？",
+    "category": "invoice",
+    "difficulty": "medium",
+    "query_type": "paraphrase",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "invoice-issue"
+    ],
+    "retrieved_doc_ids": [
+      "payment-coupon",
+      "delivery-damage",
+      "invoice-correct",
+      "delivery-address",
+      "invoice-issue"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.26819097995758057
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-damage",
+        "chunk_id": "delivery-damage:0",
+        "score": 0.23502162098884583
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.2212720364332199
+      },
+      {
+        "rank": 4,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.2179485261440277
+      },
+      {
+        "rank": 5,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.09767515957355499
+      }
+    ],
+    "scores": [
+      0.26819097995758057,
+      0.23502162098884583,
+      0.2212720364332199,
+      0.2179485261440277,
+      0.09767515957355499
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "query": "发票税号错了，改账户资料能自动修正旧票吗？",
+    "category": "invoice",
+    "difficulty": "hard",
+    "query_type": "near_duplicate_policy",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "invoice-correct"
+    ],
+    "retrieved_doc_ids": [
+      "invoice-issue",
+      "security-otp",
+      "refund-eligibility",
+      "security-lock",
+      "refund-custom"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.38172778487205505
+      },
+      {
+        "rank": 2,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.2383817732334137
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-eligibility",
+        "chunk_id": "refund-eligibility:0",
+        "score": 0.21264654397964478
+      },
+      {
+        "rank": 4,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.1394902616739273
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.11508294939994812
+      }
+    ],
+    "scores": [
+      0.38172778487205505,
+      0.2383817732334137,
+      0.21264654397964478,
+      0.1394902616739273,
+      0.11508294939994812
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "query": "所谓客服让我发短信验证码，给吗？",
+    "category": "security",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "security-otp"
+    ],
+    "retrieved_doc_ids": [
+      "refund-digital",
+      "refund-arrival",
+      "invoice-issue",
+      "ticket-track",
+      "payment-failed"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.362883597612381
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.19225934147834778
+      },
+      {
+        "rank": 3,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.17260195314884186
+      },
+      {
+        "rank": 4,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.14843492209911346
+      },
+      {
+        "rank": 5,
+        "doc_id": "payment-failed",
+        "chunk_id": "payment-failed:0",
+        "score": 0.11992248892784119
+      }
+    ],
+    "scores": [
+      0.362883597612381,
+      0.19225934147834778,
+      0.17260195314884186,
+      0.14843492209911346,
+      0.11992248892784119
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "query": "陌生设备登录了我账号，应该咋处理？",
+    "category": "security",
+    "difficulty": "medium",
+    "query_type": "colloquial",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "security-lock"
+    ],
+    "retrieved_doc_ids": [
+      "refund-cancel",
+      "account-password",
+      "account-phone",
+      "account-close",
+      "security-lock"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.21737170219421387
+      },
+      {
+        "rank": 2,
+        "doc_id": "account-password",
+        "chunk_id": "account-password:0",
+        "score": 0.13674776256084442
+      },
+      {
+        "rank": 3,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.10316286981105804
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-close",
+        "chunk_id": "account-close:0",
+        "score": 0.06198775768280029
+      },
+      {
+        "rank": 5,
+        "doc_id": "security-lock",
+        "chunk_id": "security-lock:0",
+        "score": 0.044879086315631866
+      }
+    ],
+    "scores": [
+      0.21737170219421387,
+      0.13674776256084442,
+      0.10316286981105804,
+      0.06198775768280029,
+      0.044879086315631866
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "query": "出现陌生设备后，修改登录密码需要什么验证？",
+    "category": "security",
+    "difficulty": "hard",
+    "query_type": "multi_fact",
+    "answerable": true,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [
+      "security-lock",
+      "account-password"
+    ],
+    "retrieved_doc_ids": [
+      "payment-duplicate",
+      "delivery-address",
+      "ticket-track",
+      "payment-coupon",
+      "refund-cancel"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "payment-duplicate",
+        "chunk_id": "payment-duplicate:0",
+        "score": 0.11583387851715088
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-address",
+        "chunk_id": "delivery-address:0",
+        "score": 0.11392846703529358
+      },
+      {
+        "rank": 3,
+        "doc_id": "ticket-track",
+        "chunk_id": "ticket-track:0",
+        "score": 0.09850887954235077
+      },
+      {
+        "rank": 4,
+        "doc_id": "payment-coupon",
+        "chunk_id": "payment-coupon:0",
+        "score": 0.09297782927751541
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-cancel",
+        "chunk_id": "refund-cancel:0",
+        "score": 0.07554985582828522
+      }
+    ],
+    "scores": [
+      0.11583387851715088,
+      0.11392846703529358,
+      0.09850887954235077,
+      0.09297782927751541,
+      0.07554985582828522
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "query": "这家商城支持比特币提现吗？",
+    "category": "out_of_scope",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "answerable": false,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [],
+    "retrieved_doc_ids": [
+      "account-phone",
+      "delivery-track",
+      "refund-custom",
+      "refund-arrival",
+      "security-otp"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.2809831202030182
+      },
+      {
+        "rank": 2,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.23639118671417236
+      },
+      {
+        "rank": 3,
+        "doc_id": "refund-custom",
+        "chunk_id": "refund-custom:0",
+        "score": 0.1844354271888733
+      },
+      {
+        "rank": 4,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.18208065629005432
+      },
+      {
+        "rank": 5,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.15995386242866516
+      }
+    ],
+    "scores": [
+      0.2809831202030182,
+      0.23639118671417236,
+      0.1844354271888733,
+      0.18208065629005432,
+      0.15995386242866516
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "query": "我的真实订单现在到底退了多少钱？",
+    "category": "out_of_scope",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "answerable": false,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [],
+    "retrieved_doc_ids": [
+      "refund-arrival",
+      "refund-digital",
+      "delivery-track",
+      "invoice-correct",
+      "invoice-issue"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "refund-arrival",
+        "chunk_id": "refund-arrival:0",
+        "score": 0.2510721683502197
+      },
+      {
+        "rank": 2,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.13483044505119324
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.09631867706775665
+      },
+      {
+        "rank": 4,
+        "doc_id": "invoice-correct",
+        "chunk_id": "invoice-correct:0",
+        "score": 0.0889839380979538
+      },
+      {
+        "rank": 5,
+        "doc_id": "invoice-issue",
+        "chunk_id": "invoice-issue:0",
+        "score": 0.0675320029258728
+      }
+    ],
+    "scores": [
+      0.2510721683502197,
+      0.13483044505119324,
+      0.09631867706775665,
+      0.0889839380979538,
+      0.0675320029258728
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "query": "明天某只股票会涨多少？",
+    "category": "out_of_scope",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "answerable": false,
+    "gold_doc_ids": null,
+    "candidate_relevant_doc_ids": [],
+    "retrieved_doc_ids": [
+      "security-otp",
+      "ticket-update",
+      "delivery-track",
+      "account-phone",
+      "refund-digital"
+    ],
+    "raw_retrieval_candidates": [
+      {
+        "rank": 1,
+        "doc_id": "security-otp",
+        "chunk_id": "security-otp:0",
+        "score": 0.2652484178543091
+      },
+      {
+        "rank": 2,
+        "doc_id": "ticket-update",
+        "chunk_id": "ticket-update:0",
+        "score": 0.23586338758468628
+      },
+      {
+        "rank": 3,
+        "doc_id": "delivery-track",
+        "chunk_id": "delivery-track:0",
+        "score": 0.1816881000995636
+      },
+      {
+        "rank": 4,
+        "doc_id": "account-phone",
+        "chunk_id": "account-phone:0",
+        "score": 0.1375550478696823
+      },
+      {
+        "rank": 5,
+        "doc_id": "refund-digital",
+        "chunk_id": "refund-digital:0",
+        "score": 0.13410791754722595
+      }
+    ],
+    "scores": [
+      0.2652484178543091,
+      0.23586338758468628,
+      0.1816881000995636,
+      0.1375550478696823,
+      0.13410791754722595
+    ],
+    "error_category": "unreviewed_gold",
+    "chunking_limitation": false,
+    "automatic_failure_cause": null
+  }
+]

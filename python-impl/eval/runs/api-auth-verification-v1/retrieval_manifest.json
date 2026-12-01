@@ -1,0 +1,49 @@
+{
+  "schema": "api_auth_verification_v1",
+  "status": "completed",
+  "production_identity": {
+    "method": "sha256_manifest",
+    "aggregate_sha256": "1b273ab492e4e55d4c5a72a92289bc88d3299142326274d41cba67357f0d99fe",
+    "files": {
+      ".env.example": "b2c4b7e3fb55dffc3378bdc93401d0ce12fab75774dae7728c62f16565920263",
+      "agents/__init__.py": "9e56d22fe1a798f9931818731a4f2ad03776860dc130b7c18d93d5898a195c9f",
+      "agents/compliance_checker.py": "a5cb3b64f58c55bc501cf259c4551f8ced209f80a73b080d01ad2f45e832a696",
+      "agents/intent_router.py": "d7145edc4bfcca03f1d76a9bcee267bac7ee7275a0e0bb2bf41b512d8128a71a",
+      "agents/knowledge_rag.py": "19adce747117220e17f7c926be64383e9faa72295043f7699e362b236ceabeb8",
+      "agents/supervisor.py": "7f720b72ab941775ed4091c2f64344b6766670ef299f041078464c7a72acaf01",
+      "agents/ticket_handler.py": "6d966589bd4b25c7e6c40f2fc73501dc8ae42c8e58c48e63783850f05bfb5e9f",
+      "api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "api/auth.py": "4b49455d956e75eac3670507ebac94f013d4e6a637d3d43878c5c8a03ddb6da6",
+      "api/main.py": "252435a9b0c4d82df8bd3d2af322f7d74a8a5d96a4aa922b45dbc287810b086b",
+      "Dockerfile": "9047f814a751720301657e36d3c86562bfa944d4bd9609e1074fbe98d569e31a",
+      "frontend/app.js": "0972cf28380c5b14709441bfae4b4f367ba6342027f3d111b098a3e06ebdbf99",
+      "frontend/index.html": "d07b2f5f08b7c6e10cb2f42dd258c8843f8326ca5665dfcecabf6df123bd8c20",
+      "frontend/styles.css": "3e5be7b64358264a9debc0b21246505023014077059bf2006f45c76d0fcafec0",
+      "mcp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mcp/mcp_server.py": "19f1b2dbc806db5ad12dc6392bb7445baaa555c0251dc94bf767ea03114dcccc",
+      "mcp/ticket_contracts.py": "b7d836920a3b278beed5048b5badf2588944a1e946b108429594281954c991bf",
+      "mcp/ticket_store.py": "2171763243e6218dba78276450ec1df7d20b42c31121885b23495f65e6d21d0c",
+      "mcp/ticket_tools.py": "daedc86e234147f770c32d30014826bc89782a0c2adacdd045273d56db2ff622",
+      "mcp/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory/__init__.py": "5367bee20a18f88c51230b3d09c47c8314bcaf59e4c4a358f427dadd78a5a37b",
+      "memory/context.py": "e0f846f91bc4ba6ab05945ad12858e3fa3297682d1cb165d3aa46a95098a72e0",
+      "memory/embeddings.py": "7225f78d6f70b0312c2259da5e1aa804d27aa4529d7c6c130fb2faa65a7e8c80",
+      "memory/entities.py": "933beca2f1fbbc897a39e2f5f6d849a5187065c7d4f8d12acc9bd7d236aaa7eb",
+      "memory/long_term.py": "8c143b7a65841d8b78bca9d08566afd3821f96d657e334104c7248f9f582f6b3",
+      "memory/short_term.py": "f7ae0d00c0ae4815d2f07d2572779f226b52e8c98fefa0432add58cb789bffd1",
+      "memory/working_memory.py": "1b4d4f001ff49c7c4a6de58d64dcf901e70516b76e3b58191b14b9b84b72f80f",
+      "requirements-embedding.txt": "f3c090784ced60547dd9819d2dca4f379311a8d54ddbddf0b49b22b780a744e2",
+      "requirements.txt": "0614ee23af58f9a8a66990931a4211d80ac1d2788211d8305df0092039316d22",
+      "scripts/setup_local_auth.py": "49022ef1a9cb3bce3e00f14e718afccf5f4588039c30639c06752aabecfed7c7",
+      "tracing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tracing/otel_config.py": "7c10a8f0ce22d18292792478a3fb1b717a7cecdaa4484f74e366e92d842572fc"
+    }
+  },
+  "created_at": "2026-10-12T06:13:08.227935+00:00",
+  "model_quality_metrics": null,
+  "artifact_sha256": {
+    "historical_integrity.json": "5f37dd0f2f8f0c5896802ecc57854136194d63ce6882ba0e1edcfa4dfb87aa35",
+    "result.json": "60957419af72343b338c6ef2a465fa4b20d1b541596ed5237493d187ca5f40d7",
+    "unittest.txt": "4753cf58013b87aab45b8ab39a530eafc699ee89e1cec6384ac907515fc9f1d9"
+  }
+}

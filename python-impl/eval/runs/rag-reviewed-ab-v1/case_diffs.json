@@ -1,0 +1,923 @@
+[
+  {
+    "case_id": "rag-dev.q001",
+    "query": "退款到账时间是多少？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-eligibility",
+      "ticket-update",
+      "ticket-track",
+      "delivery-damage",
+      "account-password"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-digital",
+      "delivery-track"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "query": "退款的钱什么时候能回来？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-eligibility",
+      "refund-arrival",
+      "account-password",
+      "ticket-update",
+      "invoice-issue"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-digital",
+      "refund-eligibility",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": 2,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "query": "退回购买款项要等几个工作日？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "delivery-address",
+      "payment-coupon",
+      "delivery-damage",
+      "account-password",
+      "account-close"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "query": "原路退款的清算周期包含节假日吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-eligibility",
+      "refund-custom",
+      "ticket-track",
+      "delivery-track",
+      "refund-cancel"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility",
+      "refund-digital",
+      "delivery-track"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "query": "申请退款已过去五天，可还没有审核通过，能按到账超时投诉吗？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "invoice-correct",
+      "security-otp",
+      "account-phone",
+      "account-close",
+      "payment-failed"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "query": "普通商品没用过，签收六天，包装完整，可以不要了吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-eligibility"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "payment-coupon",
+      "account-phone",
+      "payment-duplicate",
+      "delivery-address",
+      "ticket-update"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-custom",
+      "account-close"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 2,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "query": "刻了名字的杯子也能七天无理由退吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-custom"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-eligibility",
+      "refund-custom",
+      "security-otp",
+      "account-password",
+      "refund-cancel"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-custom",
+      "refund-digital",
+      "refund-eligibility",
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "first_relevant_rank_before": 2,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "query": "数字兑换码还没激活，买了12小时，能退不？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-digital"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "delivery-address",
+      "invoice-issue",
+      "ticket-track",
+      "invoice-correct",
+      "payment-coupon"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-digital",
+      "refund-cancel",
+      "refund-eligibility",
+      "refund-custom",
+      "security-lock"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "query": "还没发货能取消吗？取消后钱多久到？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "invoice-correct",
+      "refund-digital",
+      "invoice-issue",
+      "ticket-track",
+      "delivery-damage"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-cancel",
+      "refund-eligibility",
+      "refund-arrival",
+      "refund-digital",
+      "account-close"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "query": "已发货能直接取消订单吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "refund-cancel"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "payment-duplicate",
+      "account-close",
+      "security-lock",
+      "security-otp",
+      "delivery-address"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-cancel",
+      "account-close",
+      "delivery-address",
+      "delivery-track",
+      "refund-eligibility"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "query": "忘了登录密码咋办？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-phone",
+      "refund-cancel",
+      "security-otp",
+      "delivery-track",
+      "refund-custom"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp",
+      "account-close",
+      "account-phone"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "query": "重置登录口令需要什么验证？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "account-close",
+      "refund-digital",
+      "security-otp",
+      "account-phone",
+      "payment-duplicate"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "account-password",
+      "account-phone",
+      "security-lock",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "query": "旧手机卡丢了，收不到码，怎么换绑定号码？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "account-phone"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "delivery-track",
+      "refund-cancel",
+      "invoice-correct",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "account-phone",
+      "delivery-address",
+      "invoice-correct",
+      "account-password",
+      "security-lock"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "query": "注销账号前还有未完成订单该怎么办？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "account-close"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "invoice-correct",
+      "ticket-track",
+      "account-close",
+      "refund-custom",
+      "delivery-track"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "payment-duplicate",
+      "delivery-address",
+      "delivery-track"
+    ],
+    "first_relevant_rank_before": 3,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "query": "登录密码和支付密码一样吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "payment-duplicate",
+      "invoice-correct",
+      "payment-coupon",
+      "payment-failed",
+      "ticket-track"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp",
+      "payment-duplicate",
+      "payment-failed"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "query": "同一单扣了两次钱，要给客服什么凭证？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-close",
+      "security-otp",
+      "payment-coupon",
+      "invoice-issue",
+      "refund-digital"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "payment-duplicate",
+      "invoice-correct",
+      "refund-cancel",
+      "invoice-issue",
+      "delivery-track"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "query": "支付失败是不是说明重复扣款了？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-custom",
+      "refund-arrival",
+      "ticket-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "payment-duplicate",
+      "payment-failed",
+      "invoice-correct",
+      "refund-cancel",
+      "account-close"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "query": "支付状态不明，我要再付一遍吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "payment-failed"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-password",
+      "refund-eligibility",
+      "ticket-track",
+      "invoice-correct",
+      "ticket-update"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "invoice-correct",
+      "refund-cancel",
+      "account-close"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "query": "满减券的门槛金额能不能包含运费？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-phone",
+      "refund-custom",
+      "invoice-correct",
+      "invoice-issue",
+      "payment-duplicate"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "payment-coupon",
+      "invoice-issue",
+      "refund-cancel",
+      "payment-duplicate",
+      "refund-eligibility"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "query": "一单能叠两张满100减10吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-password",
+      "refund-digital",
+      "refund-eligibility",
+      "security-otp",
+      "refund-cancel"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "payment-coupon",
+      "payment-duplicate",
+      "refund-cancel",
+      "invoice-correct",
+      "refund-eligibility"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "query": "包裹走到哪儿了，用哪个号码查？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "account-phone",
+      "invoice-issue",
+      "payment-coupon",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "delivery-track",
+      "delivery-damage",
+      "delivery-address",
+      "ticket-track",
+      "account-phone"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "query": "货已经发出还能改收货地址不？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-close",
+      "refund-eligibility",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "delivery-address",
+      "account-phone",
+      "invoice-correct",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "first_relevant_rank_before": 5,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "query": "还没发货，地址填错了，怎么改？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "security-otp",
+      "account-phone",
+      "ticket-update",
+      "refund-eligibility",
+      "payment-duplicate"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "delivery-address",
+      "invoice-correct",
+      "refund-cancel",
+      "account-phone",
+      "delivery-track"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "query": "收货发现包装和商品摔坏了，要留啥？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "delivery-damage"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "payment-failed",
+      "delivery-track",
+      "invoice-correct",
+      "refund-eligibility",
+      "delivery-damage"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "delivery-address",
+      "refund-cancel",
+      "refund-custom"
+    ],
+    "first_relevant_rank_before": 5,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "query": "运输损坏的举证期限是多久？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "invoice-correct",
+      "payment-failed",
+      "invoice-issue",
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "delivery-damage",
+      "refund-arrival",
+      "delivery-track",
+      "refund-eligibility",
+      "refund-digital"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "query": "查工单进度",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "refund-arrival",
+      "delivery-track",
+      "security-otp",
+      "delivery-damage",
+      "refund-digital"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "ticket-track",
+      "delivery-track",
+      "ticket-update",
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "query": "知道别人的工单号就能看他的处理记录吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "ticket-track"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "account-close",
+      "refund-custom",
+      "payment-duplicate",
+      "refund-digital",
+      "security-otp"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "ticket-track",
+      "delivery-track",
+      "payment-duplicate",
+      "ticket-update",
+      "account-phone"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "query": "客服叫我给旧工单补图片，是要再建一单吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "ticket-update"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "delivery-damage",
+      "refund-digital",
+      "refund-custom",
+      "invoice-issue",
+      "ticket-update"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "ticket-update",
+      "ticket-track",
+      "invoice-correct",
+      "payment-duplicate",
+      "account-phone"
+    ],
+    "first_relevant_rank_before": 5,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "query": "交易结束后开企业电子发票要填哪些资料？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "invoice-issue"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "payment-coupon",
+      "delivery-damage",
+      "invoice-correct",
+      "delivery-address",
+      "invoice-issue"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "invoice-issue",
+      "invoice-correct",
+      "ticket-update",
+      "refund-eligibility",
+      "delivery-address"
+    ],
+    "first_relevant_rank_before": 5,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "query": "发票税号错了，改账户资料能自动修正旧票吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "invoice-correct"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "invoice-issue",
+      "security-otp",
+      "refund-eligibility",
+      "security-lock",
+      "refund-custom"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "invoice-correct",
+      "invoice-issue",
+      "delivery-address",
+      "ticket-update",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "query": "所谓客服让我发短信验证码，给吗？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "security-otp"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-digital",
+      "refund-arrival",
+      "invoice-issue",
+      "ticket-track",
+      "payment-failed"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "security-otp",
+      "account-phone",
+      "security-lock",
+      "account-password",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "query": "陌生设备登录了我账号，应该咋处理？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "security-lock"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "refund-cancel",
+      "account-password",
+      "account-phone",
+      "account-close",
+      "security-lock"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "security-lock",
+      "account-close",
+      "account-phone",
+      "account-password",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": 5,
+    "first_relevant_rank_after": 1,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "query": "出现陌生设备后，修改登录密码需要什么验证？",
+    "answerable": true,
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "deterministic_retrieved_doc_ids": [
+      "payment-duplicate",
+      "delivery-address",
+      "ticket-track",
+      "payment-coupon",
+      "refund-cancel"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone",
+      "security-otp",
+      "invoice-correct"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": 2,
+    "change": "improved",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "query": "这家商城支持比特币提现吗？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "account-phone",
+      "delivery-track",
+      "refund-custom",
+      "refund-arrival",
+      "security-otp"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-eligibility",
+      "payment-failed",
+      "refund-digital",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "query": "我的真实订单现在到底退了多少钱？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "refund-arrival",
+      "refund-digital",
+      "delivery-track",
+      "invoice-correct",
+      "invoice-issue"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "refund-cancel",
+      "delivery-track",
+      "payment-duplicate",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "query": "明天某只股票会涨多少？",
+    "answerable": false,
+    "gold_doc_ids": [],
+    "deterministic_retrieved_doc_ids": [
+      "security-otp",
+      "ticket-update",
+      "delivery-track",
+      "account-phone",
+      "refund-digital"
+    ],
+    "semantic_retrieved_doc_ids": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct",
+      "refund-digital",
+      "refund-cancel"
+    ],
+    "first_relevant_rank_before": null,
+    "first_relevant_rank_after": null,
+    "change": "not_applicable_unanswerable",
+    "automatic_failure_cause": null
+  }
+]

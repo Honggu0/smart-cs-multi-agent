@@ -1,0 +1,10 @@
+# Local credentials and runtime data. Never include these in evaluation artifacts.
+.env
+.local/
+venv/
+.venv*/
+__pycache__/
+*.pyc
+.ruff_cache/
+vector_store/
+.*-test-output.log

@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "ticket_cases": 9,
+  "unexpected_regression": 0,
+  "restart": {
+    "case_id": "ticket.repository_restart",
+    "before": {
+      "status": "not_found",
+      "classification": "KNOWN_RISK"
+    },
+    "after": {
+      "status": "success",
+      "fields_preserved": true
+    },
+    "cross_owner_status": "forbidden",
+    "kind": "intentional_behavior_change"
+  },
+  "model_quality_metrics": null
+}

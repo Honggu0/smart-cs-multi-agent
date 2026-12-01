@@ -1,0 +1,14 @@
+{
+  "fixture_version": "v1",
+  "evaluation_kind": "engineering_failure_characterization",
+  "model": "FakeLLM",
+  "source_identity_method": "sha256_manifest",
+  "checkpoint": "real production MemorySaver",
+  "redis": "RecordingRedis or unavailable service boundary; not live Redis",
+  "retrieval": "StaticRetriever; actual RAG process and reranker",
+  "network": "blocked during case execution",
+  "oracle": "expected_current_behavior",
+  "future_contract": "desired_future_behavior; descriptive only",
+  "model_quality_metrics": null,
+  "real_quality_evaluation": "not implemented"
+}

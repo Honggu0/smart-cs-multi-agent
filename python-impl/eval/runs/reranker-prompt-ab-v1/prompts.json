@@ -1,0 +1,16 @@
+{
+  "prompt_v1": {
+    "full_template_text": "[{\"type\":\"system\",\"content\":\"你是一个文档相关性排序专家。\"},{\"type\":\"human\",\"content\":\"用户查询: {query}\\n\\n候选文档:\\n{doc_summaries}\\n\\n请返回最相关的{top_k}个文档的索引号，用逗号分隔，如: 0,2,4\"}]",
+    "sha256": "0340d7d0ff645d46ac4611874b8a5853d99d5d695b3f20d910d17d1f5fa2d955",
+    "system": "你是一个文档相关性排序专家。",
+    "human_template": "用户查询: {query}\n\n候选文档:\n{doc_summaries}\n\n请返回最相关的{top_k}个文档的索引号，用逗号分隔，如: 0,2,4",
+    "serialization": "UTF-8 canonical role/content JSON; rendered prompts also saved per call"
+  },
+  "prompt_v2_specific_evidence": {
+    "full_template_text": "[{\"type\":\"system\",\"content\":\"你是一个文档相关性排序专家。\\n按文档是否直接支持回答用户的具体问题排序。区分背景/场景相关、直接回答证据、辅助上下文和误导性近邻。优先级：直接回答证据 > 回答多个部分所必需的联合证据 > 有用上下文 > 仅主题相似。优先选择包含所问具体事实、规则、条件、要求、权限、禁止事项或操作步骤的文档；不要仅因文档匹配背景、实体或主题就将其排在直接回答所问条件的文档之前。多部分问题应保留回答各部分所需的文档。只返回候选索引，不输出解释。\"},{\"type\":\"human\",\"content\":\"用户查询: {query}\\n\\n候选文档:\\n{doc_summaries}\\n\\n请返回最相关的{top_k}个文档的索引号，用逗号分隔，如: 0,2,4\"}]",
+    "sha256": "82077ece6d04e90923d9acb513882291724c7fc43139891cd9b82b9af7c72ac2",
+    "system": "你是一个文档相关性排序专家。\n按文档是否直接支持回答用户的具体问题排序。区分背景/场景相关、直接回答证据、辅助上下文和误导性近邻。优先级：直接回答证据 > 回答多个部分所必需的联合证据 > 有用上下文 > 仅主题相似。优先选择包含所问具体事实、规则、条件、要求、权限、禁止事项或操作步骤的文档；不要仅因文档匹配背景、实体或主题就将其排在直接回答所问条件的文档之前。多部分问题应保留回答各部分所需的文档。只返回候选索引，不输出解释。",
+    "human_template": "用户查询: {query}\n\n候选文档:\n{doc_summaries}\n\n请返回最相关的{top_k}个文档的索引号，用逗号分隔，如: 0,2,4",
+    "serialization": "UTF-8 canonical role/content JSON; rendered prompts also saved per call"
+  }
+}

@@ -1,0 +1,2 @@
+# Development tooling only. unittest is included in Python; do not replace requirements.txt.
+ruff==0.11.13

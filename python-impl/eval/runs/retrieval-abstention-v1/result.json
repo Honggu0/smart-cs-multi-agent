@@ -1,0 +1,2054 @@
+{
+  "selected": {
+    "signal": "top1_score",
+    "threshold": 0.545205295085907,
+    "sample_count": 18,
+    "answerable_count": 14,
+    "unanswerable_count": 4,
+    "answerable_accept_rate": 1.0,
+    "unanswerable_reject_rate": 0.5,
+    "false_abstention_count": 0,
+    "false_accept_count": 2,
+    "false_abstention_rate": 0.0,
+    "false_acceptance_rate": 0.5,
+    "balanced_accuracy": 0.75,
+    "feasible": true
+  },
+  "per_signal_calibration_choices": {
+    "top1_score": {
+      "signal": "top1_score",
+      "threshold": 0.545205295085907,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 0,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.75,
+      "feasible": true
+    },
+    "top1_top2_margin": {
+      "signal": "top1_top2_margin",
+      "threshold": 0.0051033496856689444,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    "reranked_top1_original_similarity": {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.545205295085907,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 0,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.75,
+      "feasible": true
+    }
+  },
+  "calibration_sweep": [
+    {
+      "signal": "top1_score",
+      "threshold": 0.5066567659378051,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.5066567659378052,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.513945996761322,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.25,
+      "false_abstention_count": 0,
+      "false_accept_count": 3,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 0.75,
+      "balanced_accuracy": 0.625,
+      "feasible": true
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.545205295085907,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 0,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.75,
+      "feasible": true
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.5539186000823975,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.9285714285714286,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 1,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.07142857142857142,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.7142857142857143,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.5761373043060303,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 2,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.6785714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.6061767339706421,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.75,
+      "false_abstention_count": 2,
+      "false_accept_count": 1,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 0.25,
+      "balanced_accuracy": 0.8035714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.6206161379814148,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7857142857142857,
+      "unanswerable_reject_rate": 0.75,
+      "false_abstention_count": 3,
+      "false_accept_count": 1,
+      "false_abstention_rate": 0.21428571428571427,
+      "false_acceptance_rate": 0.25,
+      "balanced_accuracy": 0.7678571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.636069655418396,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7857142857142857,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 3,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.21428571428571427,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8928571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.6530877351760864,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7142857142857143,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 4,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.2857142857142857,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8571428571428572,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.6598842144012451,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.6428571428571429,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 5,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.35714285714285715,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8214285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.6748431324958801,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.5714285714285714,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 6,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.42857142857142855,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.7857142857142857,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.6752938032150269,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.5,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 7,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.5,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.75,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.7029297947883606,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.42857142857142855,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 8,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.5714285714285714,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.7142857142857143,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.7069449424743652,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.35714285714285715,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 9,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.6428571428571429,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6785714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.7080528140068054,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.2857142857142857,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 10,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.7142857142857143,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6428571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.7484588027000427,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.21428571428571427,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 11,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.7857142857142857,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6071428571428571,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.7574684619903564,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.14285714285714285,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 12,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.8571428571428571,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5714285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.781654953956604,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.07142857142857142,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 13,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.9285714285714286,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5357142857142857,
+      "feasible": false
+    },
+    {
+      "signal": "top1_score",
+      "threshold": 0.7816549539566041,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.0,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 14,
+      "false_accept_count": 0,
+      "false_abstention_rate": 1.0,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.0051033496856689444,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.005103349685668945,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.008503139019012451,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.9285714285714286,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 1,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.07142857142857142,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.4642857142857143,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.008834242820739746,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 2,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.42857142857142855,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.010793328285217285,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.25,
+      "false_abstention_count": 2,
+      "false_accept_count": 3,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 0.75,
+      "balanced_accuracy": 0.5535714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.028325676918029785,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 2,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.6785714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.058226704597473145,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7857142857142857,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 3,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.21428571428571427,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.6428571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.06281322240829468,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7142857142857143,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 4,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.2857142857142857,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.6071428571428572,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.07821092009544373,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.6428571428571429,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 5,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.35714285714285715,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.5714285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.09047502279281616,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.6428571428571429,
+      "unanswerable_reject_rate": 0.75,
+      "false_abstention_count": 5,
+      "false_accept_count": 1,
+      "false_abstention_rate": 0.35714285714285715,
+      "false_acceptance_rate": 0.25,
+      "balanced_accuracy": 0.6964285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.10650879144668579,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.6428571428571429,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 5,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.35714285714285715,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8214285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.11062073707580566,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.5714285714285714,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 6,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.42857142857142855,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.7857142857142857,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.12146145105361938,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.5,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 7,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.5,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.75,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.12481689453125,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.42857142857142855,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 8,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.5714285714285714,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.7142857142857143,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.15654146671295166,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.35714285714285715,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 9,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.6428571428571429,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6785714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.15831273794174194,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.2857142857142857,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 10,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.7142857142857143,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6428571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.16094458103179932,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.21428571428571427,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 11,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.7857142857142857,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6071428571428571,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.18022692203521729,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.14285714285714285,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 12,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.8571428571428571,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5714285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.20347043871879578,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.07142857142857142,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 13,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.9285714285714286,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5357142857142857,
+      "feasible": false
+    },
+    {
+      "signal": "top1_top2_margin",
+      "threshold": 0.2034704387187958,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.0,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 14,
+      "false_accept_count": 0,
+      "false_abstention_rate": 1.0,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.49586343765258784,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.4958634376525879,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.0,
+      "false_abstention_count": 0,
+      "false_accept_count": 4,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 1.0,
+      "balanced_accuracy": 0.5,
+      "feasible": true
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.513945996761322,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.25,
+      "false_abstention_count": 0,
+      "false_accept_count": 3,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 0.75,
+      "balanced_accuracy": 0.625,
+      "feasible": true
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.545205295085907,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 1.0,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 0,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.0,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.75,
+      "feasible": true
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.5488152503967285,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.9285714285714286,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 1,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.07142857142857142,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.7142857142857143,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.5761373043060303,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.5,
+      "false_abstention_count": 2,
+      "false_accept_count": 2,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 0.5,
+      "balanced_accuracy": 0.6785714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.6061767339706421,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.8571428571428571,
+      "unanswerable_reject_rate": 0.75,
+      "false_abstention_count": 2,
+      "false_accept_count": 1,
+      "false_abstention_rate": 0.14285714285714285,
+      "false_acceptance_rate": 0.25,
+      "balanced_accuracy": 0.8035714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.611781895160675,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7857142857142857,
+      "unanswerable_reject_rate": 0.75,
+      "false_abstention_count": 3,
+      "false_accept_count": 1,
+      "false_abstention_rate": 0.21428571428571427,
+      "false_acceptance_rate": 0.25,
+      "balanced_accuracy": 0.7678571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.636069655418396,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7857142857142857,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 3,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.21428571428571427,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8928571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.6530877351760864,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.7142857142857143,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 4,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.2857142857142857,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8571428571428572,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.6598842144012451,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.6428571428571429,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 5,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.35714285714285715,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.8214285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.6748431324958801,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.5714285714285714,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 6,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.42857142857142855,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.7857142857142857,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.6752938032150269,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.5,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 7,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.5,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.75,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.7029297947883606,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.42857142857142855,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 8,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.5714285714285714,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.7142857142857143,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.7069449424743652,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.35714285714285715,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 9,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.6428571428571429,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6785714285714286,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.7080528140068054,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.2857142857142857,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 10,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.7142857142857143,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6428571428571428,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.7484588027000427,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.21428571428571427,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 11,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.7857142857142857,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.6071428571428571,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.7574684619903564,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.14285714285714285,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 12,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.8571428571428571,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5714285714285714,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.781654953956604,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.07142857142857142,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 13,
+      "false_accept_count": 0,
+      "false_abstention_rate": 0.9285714285714286,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5357142857142857,
+      "feasible": false
+    },
+    {
+      "signal": "reranked_top1_original_similarity",
+      "threshold": 0.7816549539566041,
+      "sample_count": 18,
+      "answerable_count": 14,
+      "unanswerable_count": 4,
+      "answerable_accept_rate": 0.0,
+      "unanswerable_reject_rate": 1.0,
+      "false_abstention_count": 14,
+      "false_accept_count": 0,
+      "false_abstention_rate": 1.0,
+      "false_acceptance_rate": 0.0,
+      "balanced_accuracy": 0.5,
+      "feasible": false
+    }
+  ],
+  "held_out": {
+    "sample_count": 18,
+    "answerable_count": 14,
+    "unanswerable_count": 4,
+    "answerable_accept_rate": 1.0,
+    "unanswerable_reject_rate": 0.25,
+    "false_abstention_count": 0,
+    "false_accept_count": 3,
+    "false_abstention_rate": 0.0,
+    "false_acceptance_rate": 0.75,
+    "balanced_accuracy": 0.625
+  },
+  "evaluation_quality": {
+    "all_answerable_count": 14,
+    "accepted_answerable_count": 14,
+    "rejected_answerable_count": 0,
+    "before_gate": {
+      "recall_at_1": 0.9285714285714286,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 0.9642857142857143
+    },
+    "accepted_only": {
+      "recall_at_1": 0.9285714285714286,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 0.9642857142857143
+    },
+    "rejected_only": {
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "mrr_at_3": null
+    },
+    "coverage_weighted_zero_for_abstentions": {
+      "recall_at_1": 0.9285714285714286,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 0.9642857142857143
+    },
+    "acceptance_by_slice": {
+      "difficulty": {
+        "easy": {
+          "answerable_count": 3,
+          "accepted_count": 3,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "hard": {
+          "answerable_count": 6,
+          "accepted_count": 6,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 0.8333333333333334,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 0.9166666666666666
+          }
+        },
+        "medium": {
+          "answerable_count": 5,
+          "accepted_count": 5,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        }
+      },
+      "category": {
+        "account": {
+          "answerable_count": 4,
+          "accepted_count": 4,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "delivery": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "invoice": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "payment": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "refund": {
+          "answerable_count": 4,
+          "accepted_count": 4,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "security": {
+          "answerable_count": 2,
+          "accepted_count": 2,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 0.75
+          }
+        },
+        "ticket": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        }
+      },
+      "query_type": {
+        "colloquial": {
+          "answerable_count": 6,
+          "accepted_count": 6,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "exact_wording": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "hard_negative": {
+          "answerable_count": 3,
+          "accepted_count": 3,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 0.6666666666666666,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 0.8333333333333334
+          }
+        },
+        "near_duplicate_policy": {
+          "answerable_count": 2,
+          "accepted_count": 2,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "paraphrase": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        },
+        "professional_terminology": {
+          "answerable_count": 1,
+          "accepted_count": 1,
+          "accept_rate": 1.0,
+          "accepted_quality": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 1.0
+          }
+        }
+      }
+    }
+  },
+  "false_abstentions": [],
+  "false_acceptances": [
+    {
+      "case_id": "rag-dev.q012",
+      "query": "重置登录口令需要什么验证？",
+      "answerable": false,
+      "difficulty": "medium",
+      "category": "account",
+      "query_type": "synonym",
+      "unanswerable_type": "policy-gap",
+      "signals": {
+        "top1_score": 0.5671722888946533,
+        "top1_top2_margin": 0.03456223011016846,
+        "reranked_top1_original_similarity": 0.5671722888946533
+      },
+      "reranked_top3": [
+        "account-password",
+        "account-phone",
+        "security-lock"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "evaluation",
+      "gate_accepted": true
+    },
+    {
+      "case_id": "rag-dev.q026",
+      "query": "查工单进度",
+      "answerable": false,
+      "difficulty": "easy",
+      "category": "ticket",
+      "query_type": "exact_wording",
+      "unanswerable_type": "requires-live-business-data",
+      "signals": {
+        "top1_score": 0.6465059518814087,
+        "top1_top2_margin": 0.09980523586273193,
+        "reranked_top1_original_similarity": 0.6465059518814087
+      },
+      "reranked_top3": [
+        "ticket-track",
+        "ticket-update",
+        "delivery-track"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "evaluation",
+      "gate_accepted": true
+    },
+    {
+      "case_id": "rag-dev.q035",
+      "query": "我的真实订单现在到底退了多少钱？",
+      "answerable": false,
+      "difficulty": "hard",
+      "category": "out_of_scope",
+      "query_type": "unanswerable",
+      "unanswerable_type": "out-of-scope",
+      "signals": {
+        "top1_score": 0.5480079650878906,
+        "top1_top2_margin": 0.024817287921905518,
+        "reranked_top1_original_similarity": 0.5480079650878906
+      },
+      "reranked_top3": [
+        "refund-cancel",
+        "refund-arrival",
+        "refund-eligibility"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "evaluation",
+      "gate_accepted": true
+    }
+  ],
+  "focus_cases": [
+    {
+      "case_id": "rag-dev.q005",
+      "query": "申请退款已过去五天，可还没有审核通过，能按到账超时投诉吗？",
+      "answerable": false,
+      "difficulty": "hard",
+      "category": "refund",
+      "query_type": "hard_negative",
+      "unanswerable_type": "policy-gap",
+      "signals": {
+        "top1_score": 0.6206161379814148,
+        "top1_top2_margin": 0.008834242820739746,
+        "reranked_top1_original_similarity": 0.611781895160675
+      },
+      "reranked_top3": [
+        "refund-arrival",
+        "refund-cancel",
+        "refund-eligibility"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "calibration",
+      "gate_accepted": true
+    },
+    {
+      "case_id": "rag-dev.q034",
+      "query": "这家商城支持比特币提现吗？",
+      "answerable": false,
+      "difficulty": "hard",
+      "category": "out_of_scope",
+      "query_type": "unanswerable",
+      "unanswerable_type": "out-of-scope",
+      "signals": {
+        "top1_score": 0.5066567659378052,
+        "top1_top2_margin": 0.010793328285217285,
+        "reranked_top1_original_similarity": 0.4958634376525879
+      },
+      "reranked_top3": [
+        "payment-failed",
+        "security-lock",
+        "payment-duplicate"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "calibration",
+      "gate_accepted": false
+    },
+    {
+      "case_id": "rag-dev.q035",
+      "query": "我的真实订单现在到底退了多少钱？",
+      "answerable": false,
+      "difficulty": "hard",
+      "category": "out_of_scope",
+      "query_type": "unanswerable",
+      "unanswerable_type": "out-of-scope",
+      "signals": {
+        "top1_score": 0.5480079650878906,
+        "top1_top2_margin": 0.024817287921905518,
+        "reranked_top1_original_similarity": 0.5480079650878906
+      },
+      "reranked_top3": [
+        "refund-cancel",
+        "refund-arrival",
+        "refund-eligibility"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "evaluation",
+      "gate_accepted": true
+    },
+    {
+      "case_id": "rag-dev.q036",
+      "query": "明天某只股票会涨多少？",
+      "answerable": false,
+      "difficulty": "hard",
+      "category": "out_of_scope",
+      "query_type": "unanswerable",
+      "unanswerable_type": "out-of-scope",
+      "signals": {
+        "top1_score": 0.2923342287540436,
+        "top1_top2_margin": 0.013136833906173706,
+        "reranked_top1_original_similarity": 0.2923342287540436
+      },
+      "reranked_top3": [
+        "invoice-issue",
+        "payment-coupon",
+        "invoice-correct"
+      ],
+      "ranking": {
+        "first_gold_rank": null,
+        "gold_count": 0,
+        "gold_in_top1": 0,
+        "gold_in_top3": 0,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "hit_at_1": null,
+        "hit_at_3": null,
+        "mrr_at_3": null
+      },
+      "split": "evaluation",
+      "gate_accepted": false
+    }
+  ],
+  "unanswerable_types": {
+    "out-of-scope": {
+      "count": 2,
+      "rejected_count": 1,
+      "case_ids": [
+        "rag-dev.q035",
+        "rag-dev.q036"
+      ]
+    },
+    "policy-gap": {
+      "count": 1,
+      "rejected_count": 0,
+      "case_ids": [
+        "rag-dev.q012"
+      ]
+    },
+    "requires-live-business-data": {
+      "count": 1,
+      "rejected_count": 0,
+      "case_ids": [
+        "rag-dev.q026"
+      ]
+    }
+  },
+  "repeat_sensitivity": [
+    {
+      "repetition": 1,
+      "fixed_threshold": 0.545205295085907,
+      "held_out": {
+        "sample_count": 18,
+        "answerable_count": 14,
+        "unanswerable_count": 4,
+        "answerable_accept_rate": 1.0,
+        "unanswerable_reject_rate": 0.25,
+        "false_abstention_count": 0,
+        "false_accept_count": 3,
+        "false_abstention_rate": 0.0,
+        "false_acceptance_rate": 0.75,
+        "balanced_accuracy": 0.625
+      },
+      "quality": {
+        "all_answerable_count": 14,
+        "accepted_answerable_count": 14,
+        "rejected_answerable_count": 0,
+        "before_gate": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "accepted_only": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "rejected_only": {
+          "recall_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null
+        },
+        "coverage_weighted_zero_for_abstentions": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "acceptance_by_slice": {
+          "difficulty": {
+            "easy": {
+              "answerable_count": 3,
+              "accepted_count": 3,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "hard": {
+              "answerable_count": 6,
+              "accepted_count": 6,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.8333333333333334,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.9166666666666666
+              }
+            },
+            "medium": {
+              "answerable_count": 5,
+              "accepted_count": 5,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          },
+          "category": {
+            "account": {
+              "answerable_count": 4,
+              "accepted_count": 4,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "delivery": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "invoice": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "payment": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "refund": {
+              "answerable_count": 4,
+              "accepted_count": 4,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "security": {
+              "answerable_count": 2,
+              "accepted_count": 2,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.5,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.75
+              }
+            },
+            "ticket": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          },
+          "query_type": {
+            "colloquial": {
+              "answerable_count": 6,
+              "accepted_count": 6,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "exact_wording": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "hard_negative": {
+              "answerable_count": 3,
+              "accepted_count": 3,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.6666666666666666,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.8333333333333334
+              }
+            },
+            "near_duplicate_policy": {
+              "answerable_count": 2,
+              "accepted_count": 2,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "paraphrase": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "professional_terminology": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "repetition": 2,
+      "fixed_threshold": 0.545205295085907,
+      "held_out": {
+        "sample_count": 18,
+        "answerable_count": 14,
+        "unanswerable_count": 4,
+        "answerable_accept_rate": 1.0,
+        "unanswerable_reject_rate": 0.25,
+        "false_abstention_count": 0,
+        "false_accept_count": 3,
+        "false_abstention_rate": 0.0,
+        "false_acceptance_rate": 0.75,
+        "balanced_accuracy": 0.625
+      },
+      "quality": {
+        "all_answerable_count": 14,
+        "accepted_answerable_count": 14,
+        "rejected_answerable_count": 0,
+        "before_gate": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "accepted_only": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "rejected_only": {
+          "recall_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null
+        },
+        "coverage_weighted_zero_for_abstentions": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "acceptance_by_slice": {
+          "difficulty": {
+            "easy": {
+              "answerable_count": 3,
+              "accepted_count": 3,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "hard": {
+              "answerable_count": 6,
+              "accepted_count": 6,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.8333333333333334,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.9166666666666666
+              }
+            },
+            "medium": {
+              "answerable_count": 5,
+              "accepted_count": 5,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          },
+          "category": {
+            "account": {
+              "answerable_count": 4,
+              "accepted_count": 4,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "delivery": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "invoice": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "payment": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "refund": {
+              "answerable_count": 4,
+              "accepted_count": 4,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "security": {
+              "answerable_count": 2,
+              "accepted_count": 2,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.5,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.75
+              }
+            },
+            "ticket": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          },
+          "query_type": {
+            "colloquial": {
+              "answerable_count": 6,
+              "accepted_count": 6,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "exact_wording": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "hard_negative": {
+              "answerable_count": 3,
+              "accepted_count": 3,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.6666666666666666,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.8333333333333334
+              }
+            },
+            "near_duplicate_policy": {
+              "answerable_count": 2,
+              "accepted_count": 2,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "paraphrase": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "professional_terminology": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "repetition": 3,
+      "fixed_threshold": 0.545205295085907,
+      "held_out": {
+        "sample_count": 18,
+        "answerable_count": 14,
+        "unanswerable_count": 4,
+        "answerable_accept_rate": 1.0,
+        "unanswerable_reject_rate": 0.25,
+        "false_abstention_count": 0,
+        "false_accept_count": 3,
+        "false_abstention_rate": 0.0,
+        "false_acceptance_rate": 0.75,
+        "balanced_accuracy": 0.625
+      },
+      "quality": {
+        "all_answerable_count": 14,
+        "accepted_answerable_count": 14,
+        "rejected_answerable_count": 0,
+        "before_gate": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "accepted_only": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "rejected_only": {
+          "recall_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null
+        },
+        "coverage_weighted_zero_for_abstentions": {
+          "recall_at_1": 0.9285714285714286,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9642857142857143
+        },
+        "acceptance_by_slice": {
+          "difficulty": {
+            "easy": {
+              "answerable_count": 3,
+              "accepted_count": 3,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "hard": {
+              "answerable_count": 6,
+              "accepted_count": 6,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.8333333333333334,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.9166666666666666
+              }
+            },
+            "medium": {
+              "answerable_count": 5,
+              "accepted_count": 5,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          },
+          "category": {
+            "account": {
+              "answerable_count": 4,
+              "accepted_count": 4,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "delivery": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "invoice": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "payment": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "refund": {
+              "answerable_count": 4,
+              "accepted_count": 4,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "security": {
+              "answerable_count": 2,
+              "accepted_count": 2,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.5,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.75
+              }
+            },
+            "ticket": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          },
+          "query_type": {
+            "colloquial": {
+              "answerable_count": 6,
+              "accepted_count": 6,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "exact_wording": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "hard_negative": {
+              "answerable_count": 3,
+              "accepted_count": 3,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 0.6666666666666666,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.8333333333333334
+              }
+            },
+            "near_duplicate_policy": {
+              "answerable_count": 2,
+              "accepted_count": 2,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "paraphrase": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            },
+            "professional_terminology": {
+              "answerable_count": 1,
+              "accepted_count": 1,
+              "accept_rate": 1.0,
+              "accepted_quality": {
+                "recall_at_1": 1.0,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 1.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "decision": "simple_threshold_insufficient"
+}

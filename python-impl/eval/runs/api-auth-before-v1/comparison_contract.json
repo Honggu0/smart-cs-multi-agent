@@ -1,0 +1,601 @@
+{
+  "contract_id": "ticket-mcp-regression-v1",
+  "baseline_run_id": "ticket-mcp-before-v1",
+  "baseline_code_sha256": "22b738e0dee96a489cd170b60cd76ffc678385cc1cafe45d2cc30188e5bf268a",
+  "fixture_sha256": "5550a43c411f64767240e2b433c75b1f8a60ae6d9133dbff5ac04ca9bd08d017",
+  "allowed_changed_production_files": [
+    "agents/ticket_handler.py",
+    "agents/supervisor.py",
+    "api/main.py",
+    "mcp/mcp_server.py",
+    "mcp/ticket_contracts.py",
+    "mcp/ticket_store.py",
+    "mcp/ticket_tools.py"
+  ],
+  "expectations": {
+    "ticket.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.update": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.query_missing_id": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ]
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.missing_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.unknown_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "unsupported_action",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.valid_create": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 1,
+        "created_records": [
+          {
+            "type": "general",
+            "priority": "medium",
+            "summary": "fixture new summary",
+            "details": "fixture new details",
+            "user_id": "fixture-user-a"
+          }
+        ],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.valid_query": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true,
+        "queried_seed": true,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.cross_user_query": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": "created",
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "forbidden",
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "ticket.llm_exception": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "seed_status": null,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "queried_seed": false,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError",
+        "returned_status": null,
+        "missing_fields": []
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "compliance.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "compliance.empty_json": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "compliance.string_false": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "compliance.high_risk_rule": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "compliance.empty_business_content": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "reranker.negative_index": {
+      "intentional": false,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "reranker.duplicate_index": {
+      "intentional": false,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "reranker.exceeds_top_n": {
+      "intentional": false,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "memory.checkpoint_merge": {
+      "intentional": false,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "memory.supervisor_history": {
+      "intentional": false,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "memory.ticket_latest_only": {
+      "intentional": false,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "memory.rag_latest_only": {
+      "intentional": false,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "knowledge_rag",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "knowledge_rag",
+        "llm_call_counts": [
+          5,
+          5
+        ]
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "memory.redis_not_hydrated": {
+      "intentional": false,
+      "expected_after": {
+        "message_counts": [
+          2,
+          4
+        ],
+        "second_message_types": [
+          "human",
+          "ai",
+          "human",
+          "ai"
+        ],
+        "second_human_messages": [
+          "fixture first-round order marker",
+          "fixture second-round reference"
+        ],
+        "supervisor_sees_first_turn": false,
+        "supervisor_context_has_first_turn": true,
+        "business_sees_first_turn": false,
+        "business_sees_latest_turn": true,
+        "redis_read_count": 2,
+        "redis_marker_in_prompt": true,
+        "redis_marker_in_state": false,
+        "retry_count": 0,
+        "node_order": [
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ],
+          [
+            "hydrate_context",
+            "intent_router",
+            "intent_gate",
+            "supervisor",
+            "ticket_handler",
+            "compliance_check",
+            "synthesize"
+          ]
+        ],
+        "intent_status": "success",
+        "route_target": "ticket_handler",
+        "llm_call_counts": [
+          3,
+          3
+        ]
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    },
+    "memory.fallback_no_ttl": {
+      "intentional": false,
+      "expected_after": {
+        "history_count": 1
+      },
+      "rationale": "Preserve previous observable behavior while moving execution behind validated ticket tools."
+    }
+  }
+}

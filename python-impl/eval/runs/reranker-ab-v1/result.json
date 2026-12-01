@@ -1,0 +1,80 @@
+{
+  "baseline_metrics": {
+    "recall_at_1": 0.9107142857142857,
+    "recall_at_3": 1.0,
+    "hit_at_1": 0.9285714285714286,
+    "hit_at_3": 1,
+    "mrr_at_3": 0.9642857142857143
+  },
+  "reranker_mean_metrics": null,
+  "metric_delta": null,
+  "metric_statistics": null,
+  "per_run": [
+    {
+      "repetition": 1,
+      "metrics": null,
+      "delta": null,
+      "case_counts": {
+        "improved": 0,
+        "unchanged": 0,
+        "regressed": 0,
+        "both_failed": 0
+      },
+      "top1_fixed_count": 0,
+      "top1_regressed_count": 0,
+      "first_gold_rank_improved_count": 0,
+      "first_gold_rank_regressed_count": 0
+    },
+    {
+      "repetition": 2,
+      "metrics": null,
+      "delta": null,
+      "case_counts": {
+        "improved": 0,
+        "unchanged": 0,
+        "regressed": 0,
+        "both_failed": 0
+      },
+      "top1_fixed_count": 0,
+      "top1_regressed_count": 0,
+      "first_gold_rank_improved_count": 0,
+      "first_gold_rank_regressed_count": 0
+    },
+    {
+      "repetition": 3,
+      "metrics": null,
+      "delta": null,
+      "case_counts": {
+        "improved": 0,
+        "unchanged": 0,
+        "regressed": 0,
+        "both_failed": 0
+      },
+      "top1_fixed_count": 0,
+      "top1_regressed_count": 0,
+      "first_gold_rank_improved_count": 0,
+      "first_gold_rank_regressed_count": 0
+    }
+  ],
+  "case_diffs": [],
+  "unanswerable_behavior": [],
+  "unanswerable_count": 8,
+  "positive_denominator": 28,
+  "stability": {
+    "identical_ranking_count": 0,
+    "changed_ranking_count": 0,
+    "incomplete_count": 28
+  },
+  "validation": {
+    "successful_calls": 0,
+    "dependency_errors": 1,
+    "fallback_count": 0,
+    "invalid_output_count": 0,
+    "duplicate_removal_count": 0,
+    "fallback_frequency": null,
+    "invalid_output_frequency": null
+  },
+  "decision": "inconclusive",
+  "decision_rule": "Pareto direction of all five mean metrics; mixed => inconclusive",
+  "evaluation_reconstructed_top5": false
+}

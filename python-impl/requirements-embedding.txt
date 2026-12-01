@@ -1,0 +1,2 @@
+# Optional production semantic embedding runtime; engineering tests do not install this.
+sentence-transformers==3.4.1

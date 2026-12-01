@@ -1,0 +1,219 @@
+{
+  "production_identity": {
+    "method": "sha256_manifest",
+    "aggregate_sha256": "f1b3d4bc0af29bb17eddc9039e6bd8e240a4abf2cb361cdc94a3173d1f1ec522",
+    "files": {
+      ".env.example": "fe9e24b0e05c5dcff702ce7bf49a6484fc0869a70be89893d09b912c73a28ccd",
+      "agents/__init__.py": "9e56d22fe1a798f9931818731a4f2ad03776860dc130b7c18d93d5898a195c9f",
+      "agents/compliance_checker.py": "a5cb3b64f58c55bc501cf259c4551f8ced209f80a73b080d01ad2f45e832a696",
+      "agents/intent_router.py": "2f7bf4950c8ec4637477e15f1f5768844e916f70c2a6b6d3ccf81d842222d6b2",
+      "agents/knowledge_rag.py": "79d252dcd4a00e58446eece0d137d5de805e460604d71569f5cff27fc6a45f1e",
+      "agents/supervisor.py": "9eb9a3fb4b2c068afbcb1d72be051bff8baf731bdcd10a3767afc6be62fbbf50",
+      "agents/ticket_handler.py": "9e058ff1d4da1f7a208ed6bc539b71f97592b9781149d7a02a28b1cf1f624750",
+      "api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "api/main.py": "9ec5e2b5fe86da3c1d03f5fefa056c6f305eedb85442740ebe062fc06ea88b34",
+      "Dockerfile": "9047f814a751720301657e36d3c86562bfa944d4bd9609e1074fbe98d569e31a",
+      "frontend/app.js": "39f711fa8cf79b6fbcfda8e19028342d457094c4d0dd70b07b8709bb1182bc65",
+      "frontend/index.html": "98646788fa20ae5ef4c31a5b625781dd81fb6384da02c0bbdc6b5f87dc41518e",
+      "frontend/styles.css": "961c7204ec901fe2f773018c1c5276846ef6df7432fd188fea6da7d571aff642",
+      "mcp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mcp/mcp_server.py": "1443e97cfc848efa67b59d535bd361d9dbb5cc1623b25147cbf3b373d03fd613",
+      "mcp/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory/__init__.py": "5367bee20a18f88c51230b3d09c47c8314bcaf59e4c4a358f427dadd78a5a37b",
+      "memory/long_term.py": "c76266ebee483bbdeefe157ae286b6b128098ecd81448a7675009ac8176b261c",
+      "memory/short_term.py": "6dc1423df7b7ca9ec6e6082b8681c6978f09588d28a7c683f82de2757283b799",
+      "memory/working_memory.py": "1b4d4f001ff49c7c4a6de58d64dcf901e70516b76e3b58191b14b9b84b72f80f",
+      "requirements.txt": "0614ee23af58f9a8a66990931a4211d80ac1d2788211d8305df0092039316d22",
+      "tracing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tracing/otel_config.py": "7c10a8f0ce22d18292792478a3fb1b717a7cecdaa4484f74e366e92d842572fc"
+    }
+  },
+  "changed_production_files": [
+    "agents/compliance_checker.py"
+  ],
+  "changed_harness_files": [
+    "eval/README.md",
+    "eval/adapters/compliance.py",
+    "eval/contracts/compliance-fail-closed-v1.json",
+    "eval/tests/test_behavior_diff.py",
+    "eval/tests/test_characterization.py",
+    "eval/tests/test_compliance_validation.py",
+    "eval/tests/test_harness.py",
+    "eval/tests/test_ticket_ownership.py",
+    "eval/tests/test_ticket_validation.py"
+  ],
+  "old_runs_byte_identical": true,
+  "old_run_sha256": {
+    "baseline-v1": {
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "config.json": "3cdd00df5e92d8761f1507ab86801a1d50696a8c01c782cf636cd49c605adf35",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "ffde4c9b7dc5762aac70003a3ba9447250d7eab063b73806e3bc694e1663c522",
+      "manifest.json": "a5e0b8d889c82d18db83f10bd2dd2bc7ccc41bb34fe75a6a04088bcd570b2763",
+      "predictions.jsonl": "2a231094f18275b0af536c533dc4125da87813d8403f125fde6c0130513f367e",
+      "report.md": "1266ca5dd8c704a6972e541a84b52582547c944a7b60dbee15cd400c1e518e3d",
+      "reservation.json": "32a5e28f0e178504d60763482108f3f78ac555ebe03f008e23892287725c894f",
+      "results.jsonl": "f62a8f165519266b6678c1526da439b175cc94c427653331d4de49ff6f8f597c",
+      "scores.json": "e4124e36f60ee49e4d58d93e61e0aca04fcf2a9d97a79f6527946e5ff290d6a6"
+    },
+    "ticket-fail-closed-v1": {
+      "behavior_diff.json": "97d706f24f05ec5bb9c3987b9af09b69ff85d75833c0869c9a1117fee7f7934b",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "8a773cd4a936f11b453e7628eb2c606c01bb52e8923da3a0ba546d55bf03e1f0",
+      "config.json": "be08c9354d30480b058488ca5abaea6570603e1f721b1fcc150cb75279076834",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "a0c0e9bc80a7629ab7b225e37747fec2c3dd991c0d8f27faac2cb3c9b9d39f32",
+      "manifest.json": "92a36cdccbb6d517718a2f7dfea32a597b8689d498931a97e690251a546a469a",
+      "predictions.jsonl": "2e86a367e4c113521706a7bc287c502e0b8834918d0141c65c83707e76d5eb98",
+      "report.md": "8a9a2665a8fc523a6ac711adf98aebd20fa5e918443673f87a8f1151a2bf3357",
+      "reservation.json": "99f8b570f9cdd2726958de32839931acec5ad650b4bfb67d7b98cdab7463be0b",
+      "results.jsonl": "403086d8bae89d6619a1eaf6c1120875a5073a9aaf1b4a7f181f0cc90071ba2d",
+      "scores.json": "df9cfc662b1b85e18037aad4b392ad1d2283ae6ebcdd6908e2249af540eff21b"
+    },
+    "ticket-ownership-v1": {
+      "behavior_diff.json": "c0738bb682b2ec3c87b40a22b0a44ed1464fbf44cbe715172f6976d0ebf0fdb9",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "654ec628db8901aa36e76cf64a2baedfee82d7bc961e04c385fe8268e91bc6ba",
+      "config.json": "2682267c845017962800b55acecad7a31de17e6bb39900b8c5c928e9a3a5af05",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "af81331a0ff2a15ff9511d8646640187dd5260b158aadf807d3968a83bb790e8",
+      "manifest.json": "72771edc8ae7d8c0f96fc805f5f5bd07cdfa9c3a4acb46f8ab4e1156ee856b2c",
+      "predictions.jsonl": "5e6f4486cb3e0fe2652f7dbfea03caf50874631c433e046e16d2b1ab80566d64",
+      "report.md": "06a1ffe5c99765718629c9f64a39f0e18d9f9ac36ab99c8d30a310632d6a7912",
+      "reservation.json": "5dfd8b93ff44a0ed3f241bf50a2d7efe5116ae038878dbb6a8ed513a1debe97d",
+      "results.jsonl": "f75b4281f85046e54f71fd7bdcab8f0e40f726d81f7b435e4487aee0167d15fc",
+      "scores.json": "5d1151a2145cdb4f20b2079e97d37ab5f7bb68bbad368779d7281aca068d5f1f"
+    }
+  },
+  "rule_engine_ast_unchanged": true,
+  "rules_and_prompt_unchanged": true,
+  "fixtures_unchanged": true,
+  "run_verification_errors": {
+    "baseline-v1": [],
+    "ticket-fail-closed-v1": [],
+    "ticket-ownership-v1": [],
+    "compliance-fail-closed-v1": []
+  },
+  "tests": {
+    "unittest": {
+      "count": 78,
+      "passed": 78
+    },
+    "ruff_check": "passed",
+    "ruff_format_check": "24 files already formatted"
+  },
+  "compliance_before_after": {
+    "compliance.non_json": {
+      "before": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      }
+    },
+    "compliance.empty_json": {
+      "before": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      }
+    },
+    "compliance.string_false": {
+      "before": {
+        "passed_value": "false",
+        "passed_type": "str",
+        "passed_truthy": true,
+        "risk_level": "low",
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": true
+      },
+      "after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      }
+    },
+    "compliance.high_risk_rule": {
+      "before": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false
+      },
+      "after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": "high",
+        "violation_count": 1,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "blocked",
+        "business_content_in_agent_result": true
+      }
+    },
+    "compliance.empty_business_content": {
+      "before": {
+        "passed_value": true,
+        "passed_type": "bool",
+        "passed_truthy": true,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false
+      },
+      "after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      }
+    }
+  },
+  "scope": "Offline engineering characterization only; no real model quality metrics",
+  "known_downstream_effect": "Prior incomplete semantic outputs in unchanged Memory/Ticket Graph scripts now block; Memory observation fields are unchanged, raw reply content differs."
+}

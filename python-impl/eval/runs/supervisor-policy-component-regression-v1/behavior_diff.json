@@ -1,0 +1,1105 @@
+{
+  "baseline_run_id": "intent-router-component-regression-v2",
+  "contract_id": "supervisor-policy-component-regression-v1",
+  "baseline_code_sha256": "915a053777e8c88385a9cc7fbf3e616d2c1e5d751a8ed7207faa3ed8240b61f1",
+  "cases": {
+    "intent.valid_consultation": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.valid_transaction": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "transaction",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "ticket_handler",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.valid_compliance": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "compliance",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "compliance_checker",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.valid_zero": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.valid_one": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 1.0,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.valid_entities": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "order": "fixture-order",
+          "amount": 1.5,
+          "quantity": 2,
+          "verified": false
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.valid_unknown": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "new_observed": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.non_json": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.empty_string": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.array": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.null": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.missing_primary_intent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.missing_secondary_intent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.missing_confidence": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.missing_entities": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.missing_suggested_agent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.illegal_primary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.null_primary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.numeric_primary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.blank_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.null_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.list_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.numeric_secondary": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_high": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_negative": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_string": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_null": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_int_zero": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_int_one": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_bool": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.confidence_nan": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.agent_refund_agent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.agent_planner": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.agent_unknown_agent": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.entities_list": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.entities_string": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.entities_null": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.entities_nested": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.extra_field": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.duplicate_key": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    },
+    "intent.llm_exception": {
+      "kind": "unchanged",
+      "baseline_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "new_observed": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "RuntimeError"
+      },
+      "baseline_mismatches": [],
+      "after_contract_mismatches": [],
+      "rationale": "Preserve previous engineering observations, invalid gate, side effects and dependency errors."
+    }
+  }
+}

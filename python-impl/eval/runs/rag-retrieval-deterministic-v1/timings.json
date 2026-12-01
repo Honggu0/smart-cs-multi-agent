@@ -1,0 +1,186 @@
+{
+  "label": "single_run_development_timing_not_percentiles",
+  "index_build_ms": 18.544499995186925,
+  "queries": [
+    {
+      "case_id": "rag-dev.q001",
+      "query_embed_ms": 0.21049999486422166,
+      "search_ms": 0.04879999323748052
+    },
+    {
+      "case_id": "rag-dev.q002",
+      "query_embed_ms": 0.21279999782564119,
+      "search_ms": 0.013699995179194957
+    },
+    {
+      "case_id": "rag-dev.q003",
+      "query_embed_ms": 0.21109999943291768,
+      "search_ms": 0.012099997547920793
+    },
+    {
+      "case_id": "rag-dev.q004",
+      "query_embed_ms": 0.20760000188602135,
+      "search_ms": 0.011299998732283711
+    },
+    {
+      "case_id": "rag-dev.q005",
+      "query_embed_ms": 0.20960000256309286,
+      "search_ms": 0.011500000255182385
+    },
+    {
+      "case_id": "rag-dev.q006",
+      "query_embed_ms": 0.23070000315783545,
+      "search_ms": 0.011299998732283711
+    },
+    {
+      "case_id": "rag-dev.q007",
+      "query_embed_ms": 0.20850000146310776,
+      "search_ms": 0.012500000593718141
+    },
+    {
+      "case_id": "rag-dev.q008",
+      "query_embed_ms": 0.20850000146310776,
+      "search_ms": 0.014099998224992305
+    },
+    {
+      "case_id": "rag-dev.q009",
+      "query_embed_ms": 0.2153999957954511,
+      "search_ms": 0.010900002962443978
+    },
+    {
+      "case_id": "rag-dev.q010",
+      "query_embed_ms": 0.20539999968605116,
+      "search_ms": 0.010899995686486363
+    },
+    {
+      "case_id": "rag-dev.q011",
+      "query_embed_ms": 0.2066000015474856,
+      "search_ms": 0.01049999991664663
+    },
+    {
+      "case_id": "rag-dev.q012",
+      "query_embed_ms": 0.2057999954558909,
+      "search_ms": 0.011500000255182385
+    },
+    {
+      "case_id": "rag-dev.q013",
+      "query_embed_ms": 0.20479999511735514,
+      "search_ms": 0.011399999493733048
+    },
+    {
+      "case_id": "rag-dev.q014",
+      "query_embed_ms": 0.20850000146310776,
+      "search_ms": 0.01080000220099464
+    },
+    {
+      "case_id": "rag-dev.q015",
+      "query_embed_ms": 0.20400000357767567,
+      "search_ms": 0.010399999155197293
+    },
+    {
+      "case_id": "rag-dev.q016",
+      "query_embed_ms": 0.20930000027874485,
+      "search_ms": 0.01049999991664663
+    },
+    {
+      "case_id": "rag-dev.q017",
+      "query_embed_ms": 0.2040999970631674,
+      "search_ms": 0.010299998393747956
+    },
+    {
+      "case_id": "rag-dev.q018",
+      "query_embed_ms": 0.19980000070063397,
+      "search_ms": 0.010399999155197293
+    },
+    {
+      "case_id": "rag-dev.q019",
+      "query_embed_ms": 0.20629999926313758,
+      "search_ms": 0.010900002962443978
+    },
+    {
+      "case_id": "rag-dev.q020",
+      "query_embed_ms": 0.20780000340892002,
+      "search_ms": 0.010200004908256233
+    },
+    {
+      "case_id": "rag-dev.q021",
+      "query_embed_ms": 0.204100004339125,
+      "search_ms": 0.009900002623908222
+    },
+    {
+      "case_id": "rag-dev.q022",
+      "query_embed_ms": 0.20470000163186342,
+      "search_ms": 0.009700001101009548
+    },
+    {
+      "case_id": "rag-dev.q023",
+      "query_embed_ms": 0.21209999977145344,
+      "search_ms": 0.009700001101009548
+    },
+    {
+      "case_id": "rag-dev.q024",
+      "query_embed_ms": 0.20549999317154288,
+      "search_ms": 0.009800001862458885
+    },
+    {
+      "case_id": "rag-dev.q025",
+      "query_embed_ms": 0.2027000009547919,
+      "search_ms": 0.00979999458650127
+    },
+    {
+      "case_id": "rag-dev.q026",
+      "query_embed_ms": 0.2055000004475005,
+      "search_ms": 0.009399998816661537
+    },
+    {
+      "case_id": "rag-dev.q027",
+      "query_embed_ms": 0.27380000392440706,
+      "search_ms": 0.011900003300979733
+    },
+    {
+      "case_id": "rag-dev.q028",
+      "query_embed_ms": 0.2266000010422431,
+      "search_ms": 0.011100004485342652
+    },
+    {
+      "case_id": "rag-dev.q029",
+      "query_embed_ms": 0.22709999757353216,
+      "search_ms": 0.020200001017656177
+    },
+    {
+      "case_id": "rag-dev.q030",
+      "query_embed_ms": 0.2613000033306889,
+      "search_ms": 0.012799995602108538
+    },
+    {
+      "case_id": "rag-dev.q031",
+      "query_embed_ms": 0.2229999954579398,
+      "search_ms": 0.010799994925037026
+    },
+    {
+      "case_id": "rag-dev.q032",
+      "query_embed_ms": 0.25069999537663534,
+      "search_ms": 0.02890000178012997
+    },
+    {
+      "case_id": "rag-dev.q033",
+      "query_embed_ms": 0.2227000004495494,
+      "search_ms": 0.00979999458650127
+    },
+    {
+      "case_id": "rag-dev.q034",
+      "query_embed_ms": 0.2040999970631674,
+      "search_ms": 0.010599993402138352
+    },
+    {
+      "case_id": "rag-dev.q035",
+      "query_embed_ms": 0.6941000028746203,
+      "search_ms": 0.05619999865302816
+    },
+    {
+      "case_id": "rag-dev.q036",
+      "query_embed_ms": 0.45680000039283186,
+      "search_ms": 0.023100001271814108
+    }
+  ]
+}

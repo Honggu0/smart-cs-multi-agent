@@ -1,0 +1,41 @@
+{
+  "provider_name": "sentence_transformers",
+  "model_path": "D:\\develop\\model\\bge-large-zh-v1.5",
+  "device": "cpu",
+  "dimension": 1024,
+  "document_count": 3,
+  "explicit_document_batch_call_count": 1,
+  "explicit_query_call_count": 1,
+  "internal_encode_batch_count": 2,
+  "documents": {
+    "shape": [
+      3,
+      1024
+    ],
+    "finite": true,
+    "non_zero": true,
+    "l2_normalized": true,
+    "norms": [
+      0.9999999403953552,
+      1.0,
+      1.0
+    ],
+    "norm_range": [
+      0.9999999403953552,
+      1.0
+    ]
+  },
+  "query": {
+    "shape": [
+      1024
+    ],
+    "finite": true,
+    "non_zero": true,
+    "l2_normalized": true,
+    "norms": 1.0,
+    "norm_range": [
+      1.0,
+      1.0
+    ]
+  }
+}

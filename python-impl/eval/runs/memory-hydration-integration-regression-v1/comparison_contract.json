@@ -1,0 +1,395 @@
+{
+  "contract_id": "memory-hydration-integration-regression-v1",
+  "baseline_run_id": "supervisor-policy-integration-v1",
+  "baseline_code_sha256": "0fa4a3e31ecb75b46d2982aa5ec733b3b707e1dc500640df6b0a4125b5dbcba4",
+  "fixture_sha256": "298255a55642539de3c34139b785fb24358c78833f16dbfdb62429d1bb6e63d4",
+  "allowed_changed_production_files": [
+    "agents/supervisor.py",
+    "agents/intent_router.py",
+    "agents/ticket_handler.py",
+    "agents/knowledge_rag.py",
+    "api/main.py",
+    "memory/short_term.py",
+    "memory/context.py"
+  ],
+  "expectations": {
+    "integration.valid_knowledge": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.valid_ticket": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.valid_compliance": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "compliance",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "compliance_checker"
+            },
+            "suggested_agent": "compliance_checker",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "compliance_checker",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": "not_evaluated",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.invalid_intent": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.stale_previous_route": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 1,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          },
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 4
+          }
+        ],
+        "side_effect_count": 1
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.invalid_supervisor": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.zero_confidence": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.one_confidence": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 1.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "integration.supervisor_override": {
+      "intentional": true,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    }
+  }
+}

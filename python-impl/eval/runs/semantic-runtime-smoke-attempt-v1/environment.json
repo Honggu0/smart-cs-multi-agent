@@ -1,0 +1,23 @@
+{
+  "python_version": "3.11.4",
+  "packages": {
+    "sentence-transformers": null,
+    "torch": null,
+    "faiss-cpu": "1.15.0"
+  },
+  "cpu_available": true,
+  "cuda_runtime_available": null,
+  "embedding_dotenv_allowlist": {},
+  "embedding_process_allowlist": {
+    "EMBEDDING_PROVIDER": null,
+    "EMBEDDING_MODEL": null
+  },
+  "bge_cache_inventory": [
+    {
+      "model": "models--BAAI--bge-large-zh-v1.5",
+      "snapshot_count": 0,
+      "cached_blob_bytes": 0
+    }
+  ],
+  "secrets_captured": false
+}

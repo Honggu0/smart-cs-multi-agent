@@ -1,0 +1,138 @@
+{
+  "schema": "pre_gold_embedding_experiment_v1",
+  "dataset_identity": {
+    "dataset_version": "rag-dev-v1",
+    "created_at": "2026-10-07T16:28:03.188682+00:00",
+    "source_type": "synthetic_candidate",
+    "review_status": "pending_human_review",
+    "corpus_sha256": "83138ca27655bb9ffb6cd1c326eb66a9ace032cdc8bf0cf0eda96af629e638fc",
+    "queries_sha256": "278d3a2b04ab6c69374f0aea215a2ca93576e82599cfc1c3ce2cbc5cf48b31af",
+    "corpus_count": 20,
+    "query_count": 36,
+    "purpose": "development_benchmark",
+    "frozen": true,
+    "gold_status": "candidate_not_gold",
+    "review_timestamp": null,
+    "reviewer_identifier": null,
+    "reviews_sha256": null
+  },
+  "draft_review_sha256": "0da53f2729005834bf29b47baf9c14b8bc8b112bf549f5933344496cbd2d40f1",
+  "gold_status": "36_pending_not_gold",
+  "review_sha256": null,
+  "semantic_provider": {
+    "model_path": "D:\\develop\\model\\bge-large-zh-v1.5",
+    "model_file_sha256": {
+      ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "config.json": "2d4f53504b43a856f982dad647835c0ae98f91a73c8ff0db95ab89e3e4806fa9",
+      "config_sentence_transformers.json": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "pytorch_model.bin": "bf84a56fb045c24e090495195584a3922c3e4204107f0bba8b79c11f67a207f2",
+      "README.md": "5f4b73469fc5e2076f75ef6d380d48c6fd84bd99ae01631db4732e58f70e28a6",
+      "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "7dfbf1966ebf99d471c3796e9b457329d2b2182b817e144f1e904b957745c839",
+      "tokenizer_config.json": "e1790949631401af1bfb6c9c7aeec7fcf612e274d73579d99f704faea40c8ba7",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+      ".cache/huggingface/.gitignore": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      ".cache/huggingface/CACHEDIR.TAG": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+      ".cache/huggingface/download/.gitattributes.metadata": "0d1bd3ff85922305268385909f5893dbb3bc4f35a724ddc75671207205ab4528",
+      ".cache/huggingface/download/config.json.metadata": "e5feb3b97bdc3d027e17419b17b4333a2824950ee17ee82917d1807ba38d1626",
+      ".cache/huggingface/download/config_sentence_transformers.json.metadata": "5ae424237585c45168b418e72f76ca4305249885994c02787d88f63dc39f9cec",
+      ".cache/huggingface/download/modules.json.metadata": "980985e44be37f58b7a6654939da995796cdd16918d70b5d8650d73858fbbb4e",
+      ".cache/huggingface/download/pytorch_model.bin.metadata": "a39f963bf3088d016a326963ee9701fe0cbbfb59555f104bea84f217dec0916b",
+      ".cache/huggingface/download/README.md.metadata": "311b0d600bc4f0a8f240594c1bcb4b848b486614c4df05073759bb69256258d5",
+      ".cache/huggingface/download/sentence_bert_config.json.metadata": "6e0e7db8216e4e20422c2901559aca975cf984fbf9b659eb7c204cb3222b8379",
+      ".cache/huggingface/download/special_tokens_map.json.metadata": "9faf991cc84a3dacdfb191909f53b6bca1c30f22fb3747a89a19a14106a05533",
+      ".cache/huggingface/download/tokenizer.json.metadata": "7e9e2e4d982651cdce41f452473b0fbabd701b4a76c6d53e99bab0833bb84e42",
+      ".cache/huggingface/download/tokenizer_config.json.metadata": "00878b82773f79e9296866b38c8c2c65f474fcc18ff0d898d2b5320c07c3f23b",
+      ".cache/huggingface/download/vocab.txt.metadata": "08ce4e29c28eb838121e339361830d063304bee77d5841baf9ef13f9f52ae21a",
+      ".cache/huggingface/download/1_Pooling/config.json.metadata": "2fa3988a52211ddb5b9033ef7f9cf0507160bb231ed8ba194c5606d17b93f4c0",
+      "1_Pooling/config.json": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352"
+    },
+    "provider_name": "sentence_transformers",
+    "model_name": "BAAI/bge-large-zh-v1.5",
+    "dimension": 1024,
+    "device": "cpu",
+    "runtime_manifest_sha256": "bdffa131148be51a6e5c40f9c463027b899c7d6d0b9270aa17e06fa3c579541c",
+    "model_evidence_manifest_sha256": "08987037340b7e379ce19cae1a11c08dcbc945d5b08dfe8794c04dba577a625d"
+  },
+  "deterministic_provider": {
+    "provider_name": "deterministic_test",
+    "model_name": "sha256-seeded-random-v1",
+    "dimension": 32,
+    "label": "deterministic synthetic baseline"
+  },
+  "environment": {
+    "python_version": "3.11.4",
+    "python_executable": "D:\\develop\\agent\\smart-cs-multi-agent\\python-impl\\.venv-rag-runtime\\Scripts\\python.exe",
+    "packages": {
+      "torch": "2.14.1+cpu",
+      "sentence-transformers": "3.4.1",
+      "transformers": "4.57.6",
+      "faiss-cpu": "1.15.0",
+      "numpy": "2.4.6"
+    },
+    "secrets_captured": false
+  },
+  "experiment_controls": {
+    "top_k": 5,
+    "metric_ks": [
+      1,
+      3,
+      5
+    ],
+    "mrr_cutoff": 5,
+    "index_type": "IndexFlatIP",
+    "normalization": "l2",
+    "chunk_size": 512,
+    "chunk_overlap": 128,
+    "query_rewrite": false,
+    "reranker": false,
+    "answer_generation": false,
+    "document_rank_policy": "stable_doc_dedup_after_top5_chunks_no_backfill"
+  },
+  "raw_run_manifests_sha256": {
+    "rag-retrieval-pre-gold-deterministic-v1": "76777a0b2150a71f70be46deaa5b0eceafb088a0b95433ad012dde4e953099d0",
+    "rag-retrieval-pre-gold-bge-v1": "a004cc9a8511aad5d5d4a8deac4a9756b98d17a65799a41d103d3a4f7a7d016a",
+    "rag-retrieval-pre-gold-deterministic-repeat-v1": "71c093213b1aaf4153a8a4b5529d51a352943af0b8ae37ebf5b01c24a930b64b",
+    "rag-retrieval-pre-gold-bge-repeat-v1": "b5fdc281bbfb3ad542413dff7dc7335b6d66627b11cec0c5eb01f6bd9adb7319"
+  },
+  "stability": {
+    "deterministic": {
+      "case_count": 36,
+      "ranking_changes": [],
+      "rankings_identical": true,
+      "scores_exactly_identical": true,
+      "maximum_absolute_score_difference": 0.0,
+      "score_tolerance": 0,
+      "scores_within_tolerance": true,
+      "interpretation": "Observed repeat stability on these CPU runs, not a universal determinism claim"
+    },
+    "semantic": {
+      "case_count": 36,
+      "ranking_changes": [],
+      "rankings_identical": true,
+      "scores_exactly_identical": true,
+      "maximum_absolute_score_difference": 0.0,
+      "score_tolerance": 1e-06,
+      "scores_within_tolerance": true,
+      "interpretation": "Observed repeat stability on these CPU runs, not a universal determinism claim"
+    }
+  },
+  "index_compatibility_regression": {
+    "actual_bge_cannot_reuse_deterministic_index": "rejected",
+    "different_dimension": "rejected",
+    "different_provider": "rejected",
+    "different_model_identity": "rejected",
+    "active_space_changed_before_query": "rejected",
+    "index_file_hash_mismatch": "rejected"
+  },
+  "deterministic_calls_during_semantic": 0,
+  "network_model_downloads": 0,
+  "network_connections_blocked": true,
+  "model_quality_metrics": null,
+  "final_status": [
+    "ENGINEERING_READY_FOR_AB",
+    "QUALITY_AB_BLOCKED_BY_HUMAN_GOLD"
+  ]
+}

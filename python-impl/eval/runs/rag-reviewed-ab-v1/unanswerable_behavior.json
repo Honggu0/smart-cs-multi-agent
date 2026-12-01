@@ -1,0 +1,434 @@
+[
+  {
+    "case_id": "rag-dev.q005",
+    "query": "申请退款已过去五天，可还没有审核通过，能按到账超时投诉吗？",
+    "deterministic": {
+      "retrieved_top1": [
+        "invoice-correct"
+      ],
+      "retrieved_top5": [
+        "invoice-correct",
+        "security-otp",
+        "account-phone",
+        "account-close",
+        "payment-failed"
+      ],
+      "similarity_scores": [
+        0.41416165232658386,
+        0.2751961946487427,
+        0.23395994305610657,
+        0.23151853680610657,
+        0.22771337628364563
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.22771337628364563,
+        "max": 0.41416165232658386,
+        "mean": 0.27650994062423706
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "refund-cancel"
+      ],
+      "retrieved_top5": [
+        "refund-cancel",
+        "refund-arrival",
+        "refund-eligibility",
+        "refund-digital",
+        "payment-duplicate"
+      ],
+      "similarity_scores": [
+        0.6206161379814148,
+        0.611781895160675,
+        0.5751632452011108,
+        0.5361793637275696,
+        0.5359284281730652
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.5359284281730652,
+        "max": 0.6206161379814148,
+        "mean": 0.5759338140487671
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "query": "重置登录口令需要什么验证？",
+    "deterministic": {
+      "retrieved_top1": [
+        "account-close"
+      ],
+      "retrieved_top5": [
+        "account-close",
+        "refund-digital",
+        "security-otp",
+        "account-phone",
+        "payment-duplicate"
+      ],
+      "similarity_scores": [
+        0.301740825176239,
+        0.25209587812423706,
+        0.25072523951530457,
+        0.22097016870975494,
+        0.18417643010616302
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.18417643010616302,
+        "max": 0.301740825176239,
+        "mean": 0.2419417083263397
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "account-password"
+      ],
+      "retrieved_top5": [
+        "account-password",
+        "account-phone",
+        "security-lock",
+        "security-otp",
+        "invoice-correct"
+      ],
+      "similarity_scores": [
+        0.5671722888946533,
+        0.5326100587844849,
+        0.5193325281143188,
+        0.5052772760391235,
+        0.462774395942688
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.462774395942688,
+        "max": 0.5671722888946533,
+        "mean": 0.5174333095550537
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "query": "包裹走到哪儿了，用哪个号码查？",
+    "deterministic": {
+      "retrieved_top1": [
+        "account-phone"
+      ],
+      "retrieved_top5": [
+        "account-phone",
+        "invoice-issue",
+        "payment-coupon",
+        "security-otp",
+        "invoice-correct"
+      ],
+      "similarity_scores": [
+        0.3050397038459778,
+        0.1902024745941162,
+        0.17891237139701843,
+        0.155741348862648,
+        0.1523900181055069
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.1523900181055069,
+        "max": 0.3050397038459778,
+        "mean": 0.19645718336105347
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "delivery-track"
+      ],
+      "retrieved_top5": [
+        "delivery-track",
+        "delivery-damage",
+        "delivery-address",
+        "ticket-track",
+        "account-phone"
+      ],
+      "similarity_scores": [
+        0.5761373043060303,
+        0.49792638421058655,
+        0.4856410622596741,
+        0.47360146045684814,
+        0.4389035105705261
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.4389035105705261,
+        "max": 0.5761373043060303,
+        "mean": 0.494441944360733
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "query": "运输损坏的举证期限是多久？",
+    "deterministic": {
+      "retrieved_top1": [
+        "invoice-correct"
+      ],
+      "retrieved_top5": [
+        "invoice-correct",
+        "payment-failed",
+        "invoice-issue",
+        "refund-cancel",
+        "refund-arrival"
+      ],
+      "similarity_scores": [
+        0.29292750358581543,
+        0.284920334815979,
+        0.2513153553009033,
+        0.20722898840904236,
+        0.1985754817724228
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.1985754817724228,
+        "max": 0.29292750358581543,
+        "mean": 0.24699353277683259
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "delivery-damage"
+      ],
+      "retrieved_top5": [
+        "delivery-damage",
+        "refund-arrival",
+        "delivery-track",
+        "refund-eligibility",
+        "refund-digital"
+      ],
+      "similarity_scores": [
+        0.513945996761322,
+        0.42347097396850586,
+        0.387299120426178,
+        0.38219404220581055,
+        0.377017080783844
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.377017080783844,
+        "max": 0.513945996761322,
+        "mean": 0.4167854428291321
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "query": "查工单进度",
+    "deterministic": {
+      "retrieved_top1": [
+        "refund-arrival"
+      ],
+      "retrieved_top5": [
+        "refund-arrival",
+        "delivery-track",
+        "security-otp",
+        "delivery-damage",
+        "refund-digital"
+      ],
+      "similarity_scores": [
+        0.3684792220592499,
+        0.2996939420700073,
+        0.25598281621932983,
+        0.24540071189403534,
+        0.17136500775814056
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.17136500775814056,
+        "max": 0.3684792220592499,
+        "mean": 0.26818434000015257
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "ticket-track"
+      ],
+      "retrieved_top5": [
+        "ticket-track",
+        "delivery-track",
+        "ticket-update",
+        "delivery-address",
+        "refund-cancel"
+      ],
+      "similarity_scores": [
+        0.6465059518814087,
+        0.5467007160186768,
+        0.5045307278633118,
+        0.4678126275539398,
+        0.44566667079925537
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.44566667079925537,
+        "max": 0.6465059518814087,
+        "mean": 0.5222433388233185
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "query": "这家商城支持比特币提现吗？",
+    "deterministic": {
+      "retrieved_top1": [
+        "account-phone"
+      ],
+      "retrieved_top5": [
+        "account-phone",
+        "delivery-track",
+        "refund-custom",
+        "refund-arrival",
+        "security-otp"
+      ],
+      "similarity_scores": [
+        0.2809831202030182,
+        0.23639118671417236,
+        0.1844354271888733,
+        0.18208065629005432,
+        0.15995386242866516
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.15995386242866516,
+        "max": 0.2809831202030182,
+        "mean": 0.20876885056495667
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "refund-eligibility"
+      ],
+      "retrieved_top5": [
+        "refund-eligibility",
+        "payment-failed",
+        "refund-digital",
+        "security-lock",
+        "payment-duplicate"
+      ],
+      "similarity_scores": [
+        0.5066567659378052,
+        0.4958634376525879,
+        0.49048489332199097,
+        0.4895448386669159,
+        0.4792941212654114
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.4792941212654114,
+        "max": 0.5066567659378052,
+        "mean": 0.4923688113689423
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "query": "我的真实订单现在到底退了多少钱？",
+    "deterministic": {
+      "retrieved_top1": [
+        "refund-arrival"
+      ],
+      "retrieved_top5": [
+        "refund-arrival",
+        "refund-digital",
+        "delivery-track",
+        "invoice-correct",
+        "invoice-issue"
+      ],
+      "similarity_scores": [
+        0.2510721683502197,
+        0.13483044505119324,
+        0.09631867706775665,
+        0.0889839380979538,
+        0.0675320029258728
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.0675320029258728,
+        "max": 0.2510721683502197,
+        "mean": 0.12774744629859924
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "refund-cancel"
+      ],
+      "retrieved_top5": [
+        "refund-cancel",
+        "delivery-track",
+        "payment-duplicate",
+        "refund-arrival",
+        "refund-eligibility"
+      ],
+      "similarity_scores": [
+        0.5480079650878906,
+        0.5231906771659851,
+        0.5062609910964966,
+        0.5030874013900757,
+        0.4930981993675232
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.4930981993675232,
+        "max": 0.5480079650878906,
+        "mean": 0.5147290468215943
+      }
+    }
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "query": "明天某只股票会涨多少？",
+    "deterministic": {
+      "retrieved_top1": [
+        "security-otp"
+      ],
+      "retrieved_top5": [
+        "security-otp",
+        "ticket-update",
+        "delivery-track",
+        "account-phone",
+        "refund-digital"
+      ],
+      "similarity_scores": [
+        0.2652484178543091,
+        0.23586338758468628,
+        0.1816881000995636,
+        0.1375550478696823,
+        0.13410791754722595
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.13410791754722595,
+        "max": 0.2652484178543091,
+        "mean": 0.19089257419109346
+      }
+    },
+    "semantic": {
+      "retrieved_top1": [
+        "invoice-issue"
+      ],
+      "retrieved_top5": [
+        "invoice-issue",
+        "payment-coupon",
+        "invoice-correct",
+        "refund-digital",
+        "refund-cancel"
+      ],
+      "similarity_scores": [
+        0.2923342287540436,
+        0.2791973948478699,
+        0.2785143256187439,
+        0.2592014670372009,
+        0.2579025626182556
+      ],
+      "similarity_distribution": {
+        "count": 5,
+        "min": 0.2579025626182556,
+        "max": 0.2923342287540436,
+        "mean": 0.27342999577522276
+      }
+    }
+  }
+]

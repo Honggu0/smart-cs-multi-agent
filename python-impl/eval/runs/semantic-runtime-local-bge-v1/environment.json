@@ -1,0 +1,23 @@
+{
+  "python_version": "3.11.4",
+  "packages": {
+    "sentence-transformers": "3.4.1",
+    "torch": "2.14.1+cpu",
+    "faiss-cpu": "1.15.0"
+  },
+  "cpu_available": true,
+  "cuda_runtime_available": false,
+  "embedding_dotenv_allowlist": {},
+  "embedding_process_allowlist": {
+    "EMBEDDING_PROVIDER": "sentence_transformers",
+    "EMBEDDING_MODEL": "D:\\develop\\model\\bge-large-zh-v1.5"
+  },
+  "bge_cache_inventory": [
+    {
+      "model": "models--BAAI--bge-large-zh-v1.5",
+      "snapshot_count": 0,
+      "cached_blob_bytes": 0
+    }
+  ],
+  "secrets_captured": false
+}

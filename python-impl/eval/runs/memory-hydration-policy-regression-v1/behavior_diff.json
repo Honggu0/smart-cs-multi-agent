@@ -1,0 +1,973 @@
+{
+  "baseline_run_id": "supervisor-policy-v1",
+  "contract_id": "memory-hydration-policy-regression-v1",
+  "baseline_code_sha256": "0fa4a3e31ecb75b46d2982aa5ec733b3b707e1dc500640df6b0a4125b5dbcba4",
+  "cases": {
+    "policy.valid_knowledge": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "knowledge_rag",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 3,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "knowledge_rag",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 3,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'consultation', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'knowledge_rag'}, 'suggested_agent': 'knowledge_rag', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'knowledge_rag', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 5, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': True, 'message_count': 2, 'route_decision': {'route_target': 'knowledge_rag', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 3, 'compliance_llm_calls': 1}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'consultation', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'knowledge_rag'}, 'suggested_agent': 'knowledge_rag', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'knowledge_rag', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 5, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': True, 'message_count': 2, 'route_decision': {'route_target': 'knowledge_rag', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 3, 'compliance_llm_calls': 1}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.valid_ticket": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.valid_compliance": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "compliance",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "compliance_checker"
+            },
+            "suggested_agent": "compliance_checker",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "compliance_checker",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": "not_evaluated",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "compliance_checker",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 0,
+              "compliance_llm_calls": 0
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "compliance",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "compliance_checker"
+            },
+            "suggested_agent": "compliance_checker",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "compliance_checker",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": "not_evaluated",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "compliance_checker",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 0,
+              "compliance_llm_calls": 0
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'compliance', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'compliance_checker'}, 'suggested_agent': 'compliance_checker', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'compliance_checker', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 1, 'compliance_passed': False, 'compliance_status': 'not_evaluated', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'compliance_checker', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 0, 'compliance_llm_calls': 0}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'compliance', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'compliance_checker'}, 'suggested_agent': 'compliance_checker', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'compliance_checker', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 1, 'compliance_passed': False, 'compliance_status': 'not_evaluated', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'compliance_checker', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 0, 'compliance_llm_calls': 0}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.invalid_intent": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": null,
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 0,
+              "compliance_llm_calls": 0
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": null,
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 0,
+              "compliance_llm_calls": 0
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'invalid_decision', 'structured_intent': None, 'suggested_agent': None, 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': None, 'node_order': ['intent_router', 'intent_gate', 'clarification'], 'clarification_used': True, 'side_effect_count': 0, 'llm_call_count': 1, 'compliance_passed': False, 'compliance_status': None, 'business_reply_returned': False, 'message_count': 2, 'route_decision': None, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 0, 'compliance_llm_calls': 0}}], observed [{'intent_status': 'invalid_decision', 'structured_intent': None, 'suggested_agent': None, 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': None, 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'clarification'], 'clarification_used': True, 'side_effect_count': 0, 'llm_call_count': 1, 'compliance_passed': False, 'compliance_status': None, 'business_reply_returned': False, 'message_count': 2, 'route_decision': None, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 0, 'compliance_llm_calls': 0}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.stale_previous_route": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 1,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          },
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 4,
+            "route_decision": null,
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 0,
+              "compliance_llm_calls": 0
+            }
+          }
+        ],
+        "side_effect_count": 1
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 1,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          },
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 4,
+            "route_decision": null,
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 0,
+              "compliance_llm_calls": 0
+            }
+          }
+        ],
+        "side_effect_count": 1
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 1, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}, {'intent_status': 'invalid_decision', 'structured_intent': None, 'suggested_agent': None, 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': None, 'node_order': ['intent_router', 'intent_gate', 'clarification'], 'clarification_used': True, 'side_effect_count': 0, 'llm_call_count': 1, 'compliance_passed': False, 'compliance_status': None, 'business_reply_returned': False, 'message_count': 4, 'route_decision': None, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 0, 'compliance_llm_calls': 0}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 1, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}, {'intent_status': 'invalid_decision', 'structured_intent': None, 'suggested_agent': None, 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': None, 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'clarification'], 'clarification_used': True, 'side_effect_count': 0, 'llm_call_count': 1, 'compliance_passed': False, 'compliance_status': None, 'business_reply_returned': False, 'message_count': 4, 'route_decision': None, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 0, 'compliance_llm_calls': 0}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.invalid_supervisor": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.zero_confidence": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "knowledge_rag",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 3,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "knowledge_rag",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 3,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'consultation', 'secondary_intent': 'fixture_business', 'confidence': 0.0, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'knowledge_rag'}, 'suggested_agent': 'knowledge_rag', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'knowledge_rag', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 5, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': True, 'message_count': 2, 'route_decision': {'route_target': 'knowledge_rag', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 3, 'compliance_llm_calls': 1}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'consultation', 'secondary_intent': 'fixture_business', 'confidence': 0.0, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'knowledge_rag'}, 'suggested_agent': 'knowledge_rag', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'knowledge_rag', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'knowledge_rag', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 5, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': True, 'message_count': 2, 'route_decision': {'route_target': 'knowledge_rag', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 3, 'compliance_llm_calls': 1}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.one_confidence": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 1.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 1.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 1.0, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 1.0, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    },
+    "policy.supervisor_override": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "new_observed": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2,
+            "route_decision": {
+              "route_target": "ticket_handler",
+              "source": "intent_router",
+              "override_used": false,
+              "reason_code": "validated_intent_route"
+            },
+            "llm_calls_by_role": {
+              "intent_router_llm_calls": 1,
+              "supervisor_llm_calls": 0,
+              "business_llm_calls": 1,
+              "compliance_llm_calls": 1
+            }
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "baseline_mismatches": [
+        "turns: expected [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}], observed [{'intent_status': 'success', 'structured_intent': {'primary_intent': 'transaction', 'secondary_intent': 'fixture_business', 'confidence': 0.9, 'entities': {'order': 'fixture-order'}, 'suggested_agent': 'ticket_handler'}, 'suggested_agent': 'ticket_handler', 'supervisor_route': None, 'supervisor_fallback_used': False, 'route_target': 'ticket_handler', 'node_order': ['hydrate_context', 'intent_router', 'intent_gate', 'supervisor', 'ticket_handler', 'compliance_check', 'synthesize'], 'clarification_used': False, 'side_effect_count': 0, 'llm_call_count': 3, 'compliance_passed': True, 'compliance_status': 'success', 'business_reply_returned': False, 'message_count': 2, 'route_decision': {'route_target': 'ticket_handler', 'source': 'intent_router', 'override_used': False, 'reason_code': 'validated_intent_route'}, 'llm_calls_by_role': {'intent_router_llm_calls': 1, 'supervisor_llm_calls': 0, 'business_llm_calls': 1, 'compliance_llm_calls': 1}}]"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Add non-LLM hydration and bounded same-session evidence. Exact current receipt trims before budgeting; checkpoint messages are not appended to conversational prompt context. Existing business contracts, routing and LLM calls preserved."
+    }
+  }
+}

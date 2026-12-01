@@ -1,0 +1,74 @@
+{
+  "runtime_status": "operational",
+  "artifact_integrity": "verified",
+  "production_sha256": "22b738e0dee96a489cd170b60cd76ffc678385cc1cafe45d2cc30188e5bf268a",
+  "historical_files_unchanged": 567,
+  "model_files_unchanged": true,
+  "vectors": {
+    "minimal_vector": {
+      "shape": [
+        1,
+        1024
+      ],
+      "finite": true,
+      "non_zero": true,
+      "l2_normalized": true,
+      "norms": [
+        1.0000001192092896
+      ],
+      "norm_range": [
+        1.0000001192092896,
+        1.0000001192092896
+      ]
+    },
+    "document_vectors": {
+      "shape": [
+        3,
+        1024
+      ],
+      "finite": true,
+      "non_zero": true,
+      "l2_normalized": true,
+      "norms": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "norm_range": [
+        0.9999999403953552,
+        1.0
+      ]
+    },
+    "query_vector": {
+      "shape": [
+        1024
+      ],
+      "finite": true,
+      "non_zero": true,
+      "l2_normalized": true,
+      "norms": 1.0,
+      "norm_range": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "gold_gate": "refused_unreviewed_dataset",
+  "review_statuses": {
+    "pending": 36
+  },
+  "tests": {
+    "run": 22,
+    "passed": 22,
+    "failures": 0,
+    "errors": 0
+  },
+  "ruff_check": "passed",
+  "ruff_format_check": {
+    "passed": true,
+    "files": 58
+  },
+  "pip_check": "passed",
+  "quality_status": "pending_gold_review",
+  "model_quality_metrics": null
+}

@@ -1,0 +1,42 @@
+{
+  "calibration": [
+    "rag-dev.q002",
+    "rag-dev.q003",
+    "rag-dev.q005",
+    "rag-dev.q006",
+    "rag-dev.q008",
+    "rag-dev.q009",
+    "rag-dev.q017",
+    "rag-dev.q018",
+    "rag-dev.q019",
+    "rag-dev.q020",
+    "rag-dev.q021",
+    "rag-dev.q022",
+    "rag-dev.q023",
+    "rag-dev.q025",
+    "rag-dev.q027",
+    "rag-dev.q029",
+    "rag-dev.q032",
+    "rag-dev.q034"
+  ],
+  "evaluation": [
+    "rag-dev.q001",
+    "rag-dev.q004",
+    "rag-dev.q007",
+    "rag-dev.q010",
+    "rag-dev.q011",
+    "rag-dev.q012",
+    "rag-dev.q013",
+    "rag-dev.q014",
+    "rag-dev.q015",
+    "rag-dev.q016",
+    "rag-dev.q024",
+    "rag-dev.q026",
+    "rag-dev.q028",
+    "rag-dev.q030",
+    "rag-dev.q031",
+    "rag-dev.q033",
+    "rag-dev.q035",
+    "rag-dev.q036"
+  ]
+}

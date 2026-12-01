@@ -1,0 +1,120 @@
+{
+  "baseline_run_id": "embedding-provider-before-v1",
+  "contract_id": "embedding-provider-v1",
+  "baseline_code_sha256": "a1798d47865138a5b81949409deeee96e08eb36f5efad1e96cb2b238d5abddf2",
+  "cases": {
+    "embedding.roundtrip": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "provider_name": "legacy_pseudo",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 3,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": true,
+        "metadata_has_space": false,
+        "loaded_document_count": 3,
+        "error_type": null
+      },
+      "new_observed": {
+        "provider_name": "deterministic_test",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 1,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": true,
+        "metadata_has_space": true,
+        "loaded_document_count": 3,
+        "error_type": null
+      },
+      "baseline_mismatches": [
+        "provider_name: expected 'legacy_pseudo', observed 'deterministic_test'",
+        "document_batch_count: expected 3, observed 1",
+        "metadata_has_space: expected False, observed True"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Introduce explicit provider, batch contract and reject undeclared/mismatched spaces; no quality claim."
+    },
+    "embedding.legacy": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "provider_name": "legacy_pseudo",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 3,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": true,
+        "metadata_has_space": false,
+        "loaded_document_count": 3,
+        "error_type": null
+      },
+      "new_observed": {
+        "provider_name": "deterministic_test",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 1,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": false,
+        "metadata_has_space": false,
+        "loaded_document_count": 0,
+        "error_type": "IndexCompatibilityError"
+      },
+      "baseline_mismatches": [
+        "provider_name: expected 'legacy_pseudo', observed 'deterministic_test'",
+        "document_batch_count: expected 3, observed 1",
+        "metadata_compatible: expected True, observed False",
+        "loaded_document_count: expected 3, observed 0",
+        "error_type: expected None, observed 'IndexCompatibilityError'"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Introduce explicit provider, batch contract and reject undeclared/mismatched spaces; no quality claim."
+    },
+    "embedding.mismatch": {
+      "kind": "intentional_behavior_change",
+      "baseline_observed": {
+        "provider_name": "legacy_pseudo",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 3,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": true,
+        "metadata_has_space": false,
+        "loaded_document_count": 3,
+        "error_type": null
+      },
+      "new_observed": {
+        "provider_name": "deterministic_test",
+        "model_name": "sha256-seeded-random-v1",
+        "dimension": 8,
+        "normalized": true,
+        "document_batch_count": 1,
+        "query_embed_count": 1,
+        "index_dimension": 8,
+        "metadata_compatible": false,
+        "metadata_has_space": true,
+        "loaded_document_count": 0,
+        "error_type": "IndexCompatibilityError"
+      },
+      "baseline_mismatches": [
+        "provider_name: expected 'legacy_pseudo', observed 'deterministic_test'",
+        "document_batch_count: expected 3, observed 1",
+        "metadata_compatible: expected True, observed False",
+        "metadata_has_space: expected False, observed True",
+        "loaded_document_count: expected 3, observed 0",
+        "error_type: expected None, observed 'IndexCompatibilityError'"
+      ],
+      "after_contract_mismatches": [],
+      "rationale": "Introduce explicit provider, batch contract and reject undeclared/mismatched spaces; no quality claim."
+    }
+  }
+}

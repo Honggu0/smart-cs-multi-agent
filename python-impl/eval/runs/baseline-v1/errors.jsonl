@@ -1,0 +1,1 @@
+{"case_id": "ticket.llm_exception", "kind": "recorded_agent_error", "type": "RuntimeError", "message": "injected engineering LLM failure", "phase": "agent"}

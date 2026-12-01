@@ -1,0 +1,111 @@
+{
+  "contract_id": "ticket-ownership-v1",
+  "baseline_run_id": "ticket-fail-closed-v1",
+  "baseline_code_sha256": "d112bdf0a7a0a598767c1461311b14c5e9bf3acc6716aa9cc8e370c598198c15",
+  "fixture_sha256": "5550a43c411f64767240e2b433c75b1f8a60ae6d9133dbff5ac04ca9bd08d017",
+  "allowed_changed_production_files": [
+    "agents/ticket_handler.py"
+  ],
+  "expectations": {
+    "ticket.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "invalid_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.update": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "unsupported_action",
+        "llm_call_count": 1,
+        "error_type": null,
+        "seed_status": "created"
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.query_missing_id": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ],
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.missing_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "invalid_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.unknown_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "unsupported_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.valid_create": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.valid_query": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1,
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    },
+    "ticket.cross_user_query": {
+      "intentional": true,
+      "expected_after": {
+        "returned_status": "forbidden",
+        "llm_call_count": 1,
+        "created_count": 0,
+        "created_records": [],
+        "queried_seed": false,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "missing_fields": []
+      },
+      "rationale": "Store enforces owner equality before returning payload; deny with no content and no writes."
+    },
+    "ticket.llm_exception": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": null
+      },
+      "rationale": "Preserve the frozen Phase 2 action validation and reference behavior."
+    }
+  }
+}

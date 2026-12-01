@@ -1,0 +1,21 @@
+{
+  "case_id": "ticket.mcp.public_unauthenticated_create",
+  "classification": "KNOWN_RISK",
+  "raw_response": {
+    "jsonrpc": "2.0",
+    "result": {
+      "success": true,
+      "result": {
+        "ticket_id": "TK-DF59DBD8",
+        "title": "synthetic title",
+        "status": "created",
+        "priority": "medium"
+      },
+      "error": null
+    },
+    "id": 1
+  },
+  "expected_current_behavior": "unauthenticated demo create reports success",
+  "desired_future_behavior": "protected tool denies without out-of-band identity",
+  "quality_metrics": null
+}

@@ -1,0 +1,7 @@
+{
+  "status": "runtime_blocked",
+  "real_semantic_provider_executed": false,
+  "exception_type": "EmbeddingConfigurationError",
+  "exception_text_withheld": true,
+  "metrics": null
+}

@@ -1,0 +1,6 @@
+[
+  {
+    "type": "RuntimePrerequisiteUnavailable",
+    "reason": "Gold remains pending human review; real semantic runtime is blocked. Formal A/B not executed."
+  }
+]

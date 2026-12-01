@@ -1,0 +1,6 @@
+{"case_id": "intent.array", "kind": "recorded_agent_error", "type": "AttributeError", "phase": "agent", "message": "Synthetic component error; exception text withheld"}
+{"case_id": "intent.null", "kind": "recorded_agent_error", "type": "AttributeError", "phase": "agent", "message": "Synthetic component error; exception text withheld"}
+{"case_id": "intent.illegal_primary", "kind": "recorded_agent_error", "type": "ValueError", "phase": "agent", "message": "Synthetic component error; exception text withheld"}
+{"case_id": "intent.null_primary", "kind": "recorded_agent_error", "type": "ValueError", "phase": "agent", "message": "Synthetic component error; exception text withheld"}
+{"case_id": "intent.numeric_primary", "kind": "recorded_agent_error", "type": "ValueError", "phase": "agent", "message": "Synthetic component error; exception text withheld"}
+{"case_id": "intent.llm_exception", "kind": "recorded_agent_error", "type": "RuntimeError", "phase": "agent", "message": "Synthetic component error; exception text withheld"}

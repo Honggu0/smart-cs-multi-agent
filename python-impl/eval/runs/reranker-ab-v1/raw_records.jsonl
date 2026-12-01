@@ -1,0 +1,1 @@
+{"case_id": "rag-dev.q001", "answerable": true, "repetition": 1, "candidate_doc_ids": ["refund-arrival", "refund-eligibility", "refund-cancel", "refund-digital", "delivery-track"], "started_at": "2026-10-08T05:41:18.801971+00:00", "status": "dependency_error", "exception_type": "OpenAIConnectionError", "llm_call_count": 1, "raw_output": null}

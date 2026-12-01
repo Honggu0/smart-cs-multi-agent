@@ -1,0 +1,32 @@
+[
+  {
+    "case_id": "runtime.configured_model",
+    "status": "explicit_failure",
+    "exception_type": "EmbeddingConfigurationError",
+    "exception_message_saved": false,
+    "pseudo_fallback_used": false,
+    "isolation_limit": "Missing SDK may prevent isolating model-path failure"
+  },
+  {
+    "case_id": "runtime.nonexistent_model_path",
+    "status": "explicit_failure",
+    "exception_type": "EmbeddingConfigurationError",
+    "exception_message_saved": false,
+    "pseudo_fallback_used": false,
+    "isolation_limit": "Missing SDK may prevent isolating model-path failure"
+  },
+  {
+    "case_id": "engineering.dimension_mismatch",
+    "status": "explicit_failure",
+    "exception_type": "EmbeddingConfigurationError",
+    "real_semantic_model_used": false,
+    "pseudo_fallback_used": false
+  },
+  {
+    "case_id": "engineering.incompatible_index",
+    "status": "explicit_failure",
+    "exception_type": "IndexCompatibilityError",
+    "real_semantic_model_used": false,
+    "pseudo_fallback_used": false
+  }
+]

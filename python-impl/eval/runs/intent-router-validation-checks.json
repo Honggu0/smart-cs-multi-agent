@@ -1,0 +1,302 @@
+{
+  "production_identity": {
+    "method": "sha256_manifest",
+    "aggregate_sha256": "4761180e99d64e62c9de34269e967447fd8d73114fba8ec9903671dfbfea5dab",
+    "files": {
+      ".env.example": "fe9e24b0e05c5dcff702ce7bf49a6484fc0869a70be89893d09b912c73a28ccd",
+      "agents/__init__.py": "9e56d22fe1a798f9931818731a4f2ad03776860dc130b7c18d93d5898a195c9f",
+      "agents/compliance_checker.py": "a5cb3b64f58c55bc501cf259c4551f8ced209f80a73b080d01ad2f45e832a696",
+      "agents/intent_router.py": "d331f7fd150e0de82e2ee6c5db10418108fae39b6c0f3e621cc50905defea20f",
+      "agents/knowledge_rag.py": "fcde6d9cc64c790d685e256a38b1f158237d8a6593533d39ed0842d66b197449",
+      "agents/supervisor.py": "9eb9a3fb4b2c068afbcb1d72be051bff8baf731bdcd10a3767afc6be62fbbf50",
+      "agents/ticket_handler.py": "9e058ff1d4da1f7a208ed6bc539b71f97592b9781149d7a02a28b1cf1f624750",
+      "api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "api/main.py": "9ec5e2b5fe86da3c1d03f5fefa056c6f305eedb85442740ebe062fc06ea88b34",
+      "Dockerfile": "9047f814a751720301657e36d3c86562bfa944d4bd9609e1074fbe98d569e31a",
+      "frontend/app.js": "39f711fa8cf79b6fbcfda8e19028342d457094c4d0dd70b07b8709bb1182bc65",
+      "frontend/index.html": "98646788fa20ae5ef4c31a5b625781dd81fb6384da02c0bbdc6b5f87dc41518e",
+      "frontend/styles.css": "961c7204ec901fe2f773018c1c5276846ef6df7432fd188fea6da7d571aff642",
+      "mcp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mcp/mcp_server.py": "1443e97cfc848efa67b59d535bd361d9dbb5cc1623b25147cbf3b373d03fd613",
+      "mcp/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory/__init__.py": "5367bee20a18f88c51230b3d09c47c8314bcaf59e4c4a358f427dadd78a5a37b",
+      "memory/long_term.py": "c76266ebee483bbdeefe157ae286b6b128098ecd81448a7675009ac8176b261c",
+      "memory/short_term.py": "6dc1423df7b7ca9ec6e6082b8681c6978f09588d28a7c683f82de2757283b799",
+      "memory/working_memory.py": "1b4d4f001ff49c7c4a6de58d64dcf901e70516b76e3b58191b14b9b84b72f80f",
+      "requirements.txt": "0614ee23af58f9a8a66990931a4211d80ac1d2788211d8305df0092039316d22",
+      "tracing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tracing/otel_config.py": "7c10a8f0ce22d18292792478a3fb1b717a7cecdaa4484f74e366e92d842572fc"
+    }
+  },
+  "changed_production_files": [
+    "agents/intent_router.py"
+  ],
+  "changed_harness_files": [
+    "eval/README.md",
+    "eval/adapters/__init__.py",
+    "eval/adapters/intent.py",
+    "eval/contracts/intent-router-main-regression-v1.json",
+    "eval/contracts/intent-router-validation-v1.json",
+    "eval/fixtures/intent_contract_cases.jsonl",
+    "eval/run.py",
+    "eval/schemas.py",
+    "eval/tests/test_behavior_diff.py",
+    "eval/tests/test_characterization.py",
+    "eval/tests/test_intent_validation.py"
+  ],
+  "old_runs_byte_identical": true,
+  "old_run_sha256": {
+    "baseline-v1": {
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "config.json": "3cdd00df5e92d8761f1507ab86801a1d50696a8c01c782cf636cd49c605adf35",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "ffde4c9b7dc5762aac70003a3ba9447250d7eab063b73806e3bc694e1663c522",
+      "manifest.json": "a5e0b8d889c82d18db83f10bd2dd2bc7ccc41bb34fe75a6a04088bcd570b2763",
+      "predictions.jsonl": "2a231094f18275b0af536c533dc4125da87813d8403f125fde6c0130513f367e",
+      "report.md": "1266ca5dd8c704a6972e541a84b52582547c944a7b60dbee15cd400c1e518e3d",
+      "reservation.json": "32a5e28f0e178504d60763482108f3f78ac555ebe03f008e23892287725c894f",
+      "results.jsonl": "f62a8f165519266b6678c1526da439b175cc94c427653331d4de49ff6f8f597c",
+      "scores.json": "e4124e36f60ee49e4d58d93e61e0aca04fcf2a9d97a79f6527946e5ff290d6a6"
+    },
+    "ticket-fail-closed-v1": {
+      "behavior_diff.json": "97d706f24f05ec5bb9c3987b9af09b69ff85d75833c0869c9a1117fee7f7934b",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "8a773cd4a936f11b453e7628eb2c606c01bb52e8923da3a0ba546d55bf03e1f0",
+      "config.json": "be08c9354d30480b058488ca5abaea6570603e1f721b1fcc150cb75279076834",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "a0c0e9bc80a7629ab7b225e37747fec2c3dd991c0d8f27faac2cb3c9b9d39f32",
+      "manifest.json": "92a36cdccbb6d517718a2f7dfea32a597b8689d498931a97e690251a546a469a",
+      "predictions.jsonl": "2e86a367e4c113521706a7bc287c502e0b8834918d0141c65c83707e76d5eb98",
+      "report.md": "8a9a2665a8fc523a6ac711adf98aebd20fa5e918443673f87a8f1151a2bf3357",
+      "reservation.json": "99f8b570f9cdd2726958de32839931acec5ad650b4bfb67d7b98cdab7463be0b",
+      "results.jsonl": "403086d8bae89d6619a1eaf6c1120875a5073a9aaf1b4a7f181f0cc90071ba2d",
+      "scores.json": "df9cfc662b1b85e18037aad4b392ad1d2283ae6ebcdd6908e2249af540eff21b"
+    },
+    "ticket-ownership-v1": {
+      "behavior_diff.json": "c0738bb682b2ec3c87b40a22b0a44ed1464fbf44cbe715172f6976d0ebf0fdb9",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "654ec628db8901aa36e76cf64a2baedfee82d7bc961e04c385fe8268e91bc6ba",
+      "config.json": "2682267c845017962800b55acecad7a31de17e6bb39900b8c5c928e9a3a5af05",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "af81331a0ff2a15ff9511d8646640187dd5260b158aadf807d3968a83bb790e8",
+      "manifest.json": "72771edc8ae7d8c0f96fc805f5f5bd07cdfa9c3a4acb46f8ab4e1156ee856b2c",
+      "predictions.jsonl": "5e6f4486cb3e0fe2652f7dbfea03caf50874631c433e046e16d2b1ab80566d64",
+      "report.md": "06a1ffe5c99765718629c9f64a39f0e18d9f9ac36ab99c8d30a310632d6a7912",
+      "reservation.json": "5dfd8b93ff44a0ed3f241bf50a2d7efe5116ae038878dbb6a8ed513a1debe97d",
+      "results.jsonl": "f75b4281f85046e54f71fd7bdcab8f0e40f726d81f7b435e4487aee0167d15fc",
+      "scores.json": "5d1151a2145cdb4f20b2079e97d37ab5f7bb68bbad368779d7281aca068d5f1f"
+    },
+    "compliance-fail-closed-v1": {
+      "behavior_diff.json": "45773fc1de0245a0f3d051d78238722738e01c38e43520b6509ce6150daa58be",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "3192ee75fa66f4af04b87acf44fa3784aa18bad51d8e1c554d5ca90dcb42e351",
+      "config.json": "c4caf33eaadd39817e2e3bcc7c42f3b0bc5704a095bdfb4ba689199b276f3c15",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "407864613ebab599f152eb714903e9a014845ec380f1b9edb69de3685686adad",
+      "manifest.json": "20dc8027502688aa5f5415d4c64e5a47e20f3dec01228b6e13b39f8446f4fe3c",
+      "predictions.jsonl": "e58ab7da562e64093518b4dc695153821c5ce5fa6be71202a2f005c120e9c02a",
+      "report.md": "0df04d5d4265c7270e12b4849a129533eaf5c1db2fffc741e1a42c839ab3de40",
+      "reservation.json": "8e8101c6deddace876a1d55563b402c5348e72d73ee2c1449e4749780b2b5b53",
+      "results.jsonl": "6c71453370ad92aa971511aa48b4ceab7641dae441bce83bc4c7d792d617a86b",
+      "scores.json": "906b1d09f148ccdeea099ded03e18fd4f217e9aa1ad112a486cd3d45574eb4ea"
+    },
+    "reranker-validation-v1": {
+      "behavior_diff.json": "5a6122eb66dea80a2c7e3a9633e0b320cbbec437d3550e128abc597078f95582",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "6aacde8142359f3672ace8d4c0800dda89b951576c9908a1b7a96153baf3cdc9",
+      "config.json": "82478222371ae6561a05dac20649be767dc0643ed7b58f32777c66b70024b327",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "86275e542471908c3717b03cca273fe23b571e0c561423b1a2ac72a7b3b857bc",
+      "manifest.json": "c414d67da9867d90aa7091915a0bd839b71c0f4cbeaedaefe9dcf468e62d0383",
+      "predictions.jsonl": "479a0dcc78da2ff9b7e4f331230692b837bba37bb512d819104cdaeba7465eda",
+      "report.md": "d3795cb7eb77ba8022c66a475afba73f7874d1f05a8f926b2322c3b7dac1b0e0",
+      "reservation.json": "118253981e4be09ed8d19dfb29e4a6c45b44a7575451aa31c4b22abeb9f0d03a",
+      "results.jsonl": "7065a5ef4ff59dd4febac6a86cc5f87c9032331a3c0696165b12825b1f67a253",
+      "scores.json": "16cae7c2923d1a3be1e28a65ce4aa251bca8adf0fa628f2476adbc0766c976a6"
+    }
+  },
+  "prompt_and_taxonomy_unchanged": true,
+  "legacy_fault_fixtures_unchanged": true,
+  "intent_before_measured_with_original_production_identity": true,
+  "run_verification_errors": {
+    "baseline-v1": [],
+    "ticket-fail-closed-v1": [],
+    "ticket-ownership-v1": [],
+    "compliance-fail-closed-v1": [],
+    "reranker-validation-v1": [],
+    "intent-router-component-before-v1": [],
+    "intent-router-validation-v1": [],
+    "intent-router-main-regression-v1": []
+  },
+  "tests": {
+    "unittest": {
+      "count": 146,
+      "passed": 146
+    },
+    "ruff_check": "passed",
+    "ruff_format_check": "27 files already formatted"
+  },
+  "component_before_after": {
+    "intent.non_json": {
+      "before": {
+        "primary_intent": "unknown",
+        "secondary_intent": "unknown",
+        "confidence": 0.0,
+        "entities": {},
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      }
+    },
+    "intent.illegal_primary": {
+      "before": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": "ValueError"
+      },
+      "after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      }
+    },
+    "intent.confidence_high": {
+      "before": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 2,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      }
+    },
+    "intent.agent_unknown_agent": {
+      "before": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "unknown_agent",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      }
+    },
+    "intent.entities_list": {
+      "before": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": [],
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "after": {
+        "primary_intent": null,
+        "secondary_intent": null,
+        "confidence": null,
+        "entities": null,
+        "suggested_agent": null,
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "invalid_decision"
+      }
+    },
+    "intent.valid_consultation": {
+      "before": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "after": {
+        "primary_intent": "consultation",
+        "secondary_intent": "product_inquiry",
+        "confidence": 0.9,
+        "entities": {
+          "product": "fixture product"
+        },
+        "suggested_agent": "knowledge_rag",
+        "llm_call_count": 1,
+        "error_type": null,
+        "returned_status": "success"
+      }
+    }
+  },
+  "component_run_counts": {
+    "cases": 41,
+    "current_behavior_matches": 8,
+    "behavior_drift": 33,
+    "harness_errors": 0,
+    "recorded_agent_errors": 1,
+    "intentional_behavior_change": 33,
+    "unexpected_regression": 0,
+    "unchanged": 8,
+    "KNOWN_BUG": 33,
+    "KNOWN_RISK": 0,
+    "REFERENCE_BEHAVIOR": 8
+  },
+  "main_regression_counts": {
+    "cases": 23,
+    "current_behavior_matches": 10,
+    "behavior_drift": 13,
+    "harness_errors": 0,
+    "recorded_agent_errors": 1,
+    "intentional_behavior_change": 0,
+    "unexpected_regression": 0,
+    "unchanged": 23,
+    "KNOWN_BUG": 13,
+    "KNOWN_RISK": 4,
+    "REFERENCE_BEHAVIOR": 6
+  },
+  "scope": "Standalone component contract and prior main-chain regression; no intent quality metrics; Graph integration not implemented"
+}

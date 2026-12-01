@@ -1,0 +1,14 @@
+{
+  "status": "runtime_blocked",
+  "real_semantic_provider_executed": false,
+  "provider_name": "sentence_transformers",
+  "model_name": null,
+  "dimension": null,
+  "device": "cpu",
+  "document_count": null,
+  "batch_count": null,
+  "query_count": null,
+  "index_dimension": null,
+  "vector_norm_range": null,
+  "metrics": null
+}

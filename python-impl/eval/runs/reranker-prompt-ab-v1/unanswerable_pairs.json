@@ -1,0 +1,386 @@
+[
+  {
+    "case_id": "rag-dev.q005",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "account-phone",
+      "security-lock"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-digital",
+      "payment-coupon",
+      "refund-cancel"
+    ],
+    "top1_changed": true,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-failed",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-coupon",
+      "invoice-correct",
+      "refund-digital"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-digital",
+      "payment-coupon",
+      "refund-cancel"
+    ],
+    "top1_changed": true,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q005",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q012",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q021",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-track",
+      "ticket-track",
+      "delivery-address"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q025",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q026",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "delivery-track"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q034",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "payment-failed",
+      "security-lock",
+      "payment-duplicate"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-failed",
+      "refund-digital",
+      "payment-duplicate"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q035",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "top1_changed": false,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  },
+  {
+    "case_id": "rag-dev.q036",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "invoice-issue",
+      "payment-coupon",
+      "invoice-correct"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-digital",
+      "payment-coupon",
+      "refund-cancel"
+    ],
+    "top1_changed": true,
+    "quality_interpretation": "not scored; no answerability/abstention inference"
+  }
+]

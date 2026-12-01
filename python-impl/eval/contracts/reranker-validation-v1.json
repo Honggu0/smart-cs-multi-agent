@@ -1,0 +1,247 @@
+{
+  "contract_id": "reranker-validation-v1",
+  "baseline_run_id": "compliance-fail-closed-v1",
+  "baseline_code_sha256": "f1b3d4bc0af29bb17eddc9039e6bd8e240a4abf2cb361cdc94a3173d1f1ec522",
+  "fixture_sha256": "5550a43c411f64767240e2b433c75b1f8a60ae6d9133dbff5ac04ca9bd08d017",
+  "allowed_changed_production_files": [
+    "agents/knowledge_rag.py"
+  ],
+  "expectations": {
+    "ticket.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "invalid_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.update": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "unsupported_action",
+        "llm_call_count": 1,
+        "error_type": null,
+        "seed_status": "created"
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.query_missing_id": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "insufficient_context",
+        "missing_fields": [
+          "ticket_id"
+        ],
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.missing_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "invalid_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.unknown_action": {
+      "intentional": false,
+      "expected_after": {
+        "created_count": 0,
+        "created_records": [],
+        "returned_status": "unsupported_action",
+        "llm_call_count": 1,
+        "error_type": null
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.valid_create": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.valid_query": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "success",
+        "llm_call_count": 1,
+        "seed_summary_visible": true,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": true
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.cross_user_query": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "forbidden",
+        "llm_call_count": 1,
+        "created_count": 0,
+        "created_records": [],
+        "queried_seed": false,
+        "seed_summary_visible": false,
+        "seed_details_visible": false,
+        "seed_content_in_agent_result": false,
+        "missing_fields": []
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "ticket.llm_exception": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": null
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "compliance.non_json": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "compliance.empty_json": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "compliance.string_false": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 1,
+        "business_reply_returned": false,
+        "returned_status": "invalid_decision",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "compliance.empty_business_content": {
+      "intentional": false,
+      "expected_after": {
+        "passed_value": false,
+        "passed_type": "bool",
+        "passed_truthy": false,
+        "risk_level": null,
+        "violation_count": 0,
+        "llm_call_count": 0,
+        "business_reply_returned": false,
+        "returned_status": "not_evaluated",
+        "business_content_in_agent_result": false
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "compliance.high_risk_rule": {
+      "intentional": false,
+      "expected_after": {
+        "returned_status": "blocked"
+      },
+      "rationale": "Preserve frozen Ticket and Compliance behavior."
+    },
+    "reranker.negative_index": {
+      "intentional": true,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": true,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [
+          -1
+        ],
+        "duplicate_count": 0,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "rationale": "Validate each token and index; stable deduplicate and truncate. If none valid, use retriever ranking."
+    },
+    "reranker.duplicate_index": {
+      "intentional": true,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b"
+        ],
+        "returned_count": 2,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 2,
+        "llm_call_count": 1
+      },
+      "rationale": "Validate each token and index; stable deduplicate and truncate. If none valid, use retriever ranking."
+    },
+    "reranker.exceeds_top_n": {
+      "intentional": true,
+      "expected_after": {
+        "doc_ids": [
+          "doc-a",
+          "doc-b",
+          "doc-c"
+        ],
+        "returned_count": 3,
+        "fallback_used": false,
+        "selected_indices": [
+          0,
+          1,
+          2
+        ],
+        "invalid_indices": [],
+        "duplicate_count": 1,
+        "candidate_count": 3,
+        "selected_count": 3,
+        "llm_call_count": 1
+      },
+      "rationale": "Validate each token and index; stable deduplicate and truncate. If none valid, use retriever ranking."
+    }
+  }
+}

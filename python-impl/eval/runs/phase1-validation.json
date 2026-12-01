@@ -1,0 +1,37 @@
+{
+  "kind": "phase1_engineering_validation",
+  "unit_tests": {
+    "command": "python -B -m unittest discover -s eval/tests -v",
+    "tests": 35,
+    "exit_code": 0,
+    "result": "OK"
+  },
+  "lint": {
+    "command": "python -m ruff check --config eval/ruff.toml eval",
+    "tool_version": "0.11.13",
+    "exit_code": 0,
+    "result": "All checks passed"
+  },
+  "format": {
+    "command": "python -m ruff format --check --config eval/ruff.toml eval",
+    "exit_code": 0,
+    "python_files": 18,
+    "result": "already formatted"
+  },
+  "baseline_immutable_check": {
+    "exit_code": 2,
+    "stderr": "usage: run.py [-h] [--run-id RUN_ID] [--mode {engineering,quality}]\n              [--suite {ticket,compliance,reranker,memory}] [--verify VERIFY]\nrun.py: error: [WinError 183] ���ļ��Ѵ���ʱ���޷��������ļ���: 'D:\\\\develop\\\\agent\\\\smart-cs-multi-agent\\\\python-impl\\\\eval\\\\runs\\\\baseline-v1'\n",
+    "bytes_unchanged": true
+  },
+  "replay": {
+    "run_id": "engineering-replay-v1",
+    "observations_equal": true,
+    "cases": 23
+  },
+  "baseline_artifact_integrity": "verified",
+  "replay_artifact_integrity": "verified",
+  "production_identity_unchanged": true,
+  "code_aggregate_sha256": "a2b8e334f6eff639cfbe9ce48e0054df5139cb91e18bff5351c690966316ace2",
+  "baseline_manifest_sha256": "a5e0b8d889c82d18db83f10bd2dd2bc7ccc41bb34fe75a6a04088bcd570b2763",
+  "model_quality_metrics": null
+}

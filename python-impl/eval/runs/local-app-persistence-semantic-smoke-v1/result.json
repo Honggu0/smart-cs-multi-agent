@@ -1,0 +1,26 @@
+{
+  "status": "operational",
+  "business_llm_calls": 0,
+  "model_quality_metrics": null,
+  "provider_name": "sentence_transformers",
+  "model_path": "D:\\develop\\model\\bge-large-zh-v1.5",
+  "device": "cpu",
+  "dimension": 1024,
+  "index_dimension": 1024,
+  "indexed_demo_document_count": 3,
+  "retrieved_ids": [
+    "e2e9f2861019",
+    "b93e2d8c7f0e",
+    "5dad674b8b68"
+  ],
+  "route_statuses": {
+    "health": 200,
+    "unauthenticated_me": 401,
+    "authenticated_me": 200,
+    "tools": 200,
+    "frontend": 200
+  },
+  "deterministic_provider_calls": 0,
+  "outbound_network_policy": "blocked during startup and HTTP probes",
+  "credential_values_captured": false
+}

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f4f1" />
+  <title>智能客服 · Multi-Agent Console</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail" aria-label="系统导航">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <div class="brand-name">SMART CS</div>
+          <div class="brand-sub">MULTI-AGENT</div>
+        </div>
+      </div>
+
+      <div class="system-status">
+        <span class="status-dot" id="healthDot"></span>
+        <div>
+          <strong id="healthText">正在连接</strong>
+          <span>FastAPI · LangGraph</span>
+        </div>
+      </div>
+
+      <section class="rail-section auth-section" aria-label="身份认证">
+        <label class="rail-label" for="accessToken">本地访问凭据</label>
+        <input id="accessToken" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴演示用户 token" />
+        <button id="authenticateBtn" class="text-button" type="button">验证身份</button>
+        <button id="logoutBtn" class="text-button" type="button">退出</button>
+        <div id="identityStatus" role="status">尚未认证</div>
+      </section>
+
+      <nav class="rail-section" aria-label="快捷场景">
+        <div class="rail-label">快捷场景</div>
+        <button class="prompt-chip" data-prompt="开户需要准备什么材料？">开户咨询</button>
+        <button class="prompt-chip" data-prompt="我想申请退款，需要满足什么条件？">退款政策</button>
+        <button class="prompt-chip" data-prompt="请介绍一下理财产品A的收益率、期限和风险。">产品问答</button>
+        <button class="prompt-chip" data-prompt="我遇到了一个无法自行解决的问题，请帮我创建工单。">创建工单</button>
+      </nav>
+
+      <div class="rail-spacer"></div>
+
+      <div class="session-card">
+        <div class="rail-label">当前会话</div>
+        <code id="sessionShort">尚未创建</code>
+        <button id="newSessionBtn" class="text-button">新建会话</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="topbar-title">
+          <div class="kicker">CUSTOMER SERVICE ORCHESTRATION</div>
+          <h1>智能客服工作台</h1>
+        </div>
+        <div class="top-actions">
+          <button class="ghost-button" id="historyBtn">会话历史</button>
+          <button class="ghost-button" id="refreshBtn">刷新状态</button>
+        </div>
+      </header>
+
+      <section class="chat-panel" aria-label="智能客服对话">
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="welcome" id="welcomeState">
+            <div class="welcome-number">01</div>
+            <div>
+              <p class="welcome-lead">一个由 Supervisor 协调的客服团队。</p>
+              <p class="welcome-copy">输入问题后，系统会自动判断意图、选择 Agent、执行合规审查，并把最终结果汇总给你。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="composer-wrap">
+          <form class="composer" id="chatForm">
+            <textarea id="messageInput" rows="1" maxlength="2000" placeholder="描述你的问题，例如：退款一般多久到账？" aria-label="消息内容"></textarea>
+            <div class="composer-footer">
+              <div class="composer-meta"><span id="charCount">0</span>/2000 · Enter 发送 · Shift+Enter 换行</div>
+              <button type="submit" class="send-button" id="sendBtn">发送</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <aside class="inspector" aria-label="Agent 执行信息">
+      <section class="inspector-section trace-section">
+        <div class="section-heading">
+          <span>执行链路</span>
+          <span class="run-state" id="runState">IDLE</span>
+        </div>
+        <div class="trace" id="trace"></div>
+      </section>
+
+      <section class="inspector-section facts-section">
+        <div class="section-heading"><span>运行信息</span></div>
+        <dl class="facts">
+          <div><dt>Intent</dt><dd id="intentValue">—</dd></div>
+          <div><dt>Compliance</dt><dd id="complianceValue">—</dd></div>
+          <div><dt>Latency</dt><dd id="latencyValue">—</dd></div>
+          <div><dt>Session</dt><dd id="sessionValue">—</dd></div>
+        </dl>
+      </section>
+
+      <section class="inspector-section tools-section">
+        <div class="section-heading">
+          <span>MCP Tools</span>
+          <span class="count-badge" id="toolCount">0</span>
+        </div>
+        <div class="tools-list" id="toolsList">
+          <div class="empty-line">等待加载工具列表</div>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <dialog id="historyDialog" class="history-dialog">
+    <div class="dialog-header">
+      <div>
+        <span class="kicker">SESSION MEMORY</span>
+        <h2>会话历史</h2>
+      </div>
+      <button class="dialog-close" id="closeHistoryBtn" aria-label="关闭">关闭</button>
+    </div>
+    <div class="history-content" id="historyContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

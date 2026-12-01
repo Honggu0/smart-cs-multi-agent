@@ -1,0 +1,3287 @@
+[
+  {
+    "case_id": "rag-dev.q001",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-eligibility",
+      "delivery-damage",
+      "refund-custom"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-eligibility",
+      "refund-cancel",
+      "delivery-damage"
+    ],
+    "gold_doc_ids": [
+      "refund-eligibility"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "gold_doc_ids": [
+      "refund-custom"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-digital",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-digital"
+    ],
+    "gold_doc_ids": [
+      "refund-digital"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "delivery-address",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "delivery-address",
+      "delivery-track"
+    ],
+    "gold_doc_ids": [
+      "refund-cancel"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-otp",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-phone"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "gold_doc_ids": [
+      "account-close"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-otp",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "payment-duplicate"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-duplicate"
+    ],
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "payment-duplicate",
+      "payment-failed",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-duplicate",
+      "payment-failed"
+    ],
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "payment-failed"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "payment-coupon"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-coupon"
+    ],
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "payment-coupon"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-coupon"
+    ],
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-address",
+      "delivery-track",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "gold_doc_ids": [
+      "delivery-damage"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "gold_doc_ids": [
+      "ticket-track"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "ticket-update"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-update"
+    ],
+    "gold_doc_ids": [
+      "ticket-update"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "invoice-issue"
+    ],
+    "prompt_v2_doc_ids": [
+      "invoice-issue"
+    ],
+    "gold_doc_ids": [
+      "invoice-issue"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "invoice-correct"
+    ],
+    "prompt_v2_doc_ids": [
+      "invoice-correct"
+    ],
+    "gold_doc_ids": [
+      "invoice-correct"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "prompt_v2_doc_ids": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "gold_doc_ids": [
+      "security-otp"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "prompt_v2_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "gold_doc_ids": [
+      "security-lock"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "repetition": 1,
+    "prompt_v1_doc_ids": [
+      "security-lock",
+      "account-password",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 2,
+      "gold_count": 1,
+      "gold_in_top1": 0,
+      "gold_in_top3": 1,
+      "recall_at_1": 0.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_3": 0.5
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "improved"
+  },
+  {
+    "case_id": "rag-dev.q001",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-eligibility",
+      "delivery-damage",
+      "refund-custom"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-eligibility",
+      "delivery-damage",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "refund-eligibility"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "gold_doc_ids": [
+      "refund-custom"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-digital",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-digital"
+    ],
+    "gold_doc_ids": [
+      "refund-digital"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "delivery-address",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "delivery-track",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-cancel"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-phone"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "gold_doc_ids": [
+      "account-close"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-otp",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-duplicate"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-duplicate"
+    ],
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-duplicate",
+      "payment-failed",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-duplicate",
+      "payment-failed"
+    ],
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "payment-failed"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-coupon"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-coupon"
+    ],
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "payment-coupon"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-coupon"
+    ],
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-address",
+      "delivery-track",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "gold_doc_ids": [
+      "delivery-damage"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "gold_doc_ids": [
+      "ticket-track"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "ticket-update"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-update"
+    ],
+    "gold_doc_ids": [
+      "ticket-update"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "invoice-issue"
+    ],
+    "prompt_v2_doc_ids": [
+      "invoice-issue"
+    ],
+    "gold_doc_ids": [
+      "invoice-issue"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "invoice-correct"
+    ],
+    "prompt_v2_doc_ids": [
+      "invoice-correct",
+      "invoice-issue",
+      "ticket-update"
+    ],
+    "gold_doc_ids": [
+      "invoice-correct"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "prompt_v2_doc_ids": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "gold_doc_ids": [
+      "security-otp"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "prompt_v2_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "gold_doc_ids": [
+      "security-lock"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "repetition": 2,
+    "prompt_v1_doc_ids": [
+      "security-lock",
+      "account-password",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 2,
+      "gold_count": 1,
+      "gold_in_top1": 0,
+      "gold_in_top3": 1,
+      "recall_at_1": 0.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_3": 0.5
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "improved"
+  },
+  {
+    "case_id": "rag-dev.q001",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q002",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q003",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q004",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-arrival",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q006",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-eligibility",
+      "delivery-damage",
+      "refund-custom"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-eligibility",
+      "delivery-damage",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "refund-eligibility"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q007",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-custom",
+      "refund-eligibility",
+      "refund-arrival"
+    ],
+    "gold_doc_ids": [
+      "refund-custom"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q008",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-digital",
+      "refund-cancel",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-digital"
+    ],
+    "gold_doc_ids": [
+      "refund-digital"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q009",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "refund-arrival",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-cancel",
+      "refund-arrival"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 2,
+      "gold_in_top1": 1,
+      "gold_in_top3": 2,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q010",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "refund-cancel",
+      "delivery-address",
+      "refund-eligibility"
+    ],
+    "prompt_v2_doc_ids": [
+      "refund-cancel",
+      "delivery-track",
+      "refund-eligibility"
+    ],
+    "gold_doc_ids": [
+      "refund-cancel"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q011",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q013",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-phone",
+      "account-password",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-phone"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q014",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-close",
+      "refund-cancel",
+      "delivery-address"
+    ],
+    "gold_doc_ids": [
+      "account-close"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q015",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-otp",
+      "security-lock"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q016",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "payment-duplicate"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-duplicate"
+    ],
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q017",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "payment-duplicate",
+      "payment-failed",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-duplicate",
+      "payment-failed"
+    ],
+    "gold_doc_ids": [
+      "payment-duplicate"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q018",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-failed",
+      "payment-duplicate",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "payment-failed"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q019",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "payment-coupon"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-coupon"
+    ],
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q020",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "payment-coupon"
+    ],
+    "prompt_v2_doc_ids": [
+      "payment-coupon"
+    ],
+    "gold_doc_ids": [
+      "payment-coupon"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q022",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-address",
+      "delivery-track",
+      "refund-cancel"
+    ],
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q023",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "delivery-address",
+      "refund-cancel"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-address",
+      "refund-cancel",
+      "delivery-track"
+    ],
+    "gold_doc_ids": [
+      "delivery-address"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q024",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "prompt_v2_doc_ids": [
+      "delivery-damage",
+      "refund-eligibility",
+      "refund-custom"
+    ],
+    "gold_doc_ids": [
+      "delivery-damage"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q027",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-track",
+      "ticket-update",
+      "account-phone"
+    ],
+    "gold_doc_ids": [
+      "ticket-track"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q028",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "ticket-update"
+    ],
+    "prompt_v2_doc_ids": [
+      "ticket-update"
+    ],
+    "gold_doc_ids": [
+      "ticket-update"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q029",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "invoice-issue",
+      "invoice-correct",
+      "ticket-update"
+    ],
+    "prompt_v2_doc_ids": [
+      "invoice-issue"
+    ],
+    "gold_doc_ids": [
+      "invoice-issue"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q030",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "invoice-correct"
+    ],
+    "prompt_v2_doc_ids": [
+      "invoice-correct",
+      "invoice-issue",
+      "ticket-update"
+    ],
+    "gold_doc_ids": [
+      "invoice-correct"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q031",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "prompt_v2_doc_ids": [
+      "security-otp",
+      "security-lock",
+      "account-password"
+    ],
+    "gold_doc_ids": [
+      "security-otp"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q032",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "prompt_v2_doc_ids": [
+      "security-lock",
+      "account-password",
+      "account-phone"
+    ],
+    "gold_doc_ids": [
+      "security-lock"
+    ],
+    "before": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "unchanged"
+  },
+  {
+    "case_id": "rag-dev.q033",
+    "repetition": 3,
+    "prompt_v1_doc_ids": [
+      "security-lock",
+      "account-password",
+      "security-otp"
+    ],
+    "prompt_v2_doc_ids": [
+      "account-password",
+      "security-lock",
+      "security-otp"
+    ],
+    "gold_doc_ids": [
+      "account-password"
+    ],
+    "before": {
+      "first_gold_rank": 2,
+      "gold_count": 1,
+      "gold_in_top1": 0,
+      "gold_in_top3": 1,
+      "recall_at_1": 0.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_3": 0.5
+    },
+    "after": {
+      "first_gold_rank": 1,
+      "gold_count": 1,
+      "gold_in_top1": 1,
+      "gold_in_top3": 1,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0
+    },
+    "change": "improved"
+  }
+]

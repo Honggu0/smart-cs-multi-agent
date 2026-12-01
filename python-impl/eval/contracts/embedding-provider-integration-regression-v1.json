@@ -1,0 +1,392 @@
+{
+  "contract_id": "embedding-provider-integration-regression-v1",
+  "baseline_run_id": "session-entities-integration-regression-v1",
+  "baseline_code_sha256": "a1798d47865138a5b81949409deeee96e08eb36f5efad1e96cb2b238d5abddf2",
+  "fixture_sha256": "298255a55642539de3c34139b785fb24358c78833f16dbfdb62429d1bb6e63d4",
+  "allowed_changed_production_files": [
+    "memory/long_term.py",
+    "memory/embeddings.py",
+    "requirements-embedding.txt",
+    ".env.example"
+  ],
+  "expectations": {
+    "integration.valid_knowledge": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.valid_ticket": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.valid_compliance": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "compliance",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "compliance_checker"
+            },
+            "suggested_agent": "compliance_checker",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "compliance_checker",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": "not_evaluated",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.invalid_intent": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.stale_previous_route": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 1,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          },
+          {
+            "intent_status": "invalid_decision",
+            "structured_intent": null,
+            "suggested_agent": null,
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": null,
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "clarification"
+            ],
+            "clarification_used": true,
+            "side_effect_count": 0,
+            "llm_call_count": 1,
+            "compliance_passed": false,
+            "compliance_status": null,
+            "business_reply_returned": false,
+            "message_count": 4
+          }
+        ],
+        "side_effect_count": 1
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.invalid_supervisor": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.zero_confidence": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "consultation",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "knowledge_rag"
+            },
+            "suggested_agent": "knowledge_rag",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "knowledge_rag",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "knowledge_rag",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 5,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": true,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.one_confidence": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 1.0,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    },
+    "integration.supervisor_override": {
+      "intentional": false,
+      "expected_after": {
+        "turns": [
+          {
+            "intent_status": "success",
+            "structured_intent": {
+              "primary_intent": "transaction",
+              "secondary_intent": "fixture_business",
+              "confidence": 0.9,
+              "entities": {
+                "order": "fixture-order"
+              },
+              "suggested_agent": "ticket_handler"
+            },
+            "suggested_agent": "ticket_handler",
+            "supervisor_route": null,
+            "supervisor_fallback_used": false,
+            "route_target": "ticket_handler",
+            "node_order": [
+              "hydrate_context",
+              "intent_router",
+              "intent_gate",
+              "supervisor",
+              "ticket_handler",
+              "compliance_check",
+              "synthesize"
+            ],
+            "clarification_used": false,
+            "side_effect_count": 0,
+            "llm_call_count": 3,
+            "compliance_passed": true,
+            "compliance_status": "success",
+            "business_reply_returned": false,
+            "message_count": 2
+          }
+        ],
+        "side_effect_count": 0
+      },
+      "rationale": "Preserve prior engineering observation with original fixtures."
+    }
+  }
+}

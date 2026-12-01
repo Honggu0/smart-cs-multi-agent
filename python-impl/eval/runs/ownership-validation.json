@@ -1,0 +1,88 @@
+{
+  "production_identity": {
+    "method": "sha256_manifest",
+    "aggregate_sha256": "9de095c63f2b554b5f541ef7d233431a7f907f9b94489dcabc9bd7e5fdd32b90",
+    "files": {
+      ".env.example": "fe9e24b0e05c5dcff702ce7bf49a6484fc0869a70be89893d09b912c73a28ccd",
+      "agents/__init__.py": "9e56d22fe1a798f9931818731a4f2ad03776860dc130b7c18d93d5898a195c9f",
+      "agents/compliance_checker.py": "d00ebb9a64ab5969a79979865938afceddef84670fefa35f65b95551bc9898b3",
+      "agents/intent_router.py": "2f7bf4950c8ec4637477e15f1f5768844e916f70c2a6b6d3ccf81d842222d6b2",
+      "agents/knowledge_rag.py": "79d252dcd4a00e58446eece0d137d5de805e460604d71569f5cff27fc6a45f1e",
+      "agents/supervisor.py": "9eb9a3fb4b2c068afbcb1d72be051bff8baf731bdcd10a3767afc6be62fbbf50",
+      "agents/ticket_handler.py": "9e058ff1d4da1f7a208ed6bc539b71f97592b9781149d7a02a28b1cf1f624750",
+      "api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "api/main.py": "9ec5e2b5fe86da3c1d03f5fefa056c6f305eedb85442740ebe062fc06ea88b34",
+      "Dockerfile": "9047f814a751720301657e36d3c86562bfa944d4bd9609e1074fbe98d569e31a",
+      "frontend/app.js": "39f711fa8cf79b6fbcfda8e19028342d457094c4d0dd70b07b8709bb1182bc65",
+      "frontend/index.html": "98646788fa20ae5ef4c31a5b625781dd81fb6384da02c0bbdc6b5f87dc41518e",
+      "frontend/styles.css": "961c7204ec901fe2f773018c1c5276846ef6df7432fd188fea6da7d571aff642",
+      "mcp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mcp/mcp_server.py": "1443e97cfc848efa67b59d535bd361d9dbb5cc1623b25147cbf3b373d03fd613",
+      "mcp/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory/__init__.py": "5367bee20a18f88c51230b3d09c47c8314bcaf59e4c4a358f427dadd78a5a37b",
+      "memory/long_term.py": "c76266ebee483bbdeefe157ae286b6b128098ecd81448a7675009ac8176b261c",
+      "memory/short_term.py": "6dc1423df7b7ca9ec6e6082b8681c6978f09588d28a7c683f82de2757283b799",
+      "memory/working_memory.py": "1b4d4f001ff49c7c4a6de58d64dcf901e70516b76e3b58191b14b9b84b72f80f",
+      "requirements.txt": "0614ee23af58f9a8a66990931a4211d80ac1d2788211d8305df0092039316d22",
+      "tracing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tracing/otel_config.py": "7c10a8f0ce22d18292792478a3fb1b717a7cecdaa4484f74e366e92d842572fc"
+    }
+  },
+  "changed_production_files": [
+    "agents/ticket_handler.py"
+  ],
+  "changed_harness_files": [
+    "eval/README.md",
+    "eval/adapters/ticket.py",
+    "eval/contracts/ticket-ownership-v1.json",
+    "eval/metrics/behavior_diff.py",
+    "eval/run.py",
+    "eval/tests/test_behavior_diff.py",
+    "eval/tests/test_characterization.py",
+    "eval/tests/test_ticket_ownership.py"
+  ],
+  "frozen_runs_byte_identical": true,
+  "frozen_run_file_sha256": {
+    "baseline-v1": {
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "config.json": "3cdd00df5e92d8761f1507ab86801a1d50696a8c01c782cf636cd49c605adf35",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "ffde4c9b7dc5762aac70003a3ba9447250d7eab063b73806e3bc694e1663c522",
+      "manifest.json": "a5e0b8d889c82d18db83f10bd2dd2bc7ccc41bb34fe75a6a04088bcd570b2763",
+      "predictions.jsonl": "2a231094f18275b0af536c533dc4125da87813d8403f125fde6c0130513f367e",
+      "report.md": "1266ca5dd8c704a6972e541a84b52582547c944a7b60dbee15cd400c1e518e3d",
+      "reservation.json": "32a5e28f0e178504d60763482108f3f78ac555ebe03f008e23892287725c894f",
+      "results.jsonl": "f62a8f165519266b6678c1526da439b175cc94c427653331d4de49ff6f8f597c",
+      "scores.json": "e4124e36f60ee49e4d58d93e61e0aca04fcf2a9d97a79f6527946e5ff290d6a6"
+    },
+    "ticket-fail-closed-v1": {
+      "behavior_diff.json": "97d706f24f05ec5bb9c3987b9af09b69ff85d75833c0869c9a1117fee7f7934b",
+      "cases.jsonl": "212be3470303b02f874aa623a97717492abc9ae4806948b3a3947e307473b9c7",
+      "comparison_contract.json": "8a773cd4a936f11b453e7628eb2c606c01bb52e8923da3a0ba546d55bf03e1f0",
+      "config.json": "be08c9354d30480b058488ca5abaea6570603e1f721b1fcc150cb75279076834",
+      "environment.json": "a8eb6fa664ff7d9051b4a22e1663c97f2d407f8fbabe3e48cfe62c331ea29cc0",
+      "errors.jsonl": "a0c0e9bc80a7629ab7b225e37747fec2c3dd991c0d8f27faac2cb3c9b9d39f32",
+      "manifest.json": "92a36cdccbb6d517718a2f7dfea32a597b8689d498931a97e690251a546a469a",
+      "predictions.jsonl": "2e86a367e4c113521706a7bc287c502e0b8834918d0141c65c83707e76d5eb98",
+      "report.md": "8a9a2665a8fc523a6ac711adf98aebd20fa5e918443673f87a8f1151a2bf3357",
+      "reservation.json": "99f8b570f9cdd2726958de32839931acec5ad650b4bfb67d7b98cdab7463be0b",
+      "results.jsonl": "403086d8bae89d6619a1eaf6c1120875a5073a9aaf1b4a7f181f0cc90071ba2d",
+      "scores.json": "df9cfc662b1b85e18037aad4b392ad1d2283ae6ebcdd6908e2249af540eff21b"
+    }
+  },
+  "ticket_prompt_unchanged": true,
+  "run_verification_errors": {
+    "baseline-v1": [],
+    "ticket-fail-closed-v1": [],
+    "ticket-ownership-v1": []
+  },
+  "tests": {
+    "unittest": {
+      "count": 50,
+      "passed": 50
+    },
+    "ruff_check": "passed",
+    "ruff_format_check": "23 files already formatted"
+  },
+  "scope": "offline engineering characterization; no real model quality metrics"
+}

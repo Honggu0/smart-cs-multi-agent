@@ -1,0 +1,18 @@
+{
+  "metric_kind": "engineering_characterization_counts",
+  "interpretation": "Matches freeze current behavior; they do not establish correctness.",
+  "counts": {
+    "cases": 9,
+    "current_behavior_matches": 1,
+    "behavior_drift": 8,
+    "harness_errors": 0,
+    "recorded_agent_errors": 0,
+    "intentional_behavior_change": 8,
+    "unexpected_regression": 0,
+    "unchanged": 1,
+    "KNOWN_BUG": 0,
+    "KNOWN_RISK": 2,
+    "REFERENCE_BEHAVIOR": 7
+  },
+  "model_quality_metrics": null
+}
