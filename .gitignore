@@ -1,6 +1,13 @@
-# Environment
+# Environment & Local Auth / State
 .env
+.env.*
+agent-service/.env
+agent-service/.env.*
+!.env.example
+!agent-service/.env.example
 *.env.local
+.local/
+agent-service/.local/
 
 # Python
 __pycache__/
@@ -11,21 +18,10 @@ __pycache__/
 env/
 venv/
 .venv/
+.venv-rag-runtime/
 *.egg-info/
 dist/
 build/
-
-# Java
-target/
-*.class
-*.jar
-*.war
-.idea/
-*.iml
-
-# Go
-go-impl/bin/
-go-impl/vendor/
 
 # IDE
 .vscode/
@@ -45,7 +41,8 @@ docker-compose.override.yml
 *.log
 logs/
 
-# Data
+# Data & Vector Stores
 *.db
 *.sqlite3
 vector_store/
+agent-service/vector_store/

@@ -2,60 +2,30 @@
 
 ## 1. 本地开发环境
 
-### Python版本
+### Python 服务（agent-service）
 
 ```bash
-cd python-impl
+cd agent-service
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env
 # 编辑 .env 填入你的API Key
-python -m api.main
+python scripts/setup_local_auth.py
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
 ```
 
-访问: http://localhost:8000/docs (Swagger UI)
-
-### Java版本
-
-```bash
-cd java-impl
-mvn clean package -DskipTests
-java -jar target/smart-cs-agent-1.0.0.jar
-```
-
-访问: http://localhost:8080/api/health
-
-### Go版本
-
-```bash
-cd go-impl
-go mod tidy
-go run main.go
-```
-
-访问: http://localhost:8090/health
+访问: http://127.0.0.1:8000/docs (Swagger UI)
 
 ## 2. Docker部署
 
 ### 单服务启动
 
 ```bash
-# Python
-cd python-impl
-docker build -t smart-cs-python .
-docker run -p 8000:8000 --env-file .env smart-cs-python
-
-# Java
-cd java-impl
-mvn clean package -DskipTests
-docker build -t smart-cs-java .
-docker run -p 8080:8080 -e OPENAI_API_KEY=xxx smart-cs-java
-
-# Go
-cd go-impl
-docker build -t smart-cs-go .
-docker run -p 8090:8090 smart-cs-go
+# 单服务构建启动
+cd agent-service
+docker build -t smart-cs-agent .
+docker run -p 8000:8000 --env-file .env smart-cs-agent
 ```
 
 ### Docker Compose 一键启动

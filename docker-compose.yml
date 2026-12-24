@@ -15,10 +15,10 @@ services:
       timeout: 5s
       retries: 3
 
-  # Python实现
-  python-agent:
+  # Python Multi-Agent 服务
+  agent-service:
     build:
-      context: ./python-impl
+      context: ./agent-service
       dockerfile: Dockerfile
     ports:
       - "8000:8000"
@@ -27,37 +27,8 @@ services:
       - OPENAI_BASE_URL=${OPENAI_BASE_URL:-https://api.openai.com/v1}
       - MODEL_NAME=${MODEL_NAME:-gpt-4o}
       - REDIS_URL=redis://redis:6379/0
-      - OTEL_SERVICE_NAME=smart-cs-python
+      - OTEL_SERVICE_NAME=smart-cs-multi-agent
       - OTEL_EXPORTER_OTLP_ENDPOINT=http://jaeger:4317
-    depends_on:
-      redis:
-        condition: service_healthy
-
-  # Java实现
-  java-agent:
-    build:
-      context: ./java-impl
-      dockerfile: Dockerfile
-    ports:
-      - "8080:8080"
-    environment:
-      - OPENAI_API_KEY=${OPENAI_API_KEY}
-      - REDIS_HOST=redis
-      - REDIS_PORT=6379
-    depends_on:
-      redis:
-        condition: service_healthy
-
-  # Go实现
-  go-agent:
-    build:
-      context: ./go-impl
-      dockerfile: Dockerfile
-    ports:
-      - "8090:8090"
-    environment:
-      - REDIS_URL=redis://redis:6379/0
-      - PORT=8090
     depends_on:
       redis:
         condition: service_healthy
